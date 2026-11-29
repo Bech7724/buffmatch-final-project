@@ -497,5 +497,380 @@
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null
+  },
+  {
+    "id": "adobe-creative-club",
+    "name": "Adobe Creative Club",
+    "description": "Brings students together to learn Adobe design software and share creative skills.",
+    "category": "Art, Music & Production",
+    "interestTags": [
+      "Design",
+      "Adobe Software"
+    ],
+    "goalTags": [
+      "Learn",
+      "Create"
+    ],
+    "activityTags": [
+      "Creative Projects",
+      "Skill Sharing"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Adobe%20Creative%20Club",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Adobe%20Creative%20Club",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "advancing-indigenous-people-in-stem",
+    "name": "Advancing Indigenous People in STEM",
+    "description": "Builds community around Indigenous values and STEM, supporting educational opportunities in science, engineering, and technology.",
+    "category": "Engineering & Technology",
+    "interestTags": [
+      "Indigenous Community",
+      "STEM"
+    ],
+    "goalTags": [
+      "Connect",
+      "Learn"
+    ],
+    "activityTags": [
+      "Community Building",
+      "Education"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Advancing%20Indigenous%20People%20in%20STEM",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Advancing%20Indigenous%20People%20in%20STEM",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "african-graduate-students-association",
+    "name": "African Graduate Students Association",
+    "description": "Creates a community and support system for African graduate students pursuing their educational goals.",
+    "category": "Graduate & Professional Studies",
+    "interestTags": [
+      "African Community",
+      "Graduate Studies"
+    ],
+    "goalTags": [
+      "Connect",
+      "Learn"
+    ],
+    "activityTags": [
+      "Peer Support",
+      "Community Building"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=African%20Graduate%20Students%20Association",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=African%20Graduate%20Students%20Association",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "alliteration-club-creating-connection",
+    "name": "Alliteration Club - Creating Connection",
+    "description": "Fosters friendship, empathy, and leadership through community connections, new experiences, and service.",
+    "category": "Social Community",
+    "interestTags": [
+      "Friendship",
+      "Community"
+    ],
+    "goalTags": [
+      "Connect",
+      "Volunteer"
+    ],
+    "activityTags": [
+      "Community Service",
+      "Social Gatherings"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alliteration%20Club%20-%20Creating%20Connection",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alliteration%20Club%20-%20Creating%20Connection",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "alpha-epsilon-delta",
+    "name": "Alpha Epsilon Delta",
+    "description": "Supports premedical scholarship and connections among health-sciences students through speakers, social activities, volunteering, and philanthropy.",
+    "category": "Science & Mathematics",
+    "interestTags": [
+      "Premedicine",
+      "Health Sciences"
+    ],
+    "goalTags": [
+      "Learn",
+      "Connect"
+    ],
+    "activityTags": [
+      "Speakers",
+      "Volunteering"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alpha%20Epsilon%20Delta",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alpha%20Epsilon%20Delta",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": "aed@colorado.edu"
+  },
+  {
+    "id": "alternative-asset-club",
+    "name": "Alternative Asset Club",
+    "description": "Educates students about alternative assets and related careers while building community through club events.",
+    "category": "Business",
+    "interestTags": [
+      "Alternative Assets",
+      "Careers"
+    ],
+    "goalTags": [
+      "Learn",
+      "Connect"
+    ],
+    "activityTags": [
+      "Events",
+      "Career Exploration"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alternative%20Asset%20Club",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alternative%20Asset%20Club",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "american-cancer-society",
+    "name": "American Cancer Society",
+    "description": "Engages students in cancer education, early-detection awareness, and compassionate support for patients and families.",
+    "category": "Community Service & Engagement",
+    "interestTags": [
+      "Cancer Awareness",
+      "Health"
+    ],
+    "goalTags": [
+      "Learn",
+      "Volunteer"
+    ],
+    "activityTags": [
+      "Education",
+      "Community Service"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Cancer%20Society",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Cancer%20Society",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "american-choral-directors-association-cu-boulder-student-chapter",
+    "name": "American Choral Directors Association CU Boulder Student Chapter",
+    "description": "Connects students with choral-directing resources and professional opportunities through education, performance, composition, and advocacy.",
+    "category": "Art, Music & Production",
+    "interestTags": [
+      "Choral Music",
+      "Conducting"
+    ],
+    "goalTags": [
+      "Build Skills",
+      "Connect"
+    ],
+    "activityTags": [
+      "Performance",
+      "Professional Development"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Choral%20Directors%20Association%20CU%20Boulder%20Student%20Chapter",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Choral%20Directors%20Association%20CU%20Boulder%20Student%20Chapter",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "american-institute-of-architecture-students-cu-boulder-chapter",
+    "name": "American Institute of Architecture Students CU Boulder Chapter",
+    "description": "Connects architecture students with professional development, firm and site tours, volunteering, and a wider student network.",
+    "category": "Environmental & Design",
+    "interestTags": [
+      "Architecture",
+      "Design"
+    ],
+    "goalTags": [
+      "Build Skills",
+      "Connect"
+    ],
+    "activityTags": [
+      "Firm Tours",
+      "Volunteering"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Institute%20of%20Architecture%20Students%20CU%20Boulder%20Chapter",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Institute%20of%20Architecture%20Students%20CU%20Boulder%20Chapter",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "american-medical-student-association",
+    "name": "American Medical Student Association",
+    "description": "Builds a pre-health community with medical-professional speakers and guidance on health-care careers, applications, classes, and research.",
+    "category": "Science & Mathematics",
+    "interestTags": [
+      "Pre-Health",
+      "Medicine"
+    ],
+    "goalTags": [
+      "Learn",
+      "Build Skills"
+    ],
+    "activityTags": [
+      "Speakers",
+      "Career Exploration"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Medical%20Student%20Association",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Medical%20Student%20Association",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "american-planning-association-for-students",
+    "name": "American Planning Association for Students",
+    "description": "Connects students with the planning profession through networking, mentorship, career resources, and professional development.",
+    "category": "Environmental & Design",
+    "interestTags": [
+      "Planning",
+      "Community Issues"
+    ],
+    "goalTags": [
+      "Connect",
+      "Build Skills"
+    ],
+    "activityTags": [
+      "Mentorship",
+      "Networking"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Planning%20Association%20for%20Students",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Planning%20Association%20for%20Students",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "anthropology-club",
+    "name": "Anthropology Club",
+    "description": "Builds an anthropology community through guest speakers, social gatherings, and opportunities to explore the subject outside class.",
+    "category": "Cultural & International",
+    "interestTags": [
+      "Anthropology",
+      "Community"
+    ],
+    "goalTags": [
+      "Learn",
+      "Connect"
+    ],
+    "activityTags": [
+      "Speakers",
+      "Social Gatherings"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Anthropology%20Club",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Anthropology%20Club",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "4-13-club",
+    "name": "4:13 Club",
+    "description": "Creates a welcoming Christian fellowship for students to connect, explore religious community, and grow together.",
+    "category": "Religion & Spirituality",
+    "interestTags": [
+      "Christian Fellowship",
+      "Community"
+    ],
+    "goalTags": [
+      "Connect",
+      "Explore"
+    ],
+    "activityTags": [
+      "Fellowship",
+      "Community Building"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=4%3A13%20Club",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=4%3A13%20Club",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "american-society-of-civil-engineers",
+    "name": "American Society of Civil Engineers",
+    "description": "Offers civil engineering professional development and competition teams in concrete canoe, sustainable solutions, timber, construction, and surveying.",
+    "category": "Engineering & Technology",
+    "interestTags": [
+      "Civil Engineering",
+      "Engineering Competitions"
+    ],
+    "goalTags": [
+      "Build Skills",
+      "Compete"
+    ],
+    "activityTags": [
+      "Professional Development",
+      "Competitions"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Society%20of%20Civil%20Engineers",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Society%20of%20Civil%20Engineers",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": "asce@colorado.edu"
+  },
+  {
+    "id": "american-society-of-mechanical-engineers",
+    "name": "American Society of Mechanical Engineers",
+    "description": "Connects mechanical engineering students with professors and industry members through engineering engagement.",
+    "category": "Engineering & Technology",
+    "interestTags": [
+      "Mechanical Engineering",
+      "Industry"
+    ],
+    "goalTags": [
+      "Connect",
+      "Build Skills"
+    ],
+    "activityTags": [
+      "Networking",
+      "Engineering Engagement"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Society%20of%20Mechanical%20Engineers",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Society%20of%20Mechanical%20Engineers",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
   }
 ]

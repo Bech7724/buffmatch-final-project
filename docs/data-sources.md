@@ -4,7 +4,7 @@ Verified on **November 29, 2026** against CU Boulder’s publicly accessible Buf
 
 ## Method
 
-- Opened the public RSO directory and individually opened each of the 20 filtered search URLs below without signing in. Each search returned exactly one matching organization with the exact listed name, RSO classification, category, and visible Mission text. All descriptions in `data/clubs.json` are short **paraphrases of that Mission**, not independent claims about ongoing schedules.
+- Opened the public RSO directory and individually opened each of the 35 filtered search URLs below without signing in. Each search returned exactly one matching organization with the exact listed name, RSO classification, category, and visible Mission text. All descriptions in `data/clubs.json` are short **paraphrases of that Mission**, not independent claims about ongoing schedules.
 - `officialUrl` and `sourceUrl` deliberately point to the **public filtered BuffConnect listing**, where the name, category, and Mission can be viewed. The directory’s profile links redirect anonymous visitors to sign-in, so they are not used as public official URLs. The Mission may be collapsed; expand its button to read it.
 - `category` copies the directory’s RSO category. `interestTags`, `goalTags`, and `activityTags` are **editorial discovery labels**, not asserted as official CU Boulder tags. Likewise, the prose is a human-readable paraphrase, not a verbatim mission statement. The stable `id` is locally generated from the exact name.
 - `commitmentLevel` and `meetingDetails` are `null` for all records: no current semester-specific schedules or commitments were independently established. `contactEmail` is populated only when an address was explicitly printed in that organization’s Mission; otherwise it is `null`. Mission text can contain old term references, so no meeting claim is imported from such references.
@@ -34,6 +34,21 @@ Verified on **November 29, 2026** against CU Boulder’s publicly accessible Buf
 | [18] | Crochet and Conversation | Special Interests and Hobbies | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Crochet%20and%20Conversation) |
 | [19] | American Sign Language Club | Cultural & International | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Sign%20Language%20Club) |
 | [20] | Badminton Club | Recreation, Fitness, & Wellness | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Badminton%20Club) |
+| [22] | Adobe Creative Club | Art, Music & Production | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Adobe%20Creative%20Club) |
+| [23] | Advancing Indigenous People in STEM | Engineering & Technology | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Advancing%20Indigenous%20People%20in%20STEM) |
+| [24] | African Graduate Students Association | Graduate & Professional Studies | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=African%20Graduate%20Students%20Association) |
+| [25] | Alliteration Club - Creating Connection | Social Community | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alliteration%20Club%20-%20Creating%20Connection) |
+| [26] | Alpha Epsilon Delta | Science & Mathematics | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alpha%20Epsilon%20Delta) |
+| [27] | Alternative Asset Club | Business | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alternative%20Asset%20Club) |
+| [28] | American Cancer Society | Community Service & Engagement | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Cancer%20Society) |
+| [29] | American Choral Directors Association CU Boulder Student Chapter | Art, Music & Production | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Choral%20Directors%20Association%20CU%20Boulder%20Student%20Chapter) |
+| [30] | American Institute of Architecture Students CU Boulder Chapter | Environmental & Design | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Institute%20of%20Architecture%20Students%20CU%20Boulder%20Chapter) |
+| [31] | American Medical Student Association | Science & Mathematics | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Medical%20Student%20Association) |
+| [32] | American Planning Association for Students | Environmental & Design | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Planning%20Association%20for%20Students) |
+| [33] | Anthropology Club | Cultural & International | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Anthropology%20Club) |
+| [34] | 4:13 Club | Religion & Spirituality | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=4%3A13%20Club) |
+| [35] | American Society of Civil Engineers | Engineering & Technology | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Society%20of%20Civil%20Engineers) |
+| [36] | American Society of Mechanical Engineers | Engineering & Technology | [Filtered RSO listing](https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Society%20of%20Mechanical%20Engineers) |
 
 ## Sources
 
@@ -58,3 +73,18 @@ Verified on **November 29, 2026** against CU Boulder’s publicly accessible Buf
 [19] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Sign%20Language%20Club
 [20] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Badminton%20Club
 [21] https://www.colorado.edu/involvement/directory — Organization Directory | CU Boulder Center for Student Involvement
+[22] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Adobe%20Creative%20Club
+[23] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Advancing%20Indigenous%20People%20in%20STEM
+[24] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=African%20Graduate%20Students%20Association
+[25] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alliteration%20Club%20-%20Creating%20Connection
+[26] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alpha%20Epsilon%20Delta
+[27] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alternative%20Asset%20Club
+[28] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Cancer%20Society
+[29] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Choral%20Directors%20Association%20CU%20Boulder%20Student%20Chapter
+[30] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Institute%20of%20Architecture%20Students%20CU%20Boulder%20Chapter
+[31] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Medical%20Student%20Association
+[32] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Planning%20Association%20for%20Students
+[33] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Anthropology%20Club
+[34] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=4%3A13%20Club
+[35] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Society%20of%20Civil%20Engineers
+[36] https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Society%20of%20Mechanical%20Engineers
