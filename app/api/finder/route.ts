@@ -41,7 +41,7 @@ async function candidates(clubs: Club[], query: string, key: string): Promise<Cl
 export async function POST(request: Request) {
   let payload: { message?: unknown; history?: unknown; preferences?: Preferences };
   try { payload = await request.json(); } catch { return Response.json({ error: 'Invalid JSON' }, { status: 400 }); }
-  if (typeof payload.message !== 'string' || !payload.message.trim() || payload.message.length > 500) return Response.json({ error: 'Enter a message of 1–500 characters.' }, { status: 400 });
+  if (!payload || typeof payload !== 'object' || typeof payload.message !== 'string' || !payload.message.trim() || payload.message.length > 500) return Response.json({ error: 'Enter a message of 1–500 characters.' }, { status: 400 });
   const clubs = await loadClubs();
   if (!clubs.length) return Response.json({ mode: 'baseline', message: 'The verified club catalog is not available yet.', matches: [] });
   const history = Array.isArray(payload.history) ? payload.history.slice(-6).filter((item: unknown) => item && typeof item === 'object' && 'role' in item && 'content' in item && (item.role === 'user' || item.role === 'assistant') && typeof item.content === 'string').map((item: { role: string; content: string }) => ({ role: item.role, content: item.content.slice(0, 500) })) : [];
