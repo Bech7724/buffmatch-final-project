@@ -1,0 +1,192 @@
+[
+  {
+    "id": "climbing-newcomer",
+    "preferences": {
+      "interests": [
+        "Outdoors"
+      ],
+      "goals": [
+        "Explore"
+      ],
+      "activity": null,
+      "commitment": null
+    },
+    "acceptableIds": [
+      "alpine-club-at-cu"
+    ]
+  },
+  {
+    "id": "pottery-maker",
+    "preferences": {
+      "interests": [
+        "Ceramics"
+      ],
+      "goals": [
+        "Create"
+      ],
+      "activity": null,
+      "commitment": null
+    },
+    "acceptableIds": [
+      "cu-ceramics-club"
+    ]
+  },
+  {
+    "id": "startup-curious",
+    "preferences": {
+      "interests": [
+        "Startups"
+      ],
+      "goals": [
+        "Learn"
+      ],
+      "activity": null,
+      "commitment": null
+    },
+    "acceptableIds": [
+      "boulder-venture-club"
+    ]
+  },
+  {
+    "id": "board-game-social",
+    "preferences": {
+      "interests": [
+        "Board Games"
+      ],
+      "goals": [
+        "Connect"
+      ],
+      "activity": null,
+      "commitment": null
+    },
+    "acceptableIds": [
+      "cu-board-game-club"
+    ]
+  },
+  {
+    "id": "sustainability-volunteer",
+    "preferences": {
+      "interests": [
+        "Sustainability"
+      ],
+      "goals": [
+        "Volunteer"
+      ],
+      "activity": null,
+      "commitment": null
+    },
+    "acceptableIds": [
+      "cu-farm-garden-club"
+    ]
+  },
+  {
+    "id": "swing-dancer",
+    "preferences": {
+      "interests": [
+        "Dance"
+      ],
+      "goals": [
+        "Connect"
+      ],
+      "activity": null,
+      "commitment": null
+    },
+    "acceptableIds": [
+      "cu-boulder-swing-dance"
+    ]
+  },
+  {
+    "id": "global-debate",
+    "preferences": {
+      "interests": [
+        "International Affairs"
+      ],
+      "goals": [
+        "Build Skills"
+      ],
+      "activity": null,
+      "commitment": null
+    },
+    "acceptableIds": [
+      "cu-model-united-nations"
+    ]
+  },
+  {
+    "id": "writer",
+    "preferences": {
+      "interests": [
+        "Creative Writing"
+      ],
+      "goals": [
+        "Create"
+      ],
+      "activity": null,
+      "commitment": null
+    },
+    "acceptableIds": [
+      "amuse-creative-writing-club"
+    ]
+  },
+  {
+    "id": "asl-learner",
+    "preferences": {
+      "interests": [
+        "ASL"
+      ],
+      "goals": [
+        "Learn"
+      ],
+      "activity": null,
+      "commitment": null
+    },
+    "acceptableIds": [
+      "american-sign-language-club"
+    ]
+  },
+  {
+    "id": "badminton-player",
+    "preferences": {
+      "interests": [
+        "Badminton"
+      ],
+      "goals": [
+        "Play"
+      ],
+      "activity": null,
+      "commitment": null
+    },
+    "acceptableIds": [
+      "badminton-club"
+    ]
+  },
+  {
+    "id": "arts-and-crafts",
+    "preferences": {
+      "interests": [
+        "Art",
+        "Crochet"
+      ],
+      "goals": [
+        "Create"
+      ],
+      "activity": null,
+      "commitment": null
+    },
+    "acceptableIds": [
+      "crochet-and-conversation",
+      "cu-ceramics-club"
+    ]
+  },
+  {
+    "id": "no-catalog-fit",
+    "preferences": {
+      "interests": [
+        "Underwater Basket Weaving"
+      ],
+      "goals": [],
+      "activity": null,
+      "commitment": null
+    },
+    "acceptableIds": []
+  }
+]
