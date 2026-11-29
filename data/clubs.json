@@ -1,0 +1,501 @@
+[
+  {
+    "id": "cu-ceramics-club",
+    "name": "CU Ceramics Club",
+    "description": "Facilitates ceramics-related programming and community-building for CU Boulder students.",
+    "category": "Art, Music & Production",
+    "interestTags": [
+      "Ceramics",
+      "Art"
+    ],
+    "goalTags": [
+      "Connect",
+      "Create"
+    ],
+    "activityTags": [
+      "Creative Projects",
+      "Events"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Ceramics%20Club",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Ceramics%20Club",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "boulder-venture-club",
+    "name": "Boulder Venture Club",
+    "description": "Connects students with startups and venture capital through speakers, investment competitions, club meetings, and a student-run venture fund.",
+    "category": "Business",
+    "interestTags": [
+      "Startups",
+      "Venture Capital"
+    ],
+    "goalTags": [
+      "Learn",
+      "Build Skills"
+    ],
+    "activityTags": [
+      "Speakers",
+      "Competitions"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Boulder%20Venture%20Club",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Boulder%20Venture%20Club",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "circle-k-international",
+    "name": "Circle K International",
+    "description": "A collegiate service organization that supports community service, leadership development, and volunteer projects with local and student organizations.",
+    "category": "Community Service & Engagement",
+    "interestTags": [
+      "Community Service",
+      "Leadership"
+    ],
+    "goalTags": [
+      "Volunteer",
+      "Connect"
+    ],
+    "activityTags": [
+      "Service Projects",
+      "Community Outreach"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Circle%20K%20International",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Circle%20K%20International",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "african-student-association",
+    "name": "African Student Association",
+    "description": "Promotes Pan-Africanism and builds community among African and Black-identifying students at CU Boulder.",
+    "category": "Cultural & International",
+    "interestTags": [
+      "African Culture",
+      "Community"
+    ],
+    "goalTags": [
+      "Connect",
+      "Celebrate Culture"
+    ],
+    "activityTags": [
+      "Community Events"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=African%20Student%20Association",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=African%20Student%20Association",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "cu-boulder-swing-dance",
+    "name": "CU Boulder Swing Dance",
+    "description": "Brings students together around swing dancing through lessons, practice sessions, and open dances.",
+    "category": "Dance & Performance",
+    "interestTags": [
+      "Swing Dance",
+      "Dance"
+    ],
+    "goalTags": [
+      "Learn",
+      "Connect"
+    ],
+    "activityTags": [
+      "Dance Lessons",
+      "Social Dancing"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Boulder%20Swing%20Dance",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Boulder%20Swing%20Dance",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "ai-development-club",
+    "name": "AI Development Club",
+    "description": "Teaches students to develop and train artificial intelligence models, including creative and conversational applications, and participates in AI competitions.",
+    "category": "Engineering & Technology",
+    "interestTags": [
+      "Artificial Intelligence",
+      "Technology"
+    ],
+    "goalTags": [
+      "Learn",
+      "Build Skills"
+    ],
+    "activityTags": [
+      "Projects",
+      "Competitions"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=AI%20Development%20Club",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=AI%20Development%20Club",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "cu-farm-garden-club",
+    "name": "CU Farm & Garden Club",
+    "description": "Manages community gardens, teaches permaculture and organic growing, and organizes local farm volunteering; produce is donated to students and community members.",
+    "category": "Environmental & Design",
+    "interestTags": [
+      "Gardening",
+      "Sustainability"
+    ],
+    "goalTags": [
+      "Learn",
+      "Volunteer"
+    ],
+    "activityTags": [
+      "Gardening",
+      "Farm Volunteering"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Farm%20%26%20Garden%20Club",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Farm%20%26%20Garden%20Club",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": "farmclub@colorado.edu"
+  },
+  {
+    "id": "cu-board-game-club",
+    "name": "CU Board Game Club",
+    "description": "Offers a place to relax and meet other students while playing a broad selection of board games.",
+    "category": "Gaming (Video, Cards, Tabletop, etc)",
+    "interestTags": [
+      "Board Games",
+      "Gaming"
+    ],
+    "goalTags": [
+      "Connect",
+      "Have Fun"
+    ],
+    "activityTags": [
+      "Board Games",
+      "Social Gatherings"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Board%20Game%20Club",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Board%20Game%20Club",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "cu-model-united-nations",
+    "name": "CU Model United Nations",
+    "description": "Gives students a forum to debate world affairs and propose solutions, and attends Model UN conferences.",
+    "category": "Government & Politics",
+    "interestTags": [
+      "International Affairs",
+      "Debate"
+    ],
+    "goalTags": [
+      "Learn",
+      "Build Skills"
+    ],
+    "activityTags": [
+      "Debates",
+      "Conferences"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Model%20United%20Nations",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Model%20United%20Nations",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": "modelun@colorado.edu"
+  },
+  {
+    "id": "aerospace-graduate-student-organization",
+    "name": "Aerospace Graduate Student Organization",
+    "description": "Connects aerospace graduate students with faculty, industry, and the local community through social, mentoring, professional-development, and outreach activities.",
+    "category": "Graduate & Professional Studies",
+    "interestTags": [
+      "Aerospace",
+      "Graduate Studies"
+    ],
+    "goalTags": [
+      "Connect",
+      "Build Skills"
+    ],
+    "activityTags": [
+      "Mentoring",
+      "Outreach"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Aerospace%20Graduate%20Student%20Organization",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Aerospace%20Graduate%20Student%20Organization",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "amuse-creative-writing-club",
+    "name": "Amuse Creative Writing Club",
+    "description": "Provides a welcoming space for creative writing, workshopping, writing prompts, and games.",
+    "category": "Humanities, Writing and Publications",
+    "interestTags": [
+      "Creative Writing",
+      "Literature"
+    ],
+    "goalTags": [
+      "Create",
+      "Connect"
+    ],
+    "activityTags": [
+      "Writing Workshops",
+      "Creative Games"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Amuse%20Creative%20Writing%20Club",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Amuse%20Creative%20Writing%20Club",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": "amuse@colorado.edu"
+  },
+  {
+    "id": "cu-mock-trial",
+    "name": "CU Mock Trial",
+    "description": "Undergraduates prepare and perform lawyer and witness roles in competitive mock-trial cases while developing public-speaking skills.",
+    "category": "Law & Law School",
+    "interestTags": [
+      "Law",
+      "Public Speaking"
+    ],
+    "goalTags": [
+      "Compete",
+      "Build Skills"
+    ],
+    "activityTags": [
+      "Mock Trials",
+      "Competitions"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Mock%20Trial",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Mock%20Trial",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": "cumocktrial@colorado.edu"
+  },
+  {
+    "id": "alpine-club-at-cu",
+    "name": "Alpine Club at CU",
+    "description": "Builds a community of climbers at different experience levels through group trips, clinics, speakers, and outreach.",
+    "category": "Recreation, Fitness, & Wellness",
+    "interestTags": [
+      "Climbing",
+      "Outdoors"
+    ],
+    "goalTags": [
+      "Explore",
+      "Connect"
+    ],
+    "activityTags": [
+      "Outdoor Trips",
+      "Clinics"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alpine%20Club%20at%20CU",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alpine%20Club%20at%20CU",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "cu-boulder-hillel",
+    "name": "CU Boulder Hillel",
+    "description": "Offers Jewish community, learning, service opportunities, and Israel engagement for students at CU Boulder.",
+    "category": "Religion & Spirituality",
+    "interestTags": [
+      "Jewish Life",
+      "Community"
+    ],
+    "goalTags": [
+      "Connect",
+      "Learn"
+    ],
+    "activityTags": [
+      "Community Events",
+      "Service"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Boulder%20Hillel",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Boulder%20Hillel",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "cu-astronomy-club",
+    "name": "CU Astronomy Club",
+    "description": "Explores astronomy and space sciences through events, faculty seminars, guest speakers, and stargazing trips.",
+    "category": "Science & Mathematics",
+    "interestTags": [
+      "Astronomy",
+      "Space"
+    ],
+    "goalTags": [
+      "Learn",
+      "Explore"
+    ],
+    "activityTags": [
+      "Stargazing",
+      "Speakers"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Astronomy%20Club",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Astronomy%20Club",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "best-buddies",
+    "name": "Best Buddies",
+    "description": "Builds one-on-one friendships with people with intellectual or developmental disabilities and holds chapter events.",
+    "category": "Social Community",
+    "interestTags": [
+      "Inclusion",
+      "Friendship"
+    ],
+    "goalTags": [
+      "Connect",
+      "Volunteer"
+    ],
+    "activityTags": [
+      "Buddy Pairs",
+      "Chapter Events"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Best%20Buddies",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Best%20Buddies",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "buffs-for-reproductive-rights",
+    "name": "Buffs for Reproductive Rights",
+    "description": "Educates the campus community about reproductive health and rights and organizes pro-choice advocacy.",
+    "category": "Social Justice & Activism",
+    "interestTags": [
+      "Reproductive Rights",
+      "Health"
+    ],
+    "goalTags": [
+      "Advocate",
+      "Learn"
+    ],
+    "activityTags": [
+      "Education",
+      "Advocacy"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Buffs%20for%20Reproductive%20Rights",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Buffs%20for%20Reproductive%20Rights",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "crochet-and-conversation",
+    "name": "Crochet and Conversation",
+    "description": "Brings crocheters, knitters, and beginners together to socialize while working on personal or group projects.",
+    "category": "Special Interests and Hobbies",
+    "interestTags": [
+      "Crochet",
+      "Knitting"
+    ],
+    "goalTags": [
+      "Create",
+      "Connect"
+    ],
+    "activityTags": [
+      "Craft Projects",
+      "Social Gatherings"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Crochet%20and%20Conversation",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Crochet%20and%20Conversation",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "american-sign-language-club",
+    "name": "American Sign Language Club",
+    "description": "Helps students learn American Sign Language and Deaf culture through signs, games, conversations, and community involvement.",
+    "category": "Cultural & International",
+    "interestTags": [
+      "ASL",
+      "Deaf Culture"
+    ],
+    "goalTags": [
+      "Learn",
+      "Connect"
+    ],
+    "activityTags": [
+      "Language Practice",
+      "Games"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Sign%20Language%20Club",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Sign%20Language%20Club",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  },
+  {
+    "id": "badminton-club",
+    "name": "Badminton Club",
+    "description": "Builds a welcoming badminton community through recreational and competitive play for students of different skill levels.",
+    "category": "Recreation, Fitness, & Wellness",
+    "interestTags": [
+      "Badminton",
+      "Sports"
+    ],
+    "goalTags": [
+      "Play",
+      "Connect"
+    ],
+    "activityTags": [
+      "Recreational Play",
+      "Competitive Play"
+    ],
+    "commitmentLevel": null,
+    "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Badminton%20Club",
+    "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Badminton%20Club",
+    "lastVerifiedAt": "2026-11-29",
+    "isVerified": true,
+    "meetingDetails": null,
+    "contactEmail": null
+  }
+]
