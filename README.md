@@ -5,7 +5,7 @@
 ## What runs today
 
 - Four-step interest/goal/activity quiz and deterministic top-three vibe board with grounded, source-derived club descriptions.
-- Browse 20 publicly listed organizations, search and filter, read detail views, save favorites across refreshes, and edit interests.
+- Browse 35 publicly listed organizations, search and filter, read detail views, save favorites across refreshes, and edit interests.
 - Conversational Finder interface with server-side candidate retrieval and a clearly labeled **baseline fallback** when live services are unavailable.
 - Server integration code for class 9001 chat and 9002 embeddings; **these have not been proven against the live course endpoints**. Club artwork is still placeholders; a one-club-at-a-time 9006 generation script exists but has not been run against the service.
 
