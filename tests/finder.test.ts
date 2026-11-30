@@ -30,3 +30,9 @@ test('response validation rejects fabricated and duplicate IDs', () => {
   assert.throws(() => validateFinderResponse('{"matches":[{"club_id":"outdoor","why_it_fits":"A"},{"club_id":"outdoor","why_it_fits":"B"}],"follow_up":null}', clubs), /duplicate/i);
   assert.deepEqual(validateFinderResponse('{"matches":[{"club_id":"music","why_it_fits":"You like music."}],"follow_up":null}', clubs).matches, [{ id: 'music', whyItFits: 'You like music.' }]);
 });
+
+test('an empty model result requires a meaningful clarification', () => {
+  assert.throws(() => validateFinderResponse('{"matches":[],"follow_up":null}', clubs), /clarification/);
+  assert.throws(() => validateFinderResponse('{"matches":[],"follow_up":"   "}', clubs), /clarification/);
+  assert.equal(validateFinderResponse('{"matches":[],"follow_up":"What activity interests you?"}', clubs).followUp, 'What activity interests you?');
+});

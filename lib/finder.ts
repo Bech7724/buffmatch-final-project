@@ -21,7 +21,7 @@ export function lexicalCandidates(clubs: Club[], query: string, limit = 8): Club
 export function validateFinderResponse(raw: string, shortlist: Club[]): { matches: { id: string; whyItFits: string }[]; followUp: string | null } {
   let parsed: unknown;
   try { parsed = JSON.parse(raw); } catch { throw new Error('Invalid JSON from model'); }
-  if (!parsed || typeof parsed !== 'object' || !('matches' in parsed) || !Array.isArray(parsed.matches) || parsed.matches.length > 3) throw new Error('Invalid matches shape');
+  if (!parsed || typeof parsed !== 'object' || !('matches' in parsed) || !Array.isArray(parsed.matches) || parsed.matches.length > 5) throw new Error('Invalid matches shape');
   const data = parsed as { matches: unknown[]; follow_up?: unknown };
   const known = new Set(shortlist.map(c => c.id)), seen = new Set<string>();
   const matches = data.matches.map(value => {
@@ -34,6 +34,7 @@ export function validateFinderResponse(raw: string, shortlist: Club[]): { matche
     return { id: match.club_id, whyItFits: match.why_it_fits.trim() };
   });
   if (data.follow_up != null && (typeof data.follow_up !== 'string' || data.follow_up.length > 250)) throw new Error('Invalid follow-up');
+  if (!matches.length && (typeof data.follow_up !== 'string' || !data.follow_up.trim())) throw new Error('A clarification is required for empty matches');
   if (matches.length && data.follow_up) throw new Error('Matches and follow-up cannot coexist');
   return { matches, followUp: (data.follow_up as string | null) || null };
 }

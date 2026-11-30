@@ -19,3 +19,11 @@ test('catalog rejects duplicate IDs, non-HTTPS links, and unverified entries', (
   assert.throws(() => validateCatalog([{ ...valid, officialUrl: 'http://example.com' }]), /https/i);
   assert.throws(() => validateCatalog([{ ...valid, isVerified: false }]), /verified/i);
 });
+
+
+test('catalog rejects fabricated or malformed richer details', () => {
+  assert.throws(() => validateCatalog([{ ...valid, memberCount: -1 }]), /member count/);
+  assert.throws(() => validateCatalog([{ ...valid, contactNames: [3] }]), /contact/);
+  assert.throws(() => validateCatalog([{ ...valid, contactEmail: 'invalid' }]), /email/);
+  assert.throws(() => validateCatalog([{ ...valid, imagePath: 'https://untrusted.example/image.png' }]), /image/);
+});

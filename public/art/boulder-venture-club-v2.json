@@ -1,0 +1,8 @@
+{
+  "clubId": "boulder-venture-club",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "promptVersion": "v2",
+  "prompt": "A small group of students exchanging startup ideas around a table with blank sticky notes, a simple unmarked prototype and a laptop with abstract geometric shapes on its screen. Textured cut-paper illustration, restrained forest green and mustard gold, warm cream background, beautiful clear focal composition, square artwork. Pure pictorial scene, completely text-free. Absolutely no text, letters, numbers, captions, titles, typography, logos, watermarks, badges, signs, posters, labels or written marks anywhere.",
+  "generatedAt": "2026-11-30T17:32:47.268Z"
+}

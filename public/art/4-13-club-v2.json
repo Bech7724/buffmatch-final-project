@@ -1,0 +1,8 @@
+{
+  "clubId": "4-13-club",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "promptVersion": "v2",
+  "prompt": "Students sharing a welcoming Christian fellowship conversation in a cozy room with a small plain wooden cross on a side table, warm light and diverse friendly faces, no books with visible writing. Textured cut-paper illustration, restrained forest green and mustard gold, warm cream background, beautiful clear focal composition, square artwork. Pure pictorial scene, completely text-free. Absolutely no text, letters, numbers, captions, titles, typography, logos, watermarks, badges, signs, posters, labels or written marks anywhere.",
+  "generatedAt": "2026-11-30T17:33:05.665Z"
+}

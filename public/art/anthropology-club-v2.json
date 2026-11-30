@@ -1,0 +1,8 @@
+{
+  "clubId": "anthropology-club",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "promptVersion": "v2",
+  "prompt": "University students discussing a small collection of replica pottery artifacts, a globe and archaeological tools on a seminar table, curious thoughtful learning atmosphere. Textured cut-paper illustration, restrained forest green and mustard gold, warm cream background, beautiful clear focal composition, square artwork. Pure pictorial scene, completely text-free. Absolutely no text, letters, numbers, captions, titles, typography, logos, watermarks, badges, signs, posters, labels or written marks anywhere.",
+  "generatedAt": "2026-11-30T17:33:05.077Z"
+}

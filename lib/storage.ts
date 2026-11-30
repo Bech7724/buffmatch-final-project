@@ -1,6 +1,6 @@
 import type { Club, Preferences } from './ranking';
 
-const EMPTY: Preferences = { interests: [], goals: [], activity: null, commitment: null, written: '' };
+const EMPTY: Preferences = { interests: [], goals: [], activity: null, commitment: null, activities: [], commitments: [], written: '' };
 const record = (value: unknown): value is Record<string, unknown> => value !== null && typeof value === 'object' && !Array.isArray(value);
 
 function choices(input: unknown, supported: Set<string>, limit: number): string[] {
@@ -13,12 +13,13 @@ export function parsePreferences(input: unknown, clubs: Club[]): Preferences {
   const interests = new Set(clubs.flatMap(club => club.interestTags));
   const goals = new Set(clubs.flatMap(club => club.goalTags));
   const activities = new Set(clubs.flatMap(club => club.activityTags));
-  const commitments = new Set(clubs.map(club => club.commitmentLevel).filter((value): value is string => !!value));
+  const commitments = new Set(['low', 'medium', 'high', 'flexible']);
   return {
-    interests: choices(input.interests, interests, 5),
-    goals: choices(input.goals, goals, 2),
-    activity: typeof input.activity === 'string' && activities.has(input.activity) ? input.activity : null,
-    commitment: typeof input.commitment === 'string' && commitments.has(input.commitment) ? input.commitment : null,
+    interests: choices(input.interests, interests, interests.size),
+    goals: choices(input.goals, goals, goals.size),
+    activity: null, commitment: null,
+    activities: choices(input.activities ?? (typeof input.activity === 'string' ? [input.activity] : []), activities, activities.size),
+    commitments: choices(input.commitments ?? (typeof input.commitment === 'string' ? [input.commitment] : []), commitments, commitments.size),
     written: typeof input.written === 'string' ? input.written.slice(0, 500) : '',
   };
 }

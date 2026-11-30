@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { rankClubs, type Club } from '../lib/ranking';
+import { rankClubs, recommendClubs, type Club } from '../lib/ranking';
 
 const club = (id: string, interests: string[], goals: string[] = [], activity: string[] = [], commitment: string | null = null): Club => ({
   id, name: id, description: 'A student organization.', category: 'Community',
@@ -31,12 +31,31 @@ test('ranking explanation names a catalog-backed goal without awkward grammar', 
   assert.doesNotMatch(result[0].reason, /goal to Connect/);
 });
 
-test('ranking rewards supported interests and goals, returns at most three, and breaks ties stably', () => {
+test('ranking rewards supported interests and goals, returns up to five, and breaks ties stably', () => {
   const result = rankClubs([
     club('z', ['music']), club('a', ['music'], ['make friends']), club('b', ['music']),
     club('irrelevant', ['sports']), club('extra', ['music']),
   ], { interests: ['music'], goals: ['make friends'], activity: null, commitment: null });
-  assert.deepEqual(result.map(match => match.club.id), ['a', 'b', 'extra']);
-  assert.deepEqual(result.map(match => match.score), [5, 3, 3]);
+  assert.deepEqual(result.map(match => match.club.id), ['a', 'b', 'extra', 'z']);
+  assert.deepEqual(result.map(match => match.score), [5, 3, 3, 3]);
   assert.match(result[0].reason, /music/);
+});
+
+
+test('five suggestions keep direct matches first and label alternatives honestly', () => {
+  const clubs = [club('direct', ['music']), club('related', ['music-production']), ...['a','b','c','d'].map(id => club(id, ['sports']))];
+  const result = recommendClubs(clubs, { interests: ['music'], goals: [], activities: [], commitments: [] });
+  assert.equal(result.length, 5);
+  assert.equal(new Set(result.map(x => x.club.id)).size, 5);
+  assert.equal(result[0].club.id, 'direct');
+  assert.equal(result[0].kind, 'match');
+  assert.ok(result.slice(1).every(x => x.kind !== 'match'));
+  const unrelated = recommendClubs(clubs, { interests: ['no-such-interest'], goals: [] });
+  assert.equal(unrelated.length, 5);
+  assert.ok(unrelated.every(x => x.kind === 'explore'));
+  assert.equal(recommendClubs([], { interests: [], goals: [] }).length, 0);
+});
+test('multiple activities count once each and unknown commitment never counts', () => {
+  const result = rankClubs([club('a', ['music'], [], ['practice','performance'])], { interests: ['music'], goals: [], activities: ['practice','performance','practice'], commitments: ['low','high'] });
+  assert.equal(result[0].score, 5);
 });

@@ -14,32 +14,79 @@ export type Club = {
   meetingDetails: string | null;
   contactEmail: string | null;
   imagePath?: string | null;
+  detailedDescription?: string;
+  contactNames?: string[];
+  contactUrl?: string;
+  memberCount?: number | null;
+  listingStatus?: string;
+  joiningInfo?: string;
+  highlights?: string[];
 };
 
 export type Preferences = {
   interests: string[];
   goals: string[];
-  activity: string | null;
-  commitment: string | null;
+  activity?: string | null;
+  activities?: string[];
+  commitment?: string | null;
+  commitments?: string[];
   written?: string;
 };
 
-export type Match = { club: Club; score: number; reason: string };
+export type Match = { club: Club; score: number; reason: string; kind?: 'match' | 'similar' | 'explore' };
 
 export function rankClubs(clubs: Club[], preferences: Preferences): Match[] {
   return clubs.map(club => {
     const interests = [...new Set(preferences.interests)].filter(tag => club.interestTags.includes(tag));
     const goals = [...new Set(preferences.goals)].filter(tag => club.goalTags.includes(tag));
-    const activity = preferences.activity && club.activityTags.includes(preferences.activity) ? preferences.activity : null;
-    const commitment = preferences.commitment && club.commitmentLevel === preferences.commitment ? preferences.commitment : null;
-    const score = interests.length * 3 + goals.length * 2 + Number(!!activity) + Number(!!commitment);
+    const activity = selectedActivities(preferences).filter(tag => club.activityTags.includes(tag));
+    const commitment = club.commitmentLevel && selectedCommitments(preferences).includes(club.commitmentLevel) ? club.commitmentLevel : null;
+    const score = interests.length * 3 + goals.length * 2 + activity.length + Number(!!commitment);
     const reasons: string[] = [];
     if (interests.length) reasons.push(`your interest in ${interests.join(' and ')}`);
     if (goals.length) reasons.push(`your goal: ${goals.join(' and ')}`);
-    if (activity) reasons.push(`your preferred activity: ${activity}`);
+    if (activity.length) reasons.push(`your preferred activities: ${activity.join(', ')}`);
     if (commitment) reasons.push(`your ${commitment} commitment preference`);
     return { club, score, interestCount: interests.length, reason: reasons.length ? `Based on ${reasons.join('; ')}. ${club.description}` : '' };
   }).filter(match => match.score > 0 && (!preferences.interests.length || match.interestCount > 0))
     .sort((a, b) => b.score - a.score || a.club.name.localeCompare(b.club.name) || a.club.id.localeCompare(b.club.id))
-    .slice(0, 3);
+    .slice(0, 5);
+}
+
+export const RECOMMENDATION_COUNT = 5;
+export const selectedActivities = (p: Preferences) => [...new Set(p.activities ?? (p.activity ? [p.activity] : []))];
+export const selectedCommitments = (p: Preferences) => [...new Set(p.commitments ?? (p.commitment ? [p.commitment] : []))];
+
+// Editorial topic links broaden alternatives without claiming the same activity or eligibility.
+const TOPICS: Record<string, RegExp> = {
+  'outdoor exploration': /outdoor|climbing|garden|stargazing|astronomy|permaculture|sustainab/i,
+  'movement and recreation': /sport|badminton|fitness|dance|climbing|recreational play/i,
+  'creative activities': /art, music|creative|design|ceramic|writing|choral|craft|crochet|knitting/i,
+  'technology and engineering': /technology|engineering|aerospace|artificial intelligence|software|stem/i,
+  'service and advocacy': /volunteer|service projects|community service|advocacy|outreach/i,
+  'professional learning': /business|career|professional development|investment|venture|premedic|pre-health/i,
+};
+const clubTopics = (club: Club) => Object.entries(TOPICS).filter(([, pattern]) => pattern.test([club.category, club.description, ...club.interestTags, ...club.activityTags].join(' '))).map(([topic]) => topic);
+
+/** Keep genuine matches first; fill the remaining slots without inventing a fit. */
+export function completeRecommendations(clubs: Club[], direct: Match[], limit = RECOMMENDATION_COUNT): Match[] {
+  const unique = [...new Map(direct.map(match => [match.club.id, { ...match, kind: 'match' as const }])).values()].slice(0, limit);
+  const ids = new Set(unique.map(match => match.club.id));
+  const interests = new Set(unique.flatMap(match => match.club.interestTags));
+  const activities = new Set(unique.flatMap(match => match.club.activityTags));
+  const categories = new Set(unique.map(match => match.club.category));
+  const topics = new Set(unique.flatMap(match => clubTopics(match.club)));
+  const extras = clubs.filter(club => !ids.has(club.id)).map(club => {
+    const sharedInterests = club.interestTags.filter(tag => interests.has(tag));
+    const sharedActivities = club.activityTags.filter(tag => activities.has(tag));
+    const category = categories.has(club.category);
+    const sharedTopics = clubTopics(club).filter(topic => topics.has(topic));
+    const score = sharedTopics.length * 3 + sharedInterests.length * 4 + sharedActivities.length * 2 + (category ? 12 : 0);
+    const reason = score ? `Similar option: ${category ? `shares the ${club.category} category` : sharedInterests.length || sharedActivities.length ? `shares ${[...sharedInterests, ...sharedActivities].join(', ')}` : `has a related ${sharedTopics.join(' / ')} theme`} with a result above. ${club.description}` : `Explore another interest: this is not a direct match to your request. ${club.description}`;
+    return { club, score, reason, kind: score ? 'similar' as const : 'explore' as const };
+  }).sort((a, b) => b.score - a.score || clubs.findIndex(c => c.id === a.club.id) - clubs.findIndex(c => c.id === b.club.id));
+  return [...unique, ...extras.slice(0, Math.max(0, limit - unique.length))];
+}
+export function recommendClubs(clubs: Club[], preferences: Preferences): Match[] {
+  return completeRecommendations(clubs, rankClubs(clubs, preferences));
 }

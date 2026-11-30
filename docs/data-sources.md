@@ -1,3 +1,11 @@
+## November 30, 2026 enrichment
+
+All 35 public filtered listings were rechecked. Expanded descriptions and activity highlights were drafted with the course 9001 text model from the public Mission text and manually reviewed to remove unsupported requirements, old schedule implications and membership guarantees. Named contact officers were read directly from public Contact fields (20 clubs); explicit mission emails are retained for six clubs. Contact links open the official listing; sending a message may require BuffConnect sign-in.
+
+No club membership counts were established from the public listings. `memberCount: null` renders as “Not published in the public listing”; the app does not infer a membership count from campus population, national society figures or event attendance. CU Ceramics Club and American Sign Language Club display a directory registration caveat, preserved as `listingStatus`. A publicly listed RSO is not a certification of current registration, meeting schedule or activity.
+
+New optional fields: `detailedDescription`, `highlights`, `joiningInfo`, `contactNames`, `contactUrl`, `memberCount`, `listingStatus`, and `imagePath`. Artwork metadata and reviewed subject prompts are stored separately from source-backed club facts.
+
 # BuffMatch club data provenance
 
 Verified on **November 29, 2026** against CU Boulder’s publicly accessible BuffConnect **Recognized Student Organization (RSO)** directory.[1] The CU Boulder Center for Student Involvement describes BuffConnect as its evolving organization directory.[21] A listing establishes a current public listing, **not** that a club is meeting on a particular date or will remain active next term.

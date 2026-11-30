@@ -21,14 +21,21 @@ test('finder keeps provider requests server-side and accepts only catalog IDs', 
     throw new Error('Unexpected provider call');
   }) as typeof fetch;
   try {
-    const response = await POST(new Request('http://localhost/api/finder', { method: 'POST', body: JSON.stringify({ message: 'I want to go hiking' }) }));
+    const response = await POST(new Request('http://localhost/api/finder', { method: 'POST', body: JSON.stringify({ message: 'I want to go hiking', preferences: { interests: ['Outdoors'], goals: ['Explore'], activities: ['Outdoor Trips','Clinics'], commitments: ['low','medium'], written: 'FICTIONAL_WRITTEN_MARKER' } }) }));
     const data = await response.json();
     assert.equal(data.mode, 'live');
-    assert.deepEqual(data.matches.map((match: { id: string }) => match.id), ['alpine-club-at-cu']);
+    assert.equal(data.matches.length, 5);
+    assert.equal(data.matches[0].id, 'alpine-club-at-cu');
+    assert.equal(data.matches[0].kind, 'match');
+    assert.ok(data.matches.slice(1).every((match: {kind: string}) => match.kind !== 'match'));
     assert.equal(calls.filter(call => call.body.input_type === 'document').length, 1);
     assert.equal(calls.filter(call => call.body.input_type === 'query').length, 1);
     assert.equal(calls.filter(call => call.url.includes('/chat/completions')).length, 1);
     assert.ok(calls.every(call => !call.url.includes(':9000')));
+    assert.ok(calls.find(call => call.body.input_type === 'query')?.body.texts[0].includes('FICTIONAL_WRITTEN_MARKER'));
+    const prompt = calls.find(call => call.url.includes('/chat/completions'))?.body.messages.at(-1).content;
+    assert.match(prompt, /FICTIONAL_WRITTEN_MARKER/);
+    assert.match(prompt, /Outdoor Trips, Clinics/);
   } finally {
     globalThis.fetch = previousFetch;
     for (const [key, value] of [['CLASS_API_KEY', previousKey], ['CLASS_CHAT_BASE_URL', previousChat], ['CLASS_EMBED_BASE_URL', previousEmbed]] as const) {
@@ -55,5 +62,18 @@ test('finder rejects empty requests and keeps browsing available without credent
     assert.equal(response.status, 200);
     assert.equal(data.mode, 'baseline');
     assert.equal(Array.isArray(data.matches), true);
+    assert.equal(data.matches.length, 5);
+  } finally { if (previous === undefined) delete process.env.CLASS_API_KEY; else process.env.CLASS_API_KEY = previous; }
+});
+
+
+test('no exact Finder fit still returns five catalog alternatives', async () => {
+  const previous = process.env.CLASS_API_KEY;
+  process.env.CLASS_API_KEY = '';
+  try {
+    const response = await POST(new Request('http://localhost/api/finder', { method: 'POST', body: JSON.stringify({ message: 'zzzzquantumflorbing' }) }));
+    const data = await response.json();
+    assert.equal(data.matches.length, 5);
+    assert.ok(data.matches.every((x: {kind: string}) => x.kind === 'explore'));
   } finally { if (previous === undefined) delete process.env.CLASS_API_KEY; else process.env.CLASS_API_KEY = previous; }
 });

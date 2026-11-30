@@ -1,0 +1,8 @@
+{
+  "clubId": "american-sign-language-club",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "promptVersion": "v2",
+  "prompt": "Two adult students facing one another and communicating using expressive open hand gestures in a friendly learning setting, focus on listening and connection, no diagrams or instructional symbols. Textured cut-paper illustration, restrained forest green and mustard gold, warm cream background, beautiful clear focal composition, square artwork. Pure pictorial scene, completely text-free. Absolutely no text, letters, numbers, captions, titles, typography, logos, watermarks, badges, signs, posters, labels or written marks anywhere.",
+  "generatedAt": "2026-11-30T17:32:57.275Z"
+}

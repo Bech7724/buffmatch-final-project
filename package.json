@@ -1,1 +1,28 @@
-{"name":"buffmatch","version":"0.1.0","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start","test":"tsx --test tests/*.test.ts tests/*.test.tsx","typecheck":"tsc --noEmit","evaluate:baseline":"tsx scripts/evaluate-baseline.ts","generate:art":"node --env-file=.env.local --import tsx scripts/generate-art.ts"},"dependencies":{"next":"16.4.6","react":"19.3.1","react-dom":"19.3.1","lucide-react":"1.84.0"},"devDependencies":{"@types/node":"^22.15.0","@types/react":"^19.0.0","@types/react-dom":"^19.0.0","typescript":"^5.9.0","tsx":"^4.20.0"}}
+{
+  "name": "buffmatch",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "tsx --test tests/*.test.ts tests/*.test.tsx",
+    "typecheck": "tsc --noEmit",
+    "evaluate:baseline": "tsx scripts/evaluate-baseline.ts",
+    "generate:art": "node --env-file=.env.local --import tsx scripts/generate-art.ts",
+    "test:live": "node --env-file=.env.local --import tsx scripts/smoke-live.ts"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "lucide-react": "1.84.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.0",
+    "tsx": "^4.20.0"
+  }
+}

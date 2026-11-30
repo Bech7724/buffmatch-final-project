@@ -1,0 +1,8 @@
+{
+  "clubId": "circle-k-international",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "promptVersion": "v2",
+  "prompt": "Students volunteering together to pack fresh vegetables and pantry supplies into plain cardboard donation boxes at a community food drive. Textured cut-paper illustration, restrained forest green and mustard gold, warm cream background, beautiful clear focal composition, square artwork. Pure pictorial scene, completely text-free. Absolutely no text, letters, numbers, captions, titles, typography, logos, watermarks, badges, signs, posters, labels or written marks anywhere.",
+  "generatedAt": "2026-11-30T17:32:47.841Z"
+}

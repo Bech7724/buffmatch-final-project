@@ -8,7 +8,7 @@ const catalog = validateCatalog(JSON.parse(await readFile('data/clubs.json','utf
 const profiles = JSON.parse(await readFile('evaluation/profiles.json','utf8')) as Profile[];
 if (profiles.length < 12) throw new Error('Expected at least 12 fixed profiles');
 const rows = profiles.map(profile => {
-  const found = rankClubs(catalog, profile.preferences).map(match => match.club.id);
+  const found = rankClubs(catalog, profile.preferences).slice(0,3).map(match => match.club.id);
   const hit = profile.acceptableIds.length ? found.some(id => profile.acceptableIds.includes(id)) : found.length === 0;
   return { id: profile.id, expected: profile.acceptableIds, top3: found, hit };
 });

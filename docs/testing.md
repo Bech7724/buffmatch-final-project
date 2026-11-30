@@ -29,3 +29,17 @@
 ## Bug log format for future work
 
 Record date, reproduction steps, expected/actual behavior, affected browser, fix or blocker, and retest evidence. Do not mark bugs fixed until the changed user path is exercised again.
+
+## Executed update checks — November 30, 2026
+
+The earlier November 29 access/artwork blockers above are historical and have been resolved for this local update.
+
+- 30 automated tests pass, including five-result composition, honest no-fit alternatives, multiple activity scoring, legacy preference migration, richer-catalog validation, written-answer/provider payloads, and empty-answer clarification validation. Typecheck and production build pass; the 12-profile baseline evaluation still has 11/11 answerable top-three hits and the expected no-match result.
+- Authenticated 9001/9002/9006 model discovery returned HTTP 200 with the advertised models. Query and document embeddings returned finite 2048-dimensional float vectors. Three real fictional-input quiz/Finder cases returned live responses with five distinct clubs; the unavailable-interest case returned five baseline exploration options. Sanitized outputs and timing are recorded in `live-smoke-results.json` and `embedding-smoke-results.json`.
+- All 35 v2 image assets were generated via class 9006, inspected together for subject relevance and absence of lettering, and checked as valid PNG files. A first poster-like batch was rejected and removed from the app. Public pictorial prompts and generation metadata accompany the accepted assets. No built-in or non-course image provider was used.
+- All 35 public directory rows were rechecked. Twenty have named contacts, six expose mission emails, and two show registration caveats. No public membership counts were established. Enriched descriptions were reviewed to remove current-schedule implications, membership guarantees and unsupported joining requirements.
+- Browser production-build checks: a new quiz starts with zero selections; two interests and three goals can be selected; Clinics and Outdoor Trips stay selected together; low and medium time preferences stay selected together. A written climbing/ceramics answer reached live AI and produced a five-card board with loaded images and labeled alternatives.
+- Retake quiz cleared prior selections. Starting a Finder request and immediately starting a new conversation cleared the pending chat and preferences; the My interests screen showed zero selections, including after reload. The saved-club count remained one.
+- Astronomy search showed one exact result plus four separately labeled alternatives. An unmatched search showed zero exact results plus five exploration suggestions. Reset restored the catalog. Alpine detail displayed a richer description, activity highlights, named contacts, an official contact path, source date and an explicit unpublished member count.
+
+Remaining limits: these are smoke/regression checks using fictional inputs, not independent user research or an exhaustive live grounding audit. Full screen-reader, keyboard-only and all-device testing remain. Source dates do not guarantee current registration, schedules or contact responsiveness. Instructor access and Canvas deliverables are separate team tasks.

@@ -1,3 +1,11 @@
+# Verified class-service update — November 30, 2026
+
+The earlier November 29 access blocker described below has been resolved for this local run using the authorized course handout. Authenticated model discovery returned HTTP 200 and the expected model ID for 9001, 9002 and 9006. Document and query calls to 9002 `/v2/embed` each returned HTTP 200 and finite 2048-dimensional float vectors. Real 9001 quiz/Finder requests returned validated live recommendations. Class 9006 generated all 35 reviewed text-free v2 illustrations.
+
+Separate endpoint credentials are supported. The chat template was exercised with `enable_thinking: false`, JSON-object output and a 4096-token budget. Prompt and response evidence uses fictional inputs only; no credentials or model reasoning are committed. See `live-smoke-results.json`, `embedding-smoke-results.json` and per-image public prompt metadata.
+
+The remaining text is historical documentation research from November 29; its “live untested” and zero-request statements describe that earlier session, not the current verified run.
+
 # Course endpoints — integration findings (November 29, 2026)
 
 **Evidence boundary:** The course handout at `C:\Users\Ben\Downloads\class-endpoints (2).txt` supplies the host, ports, model IDs, and per-endpoint authentication field. The request shapes below are **verified against official vLLM/vLLM-Omni documentation and NVIDIA's model card, not against the live course services**.[4][6][7] A read-only `GET /v1/models` probe for 9001/9002/9006 was prepared, but the execution tool denied it before the command ran (approval timeout). Thus **zero HTTP requests completed, zero live successes or HTTP failures were observed**, and availability/authentication/model IDs remain unverified. Do not treat a documentation example as a successful probe.
