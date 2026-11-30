@@ -1,8 +1,0 @@
-{
-  "clubId": "american-medical-student-association",
-  "model": "black-forest-labs/FLUX.2-klein-4B",
-  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
-  "promptVersion": "v2",
-  "prompt": "An adult healthcare professional with a stethoscope speaking with a small group of university students at a career discussion table, blank notebooks and an anatomical model. Textured cut-paper illustration, restrained forest green and mustard gold, warm cream background, beautiful clear focal composition, square artwork. Pure pictorial scene, completely text-free. Absolutely no text, letters, numbers, captions, titles, typography, logos, watermarks, badges, signs, posters, labels or written marks anywhere.",
-  "generatedAt": "2026-11-30T17:33:03.827Z"
-}

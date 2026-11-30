@@ -1,8 +1,0 @@
-{
-  "clubId": "advancing-indigenous-people-in-stem",
-  "model": "black-forest-labs/FLUX.2-klein-4B",
-  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
-  "promptVersion": "v2",
-  "prompt": "Diverse university students examining a small solar-powered engineering prototype on a workbench, supportive collaboration connecting environmental knowledge and modern technology, no ceremonial costume or invented cultural symbols. Textured cut-paper illustration, restrained forest green and mustard gold, warm cream background, beautiful clear focal composition, square artwork. Pure pictorial scene, completely text-free. Absolutely no text, letters, numbers, captions, titles, typography, logos, watermarks, badges, signs, posters, labels or written marks anywhere.",
-  "generatedAt": "2026-11-30T17:32:59.034Z"
-}

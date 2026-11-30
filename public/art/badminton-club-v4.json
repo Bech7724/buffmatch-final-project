@@ -1,0 +1,11 @@
+{
+  "clubId": "badminton-club",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "promptVersion": "v4",
+  "prompt": "Minimal flat illustration made of simple geometric shapes, limited palette of warm cream, deep forest green, mustard gold and soft terracotta, subtle paper grain texture, wide horizontal composition, the subject large and centered in the middle and lower part of the frame, every object resting naturally on a surface with realistic gravity and physical placement, nothing floating or hanging in mid-air, clean confident edges, calm and modern. Purely pictorial and completely wordless, no lettering anywhere, no people. Subject: a badminton racket lying flat on a wooden court floor next to a white feathered shuttlecock resting on the floor, a court line and the net in the background.",
+  "sourceCommit": "2d68dd05ae44a2ea5eb6053f57985231763d6bba",
+  "generationDateReported": "2026-11-30",
+  "provenance": "Imported existing course-generated artwork; original exact generation timestamp not recorded.",
+  "sha256": "7c598f1cb14358e903c2883ffc591c3da760ca814a578cb01e782d33b5729370"
+}

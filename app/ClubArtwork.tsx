@@ -2,10 +2,21 @@
 import { useEffect, useState } from "react";
 import type { Club } from "../lib/ranking";
 
+export function artState(
+  imagePath: string | null | undefined,
+  failed: boolean,
+) {
+  const showImage = Boolean(imagePath) && !failed;
+  return {
+    showImage,
+    label: showImage ? "AI-generated illustration" : "Artwork placeholder",
+  };
+}
+
 export default function ClubArtwork({ club }: { club: Club }) {
   const [failed, setFailed] = useState(false);
   useEffect(() => setFailed(false), [club.imagePath]);
-  const hasImage = !!club.imagePath && !failed;
+  const { showImage: hasImage, label } = artState(club.imagePath, failed);
   return (
     <>
       {hasImage ? (
@@ -24,9 +35,7 @@ export default function ClubArtwork({ club }: { club: Club }) {
           </span>
         </>
       )}
-      <span className="art-label">
-        {hasImage ? "AI-generated illustration" : "Illustration unavailable"}
-      </span>
+      <span className="art-label">{label}</span>
     </>
   );
 }

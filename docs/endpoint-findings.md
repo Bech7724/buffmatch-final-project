@@ -6,7 +6,7 @@ Observed November 30, 2026 with authorized course credentials. All three `/v1/mo
 | ---------- | ----------------------------------------------- | ----------------------------------- | -------------------------------------------------------------------------------------- |
 | Chat       | `http://dobolyi.com:9001/v1/chat/completions`   | `cyankiwi/Qwen3.6-35B-A3B-AWQ-4bit` | `choices[0].message.content`, validated JSON                                           |
 | Embeddings | `http://dobolyi.com:9002/v2/embed`              | `nvidia/Nemotron-3-Embed-1B-BF16`   | `embeddings.float`, finite 2048-dimensional vectors for both query and document inputs |
-| Images     | `http://dobolyi.com:9006/v1/images/generations` | `black-forest-labs/FLUX.2-klein-4B` | Base64 PNG; 35 accepted cached text-free illustrations                                 |
+| Images     | `http://dobolyi.com:9006/v1/images/generations` | `black-forest-labs/FLUX.2-klein-4B` | Base64 PNG; 35 accepted cached text-free illustrations, compressed to WebP             |
 
 The embedding request uses `texts`, `input_type: query|document`, `embedding_types: ["float"]` and `truncate: END`. Query and document formats stay consistent. The app does not use the alternative `/v1/embeddings` route.
 

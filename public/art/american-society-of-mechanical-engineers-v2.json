@@ -1,8 +1,0 @@
-{
-  "clubId": "american-society-of-mechanical-engineers",
-  "model": "black-forest-labs/FLUX.2-klein-4B",
-  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
-  "promptVersion": "v2",
-  "prompt": "Mechanical engineering students collaborating around a small gear-and-linkage mechanism on a workbench, metal gears, calipers and a model engine, no writing. Textured cut-paper illustration, restrained forest green and mustard gold, warm cream background, beautiful clear focal composition, square artwork. Pure pictorial scene, completely text-free. Absolutely no text, letters, numbers, captions, titles, typography, logos, watermarks, badges, signs, posters, labels or written marks anywhere.",
-  "generatedAt": "2026-11-30T17:33:06.782Z"
-}

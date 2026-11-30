@@ -75,7 +75,7 @@ export function validateCatalog(input: unknown): Club[] {
     if (
       club.imagePath != null &&
       (typeof club.imagePath !== "string" ||
-        !/^\/art\/[a-z0-9-]+\.png$/.test(club.imagePath))
+        !/^\/art\/[a-z0-9-]+\.(?:png|webp)$/.test(club.imagePath))
     )
       throw new Error(`Invalid image path for ${club.id}`);
     if (ids.has(club.id)) throw new Error(`Duplicate club ID: ${club.id}`);

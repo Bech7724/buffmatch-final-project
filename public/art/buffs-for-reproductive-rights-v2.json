@@ -1,8 +1,0 @@
-{
-  "clubId": "buffs-for-reproductive-rights",
-  "model": "black-forest-labs/FLUX.2-klein-4B",
-  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
-  "promptVersion": "v2",
-  "prompt": "Students collaborating at a community education table with blank pamphlets, simple heart-shaped educational objects and an abstract symbol of care, no placards or slogans. Textured cut-paper illustration, restrained forest green and mustard gold, warm cream background, beautiful clear focal composition, square artwork. Pure pictorial scene, completely text-free. Absolutely no text, letters, numbers, captions, titles, typography, logos, watermarks, badges, signs, posters, labels or written marks anywhere.",
-  "generatedAt": "2026-11-30T17:32:55.967Z"
-}

@@ -17,8 +17,9 @@ npm run evaluate:live
 
 ## Current automated evidence
 
-- 46 tests cover catalog validation, ranking/ties, five-result composition, exclusions, preference migration, stored-data recovery, keyword/category/interest filtering, routes, grounding guards, retrieval context/AI/pottery synonyms, image and embedding formats, accessible card output and evaluation failure detection.
+- 49 tests cover catalog validation, ranking/ties, five-result composition, exclusions, preference migration, stored-data recovery, keyword/category/interest filtering, routes, grounding guards, retrieval context/AI/pottery synonyms, image and embedding formats, accessible card output and evaluation failure detection.
 - Provider HTTP 401/429/500, malformed/empty responses and unknown IDs produce usable baseline suggestions. Invalid content receives exactly one correction request. Exclusions apply in both success and failure paths. A fabricated Tuesday/5pm/Room 200/$25 explanation for a valid club is replaced with catalog text. Hiding every club returns an honest empty state.
+- Dependency audit: 0 reported vulnerabilities after updating the newly merged image tool to sharp 0.35.6. The older 0.34.5 version carried upstream image-library advisories ([libvips](https://github.com/advisories/GHSA-f88m-g3jw-g9cj), [libheif](https://github.com/advisories/GHSA-rgj7-g3m4-5g8c), [librsvg](https://github.com/advisories/GHSA-wq5f-xc86-pv6w)). CI now audits dependencies for high-severity advisories.
 - TypeScript and Next.js production build pass. Real `/clubs/[id]` routes support refresh; unknown IDs return 404.
 - Baseline: 35 records, 12 fixed profiles, 11/11 answerable top-three hits; the no-fit profile returns no direct matches. The evaluator now exits nonzero if an expected result fails. A synthetic failing fixture confirms this behavior.
 - Live comparison: the same 12 profiles plus six regression/adversarial cases. All 11 answerable profiles have an acceptable direct match in the top three; results use known, distinct IDs. Each case shows five permissible clubs, with nonmatches labeled as alternatives. See `evaluation-results.json` for individual timings, matches, misses and fallback modes; this small same-catalog evaluation is not an independent quality study.
@@ -55,7 +56,7 @@ npm run evaluate:live
 | Baseline misses printed “false” while CI still exited successfully                     | Nonzero evaluator exit on any failed expected result                                                 | Synthetic failing-profile regression                         |
 | Stale docs said images/live APIs were untested                                         | Replaced contradictory status text; removed obsolete root brainstorming prompt                       | Current README/docs; history retained in Git                 |
 
-Adam Birhane documented the November 30 live Finder tests that exposed shortlist wording, saved-choice attribution, short-query/context and hidden-reasoning-output failures. His main-branch fixes and regression tests are preserved. This statement records documented work; it does not allocate all team contributions.
+Adam Birhane documented the November 30 live Finder tests that exposed shortlist wording, saved-choice attribution, short-query/context and hidden-reasoning-output failures. His main-branch fixes and regression tests are preserved. His later 35-image v4 update (main commit 2d68dd0) was also merged, including its pictorial prompt rules, compact WebP format and fallback coverage. Older PNG versions and the duplicate art component were removed; exact prompt provenance is retained. This statement records documented work; it does not allocate all team contributions.
 
 ## Limits and handoff
 

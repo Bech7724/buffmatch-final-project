@@ -29,4 +29,4 @@ No team member’s work should be inferred from this agent’s commits. This app
 
 ## Recorded development evidence
 
-Adam Birhane documented live Finder testing on November 30 and the candidate-label, saved-preference attribution, AI/pottery retrieval, conversational context and empty-reasoning-output fixes. Those fixes and their regression tests are preserved in the combined main branch. This is a record of documented work, not a complete contribution allocation. The team must supply the actual human roles and coding-tool/model details for the final presentation.
+Adam Birhane documented live Finder testing on November 30 and the candidate-label, saved-preference attribution, AI/pottery retrieval, conversational context and empty-reasoning-output fixes. His later v4 illustration update is also retained with its prompt subjects and compact WebP assets. Those Finder fixes and their regression tests are preserved in the combined main branch. This is a record of documented work, not a complete contribution allocation. The team must supply the actual human roles and coding-tool/model details for the final presentation.

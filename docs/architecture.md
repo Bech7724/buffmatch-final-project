@@ -24,7 +24,7 @@ Browse retains keyword/category/interest results and presents additional suggest
 
 Expanded descriptions/highlights are public-mission paraphrases reviewed for unsupported claims. Named contacts, emails and listing caveats come directly from public BuffConnect rows. Missing member counts and meeting details stay unknown. A directory listing is not proof of current registration, meetings or eligibility.
 
-All illustrations are cached `public/art/*-v2.png` files generated through class 9006 from reviewed pictorial subjects in `data/art-prompts.json`. Metadata includes prompt, model, endpoint and timestamp. Illustrations are text-free and explicitly labeled as generated rather than real event photos. The stable ClubArtwork component handles image load failures.
+All illustrations are cached `public/art/*-v4.webp` files generated through class 9006 from reviewed pictorial subjects in `scripts/art-prompts.ts`. Metadata includes prompt, model, endpoint, hash and provenance. Imported artwork references its original source commit rather than inventing exact generation timestamps. The generator converts returned PNGs to compact WebP. Illustrations are text-free and explicitly labeled as generated rather than real event photos. The stable ClubArtwork component handles image load failures.
 
 ## Service and security boundary
 

@@ -1,0 +1,11 @@
+{
+  "clubId": "cu-ceramics-club",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "promptVersion": "v4",
+  "prompt": "Minimal flat illustration made of simple geometric shapes, limited palette of warm cream, deep forest green, mustard gold and soft terracotta, subtle paper grain texture, wide horizontal composition, the subject large and centered in the middle and lower part of the frame, every object resting naturally on a surface with realistic gravity and physical placement, nothing floating or hanging in mid-air, clean confident edges, calm and modern. Purely pictorial and completely wordless, no lettering anywhere, no people. Subject: a pottery wheel with a half-thrown clay vase, a few finished glazed bowls beside it.",
+  "sourceCommit": "2d68dd05ae44a2ea5eb6053f57985231763d6bba",
+  "generationDateReported": "2026-11-30",
+  "provenance": "Imported existing course-generated artwork; original exact generation timestamp not recorded.",
+  "sha256": "0e39b65c0994143af31e8dedebe6370d428463545df2f9b1be436d6920d33f88"
+}
