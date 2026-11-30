@@ -17,7 +17,7 @@ The live Finder code is designed to use the class 9002 embeddings service and 90
 | GenAI functionality | `app/api/finder/route.ts`, `lib/embedding.ts`, provider-contract test in `tests/route.test.ts`; lexical fallback works without service | Obtain permitted live 9001/9002 access; inspect response shape, grounding, latency and failure behavior; compare against baseline on the same profiles |
 | Optional generated art | `scripts/generate-art.ts`, `lib/image.ts` and parser test | Verify 9006 and produce/cache assets only if worthwhile; placeholders remain otherwise |
 | Testing and maintainability | `npm test`, `npm run typecheck`, `npm run build`, `npm run evaluate:baseline`; `docs/testing.md` logs outcomes and limitations | Teammate test on their machine; keyboard/screen-reader and visual audits; real-user feedback |
-| GitHub and export | Local Git history and fresh-clone success | Agree on team repository; push only after group review; grant David access if private; create final repository export after final changes |
+| GitHub and export | Local Git history; source-only preview ZIP tested from clean extraction | Agree on team repository; push only after group review; grant David access if private; create final repository export after final changes |
 | Presentation and peer work | README and architecture/source/testing docs supply facts for slides | Team owns title/member/date/group slide, demo, coding-agent/model stack, data source, build/bugs, actual contributions, limitations, 10–12 minute talk, and each person's peer evaluation |
 
 ## Suggested demo sequence

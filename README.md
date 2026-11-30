@@ -51,4 +51,4 @@ Finder: a lexical shortlist works offline. With configured services, the server 
 
 ## Course deliverables not yet completed
 
-This is a local work-in-progress. It has not been pushed to GitHub, peer-reviewed by teammates, exported as a runnable ZIP, evaluated with a live model, or accompanied by final slides/presentation/peer evaluations. For a private GitHub repository, David will need collaborator access. Non-course testing keys, if any, must go through Canvas, never Git. Group contributions must be recorded by the team rather than inferred from this agent's work.
+This is a local work-in-progress. A source-only preview ZIP was tested from a clean extraction, but the project has not been pushed to GitHub, peer-reviewed by teammates, evaluated with a live model, or accompanied by final slides/presentation/peer evaluations. For a private GitHub repository, David will need collaborator access. Non-course testing keys, if any, must go through Canvas, never Git. Group contributions must be recorded by the team rather than inferred from this agent's work.
