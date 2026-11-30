@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "evaluate:baseline": "tsx scripts/evaluate-baseline.ts",
     "generate:art": "node --env-file=.env.local --import tsx scripts/generate-art.ts",
-    "test:live": "node --env-file=.env.local --import tsx scripts/smoke-live.ts"
+    "test:live": "node --env-file=.env.local --import tsx scripts/smoke-live.ts",
+    "evaluate:live": "node --env-file=.env.local --import tsx scripts/evaluate-live.ts"
   },
   "dependencies": {
     "next": "16.4.6",

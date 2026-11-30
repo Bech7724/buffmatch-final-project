@@ -16,21 +16,23 @@ Open `http://localhost:3000`. Browsing, a five-club baseline board, favorites an
 ## Discovery and preferences
 
 - The four-step quiz supports multiple interests, goals, activities and acceptable commitment levels. Selected choices persist across refreshes; older single-activity preferences migrate automatically.
-- **Retake quiz** starts from blank answers. **Start a new conversation** clears chat, pending requests and quiz preferences. Neither action deletes saved clubs. My interests lets you edit existing preferences.
+- **Retake quiz** starts from blank answers. **Start a new conversation** clears chat, pending requests and quiz preferences. Neither action deletes saved clubs. My interests lets you edit existing choices and the written answer. Search within long interest/activity lists without losing selections.
 - Quiz completion sends structured choices and the optional written answer to the same server-side Finder as chat. Live model output is labeled; unavailable services fall back to baseline suggestions.
-- Results show five distinct catalog clubs when at least five are available. Genuine potential matches appear first. Remaining slots are labeled **Similar club** or **Explore another interest**, so a weak or absent fit is never disguised as an exact match. A smaller catalog returns only its available clubs.
-- Keyword/category browsing keeps exact filtered results and adds a separate alternatives section when fewer than five clubs match. Alternatives may fall outside the selected category.
+- Results show five distinct catalog clubs when at least five are eligible after exclusions. Explicit negative requests and hidden clubs are removed before retrieval and before filling results. Genuine potential matches appear first. Remaining slots are labeled **Similar club** or **Explore another interest**, so a weak or absent fit is never disguised as an exact match. A smaller catalog returns only its available clubs.
+- Keyword/category/interest browsing keeps exact filtered results and adds a separate alternatives section when fewer than five clubs match. Alternatives may fall outside the selected category.
+- Use **Not interested** to hide a club and **Hidden clubs** to restore it. Select up to three clubs for a side-by-side comparison; selections persist in this browser.
+- Club details have shareable `/clubs/<id>` URLs. Browser Back and refresh preserve the current view and browse filters. A personalized reason stays with an opened result for the current browser session.
 - Thirty-five listings have text-free AI illustrations, expanded descriptions, activities, source dates, contact paths and registration caveats. Twenty have named public contacts; six publish a contact email. Public member counts were not established, so the UI explicitly says they are not published.
 
 ## Class services
 
 Copy `.env.example` to the gitignored `.env.local`. Configure the course credentials in your own environment. Separate `CLASS_CHAT_API_KEY`, `CLASS_EMBED_API_KEY` and `CLASS_IMAGE_API_KEY` are supported; `CLASS_API_KEY` remains a fallback for compatible shared-key configurations. Keys are server-side only and must never be committed.
 
-| Role | Class endpoint | Model |
-| --- | --- | --- |
-| Text generation | 9001, `/v1/chat/completions` | `cyankiwi/Qwen3.6-35B-A3B-AWQ-4bit` |
-| Query/document embeddings | 9002, `/v2/embed` | `nvidia/Nemotron-3-Embed-1B-BF16` |
-| Illustration generation | 9006, `/v1/images/generations` | `black-forest-labs/FLUX.2-klein-4B` |
+| Role                      | Class endpoint                 | Model                               |
+| ------------------------- | ------------------------------ | ----------------------------------- |
+| Text generation           | 9001, `/v1/chat/completions`   | `cyankiwi/Qwen3.6-35B-A3B-AWQ-4bit` |
+| Query/document embeddings | 9002, `/v2/embed`              | `nvidia/Nemotron-3-Embed-1B-BF16`   |
+| Illustration generation   | 9006, `/v1/images/generations` | `black-forest-labs/FLUX.2-klein-4B` |
 
 Port 9000 is reserved for Hermes and is not used by this app. The class handout uses HTTP; use the service through the course's intended network and avoid sensitive student information. No non-course generation provider is needed.
 
@@ -45,9 +47,11 @@ npm run build
 npm run evaluate:baseline
 # Optional, requires configured course credentials and makes real requests:
 npm run test:live
+# Optional 12-profile live comparison plus adversarial/regression cases:
+npm run evaluate:live
 ```
 
-The baseline evaluation uses 12 fictional profiles and reports top-three hits. It does not measure independent user satisfaction or live-model factual accuracy. See `docs/testing.md` for outcomes and limits.
+The baseline evaluation uses 12 fictional profiles and reports top-three hits and exits unsuccessfully if any expected result regresses. It does not measure independent user satisfaction or live-model factual accuracy. See `docs/testing.md` for outcomes and limits, and `docs/rubric-checklist.md` for assignment coverage.
 
 ## Artwork
 
@@ -64,10 +68,10 @@ The read-only JSON catalog is validated at load time. Each record has official/s
 
 Baseline ranking gives 3 points per supported interest, 2 per goal, 1 per supported activity and 1 per verified commitment preference. Duplicates count once; ties break by name and ID. Selected interests must match for a direct baseline result. The app then fills to five using shared categories, tags, activities and documented editorial topics; otherwise it offers explicitly unrelated interests. Equal-scoring alternatives preserve catalog order.
 
-Finder combines lexical retrieval with optional embeddings using reciprocal rank fusion, sends at most eight catalog records to the text model, validates up to five distinct supplied IDs, preserves retrieval order for accepted matches, and adds labeled alternatives. Unknown commitment information cannot establish a fit. Names, links and contacts always come from the catalog.
+Finder combines lexical retrieval with optional embeddings using reciprocal rank fusion, sends at most eight catalog records to the text model, validates up to five distinct supplied IDs, replaces explanations containing unsupported schedule/price/count claims with catalog-backed text, preserves retrieval order for accepted matches, and adds labeled alternatives. Unknown commitment information cannot establish a fit. Names, links and contacts always come from the catalog.
 
-The Next.js/React/TypeScript stack provides control over responsive cards, client state and server-only model requests; JSON keeps a curated, read-only catalog easy to inspect. No account, hosted database or SQLite service is required. Favorites and preferences stay in the browser's localStorage; conversation history is session state.
+The Next.js/React/TypeScript stack provides control over responsive cards, client state and server-only model requests; JSON keeps a curated, read-only catalog easy to inspect. No account, hosted database or SQLite service is required. Favorites and preferences stay in the browser's localStorage; conversation history is in-memory session state; opened result explanations use sessionStorage. No account is needed. New conversations and quiz retakes clear shared preferences, including hidden clubs, and retain favorites/comparison selections.
 
 ## Course handoff
 
-The GitHub repository exists at https://github.com/Bech7724/buffmatch-final-project and is private. Instructor access must be confirmed by the team. Final slides, presentation, final compressed submission and each member's peer evaluation are separate deliverables. Actual human contributions and coding-agent/model usage must be recorded by the team, not inferred from commit names. See `docs/group-handoff.md`, `docs/architecture.md`, `docs/data-sources.md` and `docs/testing.md`.
+The GitHub repository exists at https://github.com/Bech7724/buffmatch-final-project and is private. Instructor access must be confirmed by the team. Final slides, presentation, the compressed source submission and each member's peer evaluation are separate deliverables. The final source export must be retested without credentials. Actual human contributions and coding-agent/model usage must be recorded by the team, not inferred from commit names. See `docs/group-handoff.md`, `docs/architecture.md`, `docs/data-sources.md` and `docs/testing.md`.

@@ -1,45 +1,64 @@
 # Testing and bug log
 
-## Executed locally (November 29, 2026)
+Verified November 30, 2026. This is smoke/regression evidence using fictional inputs, not independent user research or a guarantee of future source/provider availability.
 
-- `npm test`: 24/24 passing after catalog, ranking, retrieval (including three Finder starter prompts), route (including malformed/null requests and a mocked 9001/9002 success path), embedding-shape, image-response parsing, preference-option, discovery, saved-storage recovery, card-rendering, and server-rendered landing tests. The mocked success path exercises request and response contracts locally; it is **not** a live service result.
-- `npm run typecheck`: passes.
-- `npm run build`: Next.js 16.4.6 production build passes. A clean extraction of the 35-record, 24-test preview ZIP, without `.env.local`, completed `npm ci`, 24 tests, typecheck, production build, and the 12-profile baseline evaluation. An earlier fresh-clone production server returned HTTP 200 for landing and a baseline Finder request.
-- `npm run evaluate:baseline`: 35 catalog records; 12 fixed fictional profiles; 11/11 answerable profiles have an acceptable ID in top 3 and the no-match profile has no result. These expected IDs are chosen from the same small catalog, so this is a smoke evaluation, not independent evidence of recommendation quality.
-- Browser at localhost: opened landing, started quiz, chose Outdoors and a goal, completed it, saw a ranked board, saved a club, confirmed saved state after reload, browsed 20 records in the initial catalog, tested a zero-result search/reset, opened a detail view and official link, used the baseline Finder. Later, at 390px width, browsed all 35 clubs, searched “astronomy” to one CU Astronomy Club result, reset to 35, opened the mobile menu, and found no horizontal overflow. A mobile screenshot was visually inspected during the earlier pass. Initial Finder fallback produced irrelevant goal-only suggestions; its lexical query was narrowed and a regression test was added. After that change, an Outdoors query returned only Alpine Club in the local API check. A keyboard-focus regression on the Save button was reproduced (focus fell to BODY after React updated), then the card was extracted to a stable component and the same button retained focus with `aria-pressed="true"` after activation. Corrupt localStorage objects for saved clubs and preferences previously caused a production error; after validation was added, a development-browser reload recovered to the landing page and replaced saved data with `[]`.
-- Spot-checked an official Alpine Club filtered listing in the public BuffConnect browser. The directory exposed an exact-name RSO entry; its direct profile link led to a sign-in flow, hence the public search URL in the catalog.
+## Reproduce
 
-## Open / not tested
+```bash
+npm ci
+npm test
+npm run typecheck
+npm run build
+npm run evaluate:baseline
+# Optional: authorized course credentials in ignored .env.local; real requests
+npm run test:live
+npm run evaluate:live
+```
 
-1. **Live API blocker:** a read-only course endpoint probe was denied by the tool approval gate before execution. No successful chat, embedding, or image-generation request has been observed. Do not claim real AI integration works yet; the UI uses a labeled baseline fallback. The local `.env.local` is gitignored, but the existence of credentials is not proof of connectivity.
-2. **Artwork:** no generated image assets; club cards use visibly labeled placeholders. Generate and cache only after the 9006 request path is permitted and verified.
-3. **Grounding:** model explanations need manual review for unsupported claims even if JSON IDs validate. Evaluate baseline and live Finder on the same fixed profiles once endpoints work.
-4. **Coverage:** catalog has 35 public directory listings, within the proposed 30–50. Reverify activity and source evidence over time; the source links are filtered listings, not direct detail pages.
-5. **UI:** a full keyboard/screen-reader audit, tablet/desktop visual pass, and teammate usability testing remain. External official links were inspected in catalog and one browser spot-check; not all 35 were independently opened by this agent.
-6. **Submission:** a local source-only preview ZIP was created and tested from extraction; the group's final GitHub/export review, slides, presentation, and peer evaluations remain.
+## Current automated evidence
 
-## Reproducible regression cases
+- 46 tests cover catalog validation, ranking/ties, five-result composition, exclusions, preference migration, stored-data recovery, keyword/category/interest filtering, routes, grounding guards, retrieval context/AI/pottery synonyms, image and embedding formats, accessible card output and evaluation failure detection.
+- Provider HTTP 401/429/500, malformed/empty responses and unknown IDs produce usable baseline suggestions. Invalid content receives exactly one correction request. Exclusions apply in both success and failure paths. A fabricated Tuesday/5pm/Room 200/$25 explanation for a valid club is replaced with catalog text. Hiding every club returns an honest empty state.
+- TypeScript and Next.js production build pass. Real `/clubs/[id]` routes support refresh; unknown IDs return 404.
+- Baseline: 35 records, 12 fixed profiles, 11/11 answerable top-three hits; the no-fit profile returns no direct matches. The evaluator now exits nonzero if an expected result fails. A synthetic failing fixture confirms this behavior.
+- Live comparison: the same 12 profiles plus six regression/adversarial cases. All 11 answerable profiles have an acceptable direct match in the top three; results use known, distinct IDs. Each case shows five permissible clubs, with nonmatches labeled as alternatives. See `evaluation-results.json` for individual timings, matches, misses and fallback modes; this small same-catalog evaluation is not an independent quality study.
+- Manual review of returned direct explanations found no unsupported claims after the guard update; the prior environmental-initiative speculation is documented in the artifact review notes. This limited review cannot establish general factual accuracy.
+- The optional four-case smoke script separately checks quiz written answers, mixed interests, a follow-up and an unavailable interest. See `live-smoke-results.json`. A live service response may safely fall back; the artifact reports actual mode rather than claiming all requests were live.
 
-- Duplicate interest selections must not inflate quiz score (`tests/ranking.test.ts`).
-- Selecting an interest plus a generic goal must not fill the board with unrelated goal-only clubs (`tests/ranking.test.ts`).
-- Finder response with unknown or duplicate ID must be rejected (`tests/finder.test.ts`).
-- Missing credentials must keep Finder baseline behavior and browsing available (`tests/route.test.ts`).
-- Invalid catalog fields must fail validation rather than enter the live directory (`tests/catalog.test.ts`).
+## Production browser checks
 
-## Bug log format for future work
+- Quiz: starts blank, supports multiple interests/goals/activities/time choices, searches long lists without dropping selected choices, preserves written answers and choices across quiz Back/Forward. Completion shows five loaded illustrations and labeled alternatives. Explicit written exclusions remove badminton/religious clubs.
+- Reset: retaking the quiz and starting a new Finder conversation clear shared preferences, hidden IDs and pending results. Favorites remain independent. My interests includes an editable 500-character written answer and can refresh recommendations.
+- Detail: opened a live result; `/clubs/alpine-club-at-cu` URL, source facts/contact paths, unknown member count and personalized reason displayed. Reload preserved the same reason; Copy club link returned a canonical club URL. Browser navigation and browse filters remained usable.
+- Discovery: interest filter returned one exact Astronomy club plus four separate alternatives; URL and filter survived reload. Hidden clubs disappeared, remained hidden after reload and could be restored. All 35 illustrations loaded in the catalog.
+- Comparison: three clubs displayed side by side; a fourth was rejected with a status message; removal updated the columns and moved focus to the heading. Selection persisted through navigation/refresh.
+- Saved: removing the final card showed an empty state and kept focus on the page heading instead of BODY. Navigation focuses the main heading; quiz steps focus the question. Loading/status, current-page/current-step and pressed states are exposed. Secondary count/disclaimer text was darkened.
+- Phone (390 px), tablet (768 px) and desktop (1280 px) checks found no document overflow. The comparison table scrolls within its region on a phone. The Finder returns keyboard focus to its input when a response completes. Full assistive-technology certification and genuine teammate usability testing remain outside these checks.
 
-Record date, reproduction steps, expected/actual behavior, affected browser, fix or blocker, and retest evidence. Do not mark bugs fixed until the changed user path is exercised again.
+## Significant bugs and fixes
 
-## Executed update checks — November 30, 2026
+| Reproduction / earlier behavior                                                        | Fix                                                                                                  | Regression evidence                                          |
+| -------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
+| Retake/new conversation reused old options or a pending answer repopulated reset state | Shared reset, abort and generation guard; validated storage                                          | Browser reset/reload/pending checks                          |
+| Single activity/time choices prevented multiple selections                             | Arrays with legacy migration and pressed-state controls                                              | Preference/ranking tests and multi-select browser pass       |
+| No exact match produced too few choices                                                | Five unique permissible clubs, genuine matches first, labeled similarity/exploration                 | Ranking/route tests and unmatched searches                   |
+| “Do not suggest badminton or religious clubs” still returned Badminton as filler       | Filter negative clauses and hidden IDs before retrieval and every composition pass                   | Constraint/route/failure tests plus live exclusion case      |
+| Main contained newer Finder fixes while the feature branch lacked them                 | Merge both histories and preserve main's tests/behavior                                              | Combined suite and live comparison                           |
+| Follow-up said the 8-record shortlist was the entire catalog                           | `CANDIDATES` from larger catalog; no unsupported whole-catalog conclusions                           | Prompt test and live no-fit checks                           |
+| Chat attributed saved quiz choices to words never typed                                | Preferences are system background for tie-breaking; quiz intent explicitly uses quiz answers         | Provider payload tests                                       |
+| “AI” discarded; pottery synonym missing; previous topic crowded out current one        | Meaningful short terms/synonyms and current-message-first conversational retrieval                   | Retrieval tests and live AI-after-outdoors/pottery cases     |
+| Hard follow-ups spent the token budget on reasoning and returned empty final content   | Verified thinking-disabled chat template and 4096-token budget                                       | Payload test and live follow-ups                             |
+| Valid matches accompanied by a refinement question were rejected                       | Accept bounded follow-up with valid matches; empty matches still require clarification               | Validator regression and mixed-interest live smoke           |
+| A valid club ID allowed an invented schedule/price/count explanation                   | Risk guard substitutes catalog-backed text for unsupported factual tokens and speculative statements | Grounding and mocked-route tests; manual review still needed |
+| Detail lost match reason; URL never changed; refresh went home                         | URL-backed views and real detail routes; session result context                                      | Navigation tests and detail/filter refresh browser checks    |
+| View changes or saved-card removal left keyboard focus on BODY                         | Stable components, heading focus, skip link and darker small text                                    | Browser focus observation                                    |
+| Baseline misses printed “false” while CI still exited successfully                     | Nonzero evaluator exit on any failed expected result                                                 | Synthetic failing-profile regression                         |
+| Stale docs said images/live APIs were untested                                         | Replaced contradictory status text; removed obsolete root brainstorming prompt                       | Current README/docs; history retained in Git                 |
 
-The earlier November 29 access/artwork blockers above are historical and have been resolved for this local update.
+Adam Birhane documented the November 30 live Finder tests that exposed shortlist wording, saved-choice attribution, short-query/context and hidden-reasoning-output failures. His main-branch fixes and regression tests are preserved. This statement records documented work; it does not allocate all team contributions.
 
-- 30 automated tests pass, including five-result composition, honest no-fit alternatives, multiple activity scoring, legacy preference migration, richer-catalog validation, written-answer/provider payloads, and empty-answer clarification validation. Typecheck and production build pass; the 12-profile baseline evaluation still has 11/11 answerable top-three hits and the expected no-match result.
-- Authenticated 9001/9002/9006 model discovery returned HTTP 200 with the advertised models. Query and document embeddings returned finite 2048-dimensional float vectors. Three real fictional-input quiz/Finder cases returned live responses with five distinct clubs; the unavailable-interest case returned five baseline exploration options. Sanitized outputs and timing are recorded in `live-smoke-results.json` and `embedding-smoke-results.json`.
-- All 35 v2 image assets were generated via class 9006, inspected together for subject relevance and absence of lettering, and checked as valid PNG files. A first poster-like batch was rejected and removed from the app. Public pictorial prompts and generation metadata accompany the accepted assets. No built-in or non-course image provider was used.
-- All 35 public directory rows were rechecked. Twenty have named contacts, six expose mission emails, and two show registration caveats. No public membership counts were established. Enriched descriptions were reviewed to remove current-schedule implications, membership guarantees and unsupported joining requirements.
-- Browser production-build checks: a new quiz starts with zero selections; two interests and three goals can be selected; Clinics and Outdoor Trips stay selected together; low and medium time preferences stay selected together. A written climbing/ceramics answer reached live AI and produced a five-card board with loaded images and labeled alternatives.
-- Retake quiz cleared prior selections. Starting a Finder request and immediately starting a new conversation cleared the pending chat and preferences; the My interests screen showed zero selections, including after reload. The saved-club count remained one.
-- Astronomy search showed one exact result plus four separately labeled alternatives. An unmatched search showed zero exact results plus five exploration suggestions. Reset restored the catalog. Alpine detail displayed a richer description, activity highlights, named contacts, an official contact path, source date and an explicit unpublished member count.
+## Limits and handoff
 
-Remaining limits: these are smoke/regression checks using fictional inputs, not independent user research or an exhaustive live grounding audit. Full screen-reader, keyboard-only and all-device testing remain. Source dates do not guarantee current registration, schedules or contact responsiveness. Instructor access and Canvas deliverables are separate team tasks.
+All 35 source URLs and 35 image paths returned HTTP 200 during the audit. This establishes reachable pages/assets, not guaranteed club activity or a complete semantic recheck. Public directory data includes 20 named contact sets, six emails and two registration caveats. No membership totals, current schedules or commitment levels were established. Illustrations are generated representations, not club photographs or official branding.
+
+The factual-risk guard cannot prove all prose is grounded. Team members should review recommendation reasons and confirm current facts with official officers. The rubric checklist tracks instructor repository access, final slides/presentation and individual peer evaluations as separate human deliverables. Never commit credentials or actual student conversations.

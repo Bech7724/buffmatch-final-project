@@ -1,152 +1,1659 @@
-'use client';
+"use client";
 
-import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
-import { ArrowRight, ArrowLeft, Heart, Search, Sparkles, Compass, MessageCircle, ExternalLink, SlidersHorizontal, RotateCcw, Menu, X, Send, Check, MapPin, Clock3 } from 'lucide-react';
-import type { Club, Preferences, Match } from '../lib/ranking';
-import { recommendClubs, completeRecommendations } from '../lib/ranking';
-import { filterClubs } from '../lib/discovery';
-import { availableActivities } from '../lib/preferences';
-import { parsePreferences, parseSavedIds } from '../lib/storage';
-import ClubCard from './ClubCard';
-import ClubArtwork from './ClubArtwork';
+import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
+import {
+  ArrowRight,
+  ArrowLeft,
+  Heart,
+  Search,
+  Sparkles,
+  Compass,
+  MessageCircle,
+  ExternalLink,
+  SlidersHorizontal,
+  RotateCcw,
+  Menu,
+  X,
+  Send,
+  Check,
+} from "lucide-react";
+import {
+  recommendClubs,
+  completeRecommendations,
+  rankClubs,
+  type Club,
+  type Preferences,
+  type Match,
+} from "../lib/ranking";
+import { conversationCandidates } from "../lib/finder";
+import { filterClubs } from "../lib/discovery";
+import { eligibleClubs } from "../lib/constraints";
+import { availableActivities } from "../lib/preferences";
+import { parsePreferences, parseSavedIds } from "../lib/storage";
+import {
+  HOME_LOCATION,
+  readLocation,
+  locationPath,
+  safeReturnPath,
+  type LocationState,
+  type View,
+} from "../lib/navigation";
+import ClubCard, { matchLabel, type MatchKind } from "./ClubCard";
+import ClubArtwork from "./ClubArtwork";
+import ChoiceGroup from "./ChoiceGroup";
 
-type View = 'home' | 'quiz' | 'board' | 'discover' | 'finder' | 'saved' | 'interests' | 'detail';
-type FinderResult = { id: string; whyItFits: string; kind?: 'match' | 'similar' | 'explore' };
-type ChatEntry = { role: 'user' | 'assistant'; content: string; matches?: FinderResult[]; mode?: 'live' | 'baseline' };
-const INITIAL: Preferences = { interests: [], goals: [], activity: null, commitment: null, activities: [], commitments: [], written: '' };
-const INTERESTS = ['outdoors', 'sports', 'fitness', 'music', 'arts', 'gaming', 'technology', 'business', 'service', 'sustainability', 'culture', 'community'];
-const GOALS = ['make friends', 'learn a skill', 'stay active', 'build professional connections', 'lead', 'volunteer', 'explore a new interest'];
-const STARTERS = ['I want to meet people who love the outdoors', 'I like music and want to try something new', 'I want to meet people through volunteering'];
-
-function readSaved(key: string): unknown {
-  try { const value = localStorage.getItem(key); return value ? JSON.parse(value) as unknown : null; } catch { return null; }
+type FinderResult = { id: string; whyItFits: string; kind?: MatchKind };
+type Recommendation = {
+  matches: FinderResult[];
+  mode: "live" | "baseline";
+  message?: string;
+  followUp?: string | null;
+};
+type ChatEntry = {
+  role: "user" | "assistant";
+  content: string;
+  matches?: FinderResult[];
+  mode?: "live" | "baseline";
+  query?: string;
+};
+type ContextRecord = { reason: string; kind?: MatchKind };
+const INITIAL: Preferences = {
+  interests: [],
+  goals: [],
+  activities: [],
+  commitments: [],
+  excludedIds: [],
+  written: "",
+};
+const STARTERS = [
+  "I want to meet people who love the outdoors",
+  "I like music and technology",
+  "I want to meet people through volunteering",
+];
+function readStored(key: string, session = false): unknown {
+  try {
+    const raw = (session ? sessionStorage : localStorage).getItem(key);
+    return raw ? JSON.parse(raw) : null;
+  } catch {
+    return null;
+  }
 }
-function persist(key: string, value: unknown) {
-  try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* Storage may be disabled or full; in-memory choices still work. */ }
+function persist(key: string, value: unknown, session = false) {
+  try {
+    (session ? sessionStorage : localStorage).setItem(
+      key,
+      JSON.stringify(value),
+    );
+  } catch {
+    /* In-memory use remains available. */
+  }
+}
+function resultContext(
+  value: unknown,
+  clubs: Club[],
+): Record<string, ContextRecord> {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return {};
+  const result: Record<string, ContextRecord> = {};
+  for (const club of clubs) {
+    const item = (value as Record<string, unknown>)[club.id] as
+      | ContextRecord
+      | undefined;
+    if (item && typeof item.reason === "string" && item.reason.length <= 1500)
+      result[club.id] = {
+        reason: item.reason,
+        kind: ["match", "similar", "explore"].includes(item.kind || "")
+          ? item.kind
+          : undefined,
+      };
+  }
+  return result;
 }
 
-export default function BuffMatch({ clubs }: { clubs: Club[] }) {
-  const [view, setView] = useState<View>('home');
+export default function BuffMatch({
+  clubs,
+  initialLocation = HOME_LOCATION,
+}: {
+  clubs: Club[];
+  initialLocation?: LocationState;
+}) {
+  const [location, setLocation] = useState<LocationState>(initialLocation);
+  const {
+    view,
+    query,
+    category,
+    interest,
+    selected,
+    step: quizStep,
+  } = location;
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [quizStep, setQuizStep] = useState(0);
   const [preferences, setPreferences] = useState<Preferences>(INITIAL);
   const [savedIds, setSavedIds] = useState<string[]>([]);
+  const [compareIds, setCompareIds] = useState<string[]>([]);
+  const [contexts, setContexts] = useState<Record<string, ContextRecord>>({});
   const [ready, setReady] = useState(false);
-  const [selected, setSelected] = useState<string | null>(null);
-  const [previousView, setPreviousView] = useState<View>('discover');
-  const [query, setQuery] = useState('');
-  const [category, setCategory] = useState('All');
   const [chat, setChat] = useState<ChatEntry[]>([]);
-  const [draft, setDraft] = useState('');
+  const [draft, setDraft] = useState("");
   const [busy, setBusy] = useState(false);
   const [quizBusy, setQuizBusy] = useState(false);
-  const [quizResults, setQuizResults] = useState<{ matches: FinderResult[]; mode: string; message?: string } | null>(null);
-  const requestGeneration = useRef(0);
-  const pendingRequest = useRef<AbortController | null>(null);
+  const [quizResults, setQuizResults] = useState<Recommendation | null>(null);
+  const [quizReply, setQuizReply] = useState("");
+  const [quizHistory, setQuizHistory] = useState<
+    { role: "user" | "assistant"; content: string }[]
+  >([]);
+  const [notice, setNotice] = useState("");
+  const [shareLink, setShareLink] = useState("");
+  const mainRef = useRef<HTMLElement>(null);
+  const chatEndRef = useRef<HTMLDivElement>(null);
+  const chatInputRef = useRef<HTMLInputElement>(null);
+  const generation = useRef(0);
+  const pending = useRef<AbortController | null>(null);
+  const byId = useMemo(
+    () => new Map(clubs.map((club) => [club.id, club])),
+    [clubs],
+  );
+  const interests = useMemo(
+    () => [...new Set(clubs.flatMap((c) => c.interestTags))].sort(),
+    [clubs],
+  );
+  const goals = useMemo(
+    () => [...new Set(clubs.flatMap((c) => c.goalTags))].sort(),
+    [clubs],
+  );
+  const activities = useMemo(() => availableActivities(clubs), [clubs]);
+  const categories = useMemo(
+    () => ["All", ...[...new Set(clubs.map((c) => c.category))].sort()],
+    [clubs],
+  );
+  const available = useMemo(
+    () => eligibleClubs(clubs, "", preferences.excludedIds),
+    [clubs, preferences.excludedIds],
+  );
+  const localMatches = useMemo(
+    () => recommendClubs(clubs, preferences),
+    [clubs, preferences],
+  );
+  const chosen = selected ? byId.get(selected) : null;
+  const previousView = readLocation(
+    new URL(safeReturnPath(location.from), "http://localhost"),
+  ).view;
+  const visible = useMemo(
+    () => filterClubs(available, query, category, interest),
+    [available, query, category, interest],
+  );
+  const alternatives = useMemo(
+    () =>
+      visible.length < 5 && (query || category !== "All" || interest !== "All")
+        ? completeRecommendations(
+            available,
+            visible.map((club) => ({ club, score: 0, reason: "" })),
+            5,
+            { text: query },
+          ).filter(
+            (match) => !visible.some((club) => club.id === match.club.id),
+          )
+        : [],
+    [available, visible, query, category, interest],
+  );
 
   useEffect(() => {
-    setPreferences(parsePreferences(readSaved('buffmatch-preferences'), clubs));
-    setSavedIds(parseSavedIds(readSaved('buffmatch-saved'), clubs));
+    setPreferences(
+      parsePreferences(readStored("buffmatch-preferences"), clubs),
+    );
+    setSavedIds(parseSavedIds(readStored("buffmatch-saved"), clubs));
+    setCompareIds(
+      parseSavedIds(readStored("buffmatch-compare"), clubs).slice(0, 3),
+    );
+    setContexts(
+      resultContext(readStored("buffmatch-result-context", true), clubs),
+    );
     setReady(true);
+    const back = () => {
+      setLocation(readLocation(new URL(window.location.href)));
+      setMobileOpen(false);
+      setShareLink("");
+    };
+    window.addEventListener("popstate", back);
+    return () => {
+      window.removeEventListener("popstate", back);
+      pending.current?.abort();
+    };
   }, [clubs]);
-  useEffect(() => { if (ready) persist('buffmatch-preferences', preferences); }, [preferences, ready]);
-  useEffect(() => { if (ready) persist('buffmatch-saved', savedIds); }, [savedIds, ready]);
+  useEffect(() => {
+    if (ready) persist("buffmatch-preferences", preferences);
+  }, [preferences, ready]);
+  useEffect(() => {
+    if (ready) persist("buffmatch-saved", savedIds);
+  }, [savedIds, ready]);
+  useEffect(() => {
+    if (ready) persist("buffmatch-compare", compareIds);
+  }, [compareIds, ready]);
+  useEffect(() => {
+    if (ready) persist("buffmatch-result-context", contexts, true);
+  }, [contexts, ready]);
+  useEffect(() => {
+    if (!ready) return;
+    const id = requestAnimationFrame(() => {
+      focusHeading();
+      window.scrollTo({ top: 0, behavior: "instant" });
+    });
+    return () => cancelAnimationFrame(id);
+  }, [view, quizStep, selected, ready]);
 
-  const matches = useMemo(() => recommendClubs(clubs, preferences), [clubs, preferences]);
-  const categories = useMemo(() => ['All', ...Array.from(new Set(clubs.map(c => c.category))).sort()], [clubs]);
-  const visible = useMemo(() => filterClubs(clubs, query, category), [clubs, query, category]);
-  const byId = useMemo(() => new Map(clubs.map(c => [c.id, c])), [clubs]);
-  const chosen = selected ? byId.get(selected) : null;
-  const boardMatches: Match[] = quizResults ? quizResults.matches.flatMap(item => {
-    const club = byId.get(item.id);
-    return club ? [{ club, score: 0, reason: item.whyItFits, kind: item.kind }] : [];
-  }) : matches;
-  const browseAlternatives = useMemo(() => (query || category !== 'All') && visible.length < 5 ? completeRecommendations(clubs, visible.map(club => ({ club, score: 0, reason: '' }))).filter(match => !visible.some(club => club.id === match.club.id)) : [], [clubs, query, category, visible]);
-  const interestOptions = useMemo(() => Array.from(new Set([...INTERESTS, ...clubs.flatMap(c => c.interestTags)])).filter(t => clubs.some(c => c.interestTags.includes(t))), [clubs]);
-  const goalOptions = useMemo(() => Array.from(new Set([...GOALS, ...clubs.flatMap(c => c.goalTags)])).filter(t => clubs.some(c => c.goalTags.includes(t))), [clubs]);
-  const activityOptions = useMemo(() => availableActivities(clubs), [clubs]);
+  useEffect(() => {
+    if (view === "finder")
+      chatEndRef.current?.scrollIntoView({ block: "nearest" });
+  }, [chat, busy, view]);
 
-  function navigate(to: View) { setView(to); setMobileOpen(false); window.scrollTo({ top: 0, behavior: 'instant' }); }
-  function openClub(id: string) { setPreviousView(view); setSelected(id); navigate('detail'); }
-  function toggleSaved(id: string) { setSavedIds(current => current.includes(id) ? current.filter(x => x !== id) : [...current, id]); }
-  function togglePreference(key: 'interests' | 'goals' | 'activities' | 'commitments', value: string, limit = 100) {
+  function focusHeading() {
+    const target =
+      mainRef.current?.querySelector<HTMLElement>("h1") ||
+      mainRef.current?.querySelector<HTMLElement>("h2");
+    if (target) {
+      target.tabIndex = -1;
+      target.focus({ preventScroll: true });
+    }
+  }
+  function go(next: LocationState, replace = false) {
+    setLocation(next);
+    setMobileOpen(false);
+    setShareLink("");
+    window.history[replace ? "replaceState" : "pushState"](
+      null,
+      "",
+      locationPath(next),
+    );
+  }
+  function navigate(to: View) {
+    go({
+      ...location,
+      view: to,
+      selected: null,
+      step: to === "quiz" ? 0 : location.step,
+    });
+  }
+  function changeFilters(patch: Partial<LocationState>) {
+    go({ ...location, ...patch }, true);
+  }
+  function openClub(id: string, context?: ContextRecord) {
+    if (context) setContexts((old) => ({ ...old, [id]: context }));
+    go({
+      ...location,
+      view: "detail",
+      selected: id,
+      from: locationPath(location),
+    });
+  }
+  function toggleSaved(id: string) {
+    const removing = savedIds.includes(id);
+    setSavedIds((old) =>
+      old.includes(id) ? old.filter((x) => x !== id) : [...old, id],
+    );
+    setNotice(
+      removing ? "Club removed from Saved." : "Club saved on this browser.",
+    );
+    if (removing && view === "saved") requestAnimationFrame(focusHeading);
+  }
+  function toggleCompare(id: string) {
+    if (compareIds.includes(id)) {
+      setCompareIds((old) => old.filter((x) => x !== id));
+      setNotice("Club removed from comparison.");
+    } else if (compareIds.length < 3) {
+      setCompareIds((old) => [...old, id]);
+      setNotice("Club added to comparison. Choose Compare clubs to view it.");
+    } else
+      setNotice("Compare up to three clubs. Remove one before adding another.");
+  }
+  function dismiss(id: string) {
+    cancelRequests();
+    setPreferences((old) => ({
+      ...old,
+      excludedIds: [...new Set([...(old.excludedIds || []), id])],
+    }));
+    setNotice(
+      `${byId.get(id)?.name || "Club"} hidden from suggestions. Restore it using Hidden clubs.`,
+    );
+    requestAnimationFrame(focusHeading);
+  }
+  function restore(id?: string) {
+    setPreferences((old) => ({
+      ...old,
+      excludedIds: id ? (old.excludedIds || []).filter((x) => x !== id) : [],
+    }));
+    setNotice("Hidden club preferences updated.");
+  }
+  function togglePreference(
+    key: "interests" | "goals" | "activities" | "commitments",
+    value: string,
+  ) {
+    cancelRequests();
     setQuizResults(null);
-    setPreferences(old => { const choices = old[key] || []; return { ...old, [key]: choices.includes(value) ? choices.filter(x => x !== value) : choices.length < limit ? [...choices, value] : choices }; });
+    setQuizHistory([]);
+    setContexts({});
+    setPreferences((old) => ({
+      ...old,
+      [key]: (old[key] || []).includes(value)
+        ? (old[key] || []).filter((x) => x !== value)
+        : [...(old[key] || []), value],
+    }));
+  }
+  function updateWritten(value: string) {
+    cancelRequests();
+    setQuizResults(null);
+    setQuizHistory([]);
+    setContexts({});
+    setPreferences((old) => ({ ...old, written: value.slice(0, 500) }));
   }
   function cancelRequests() {
-    requestGeneration.current += 1;
-    pendingRequest.current?.abort(); pendingRequest.current = null;
-    setBusy(false); setQuizBusy(false);
+    generation.current++;
+    pending.current?.abort();
+    pending.current = null;
+    setBusy(false);
+    setQuizBusy(false);
   }
   function resetPreferences() {
     const empty = parsePreferences(null, clubs);
-    setPreferences(empty); persist('buffmatch-preferences', empty);
-    setQuizResults(null); setQuizStep(0); setQuery(''); setCategory('All');
+    setPreferences(empty);
+    persist("buffmatch-preferences", empty);
+    setQuizResults(null);
+    setQuizReply("");
+    setQuizHistory([]);
+    setContexts({});
+    persist("buffmatch-result-context", {}, true);
   }
-  function startQuiz() { cancelRequests(); resetPreferences(); setChat([]); setDraft(''); navigate('quiz'); }
-  function resetFinder() { cancelRequests(); resetPreferences(); setChat([]); setDraft(''); }
-  async function finishQuiz() {
-    cancelRequests(); const generation = requestGeneration.current;
-    const controller = new AbortController(); pendingRequest.current = controller;
-    setQuizResults(null); setQuizBusy(true); navigate('board');
+  function startQuiz() {
+    cancelRequests();
+    resetPreferences();
+    setChat([]);
+    setDraft("");
+    go({ ...HOME_LOCATION, view: "quiz" });
+    setNotice(
+      "New quiz started. Previous answers and hidden-club choices cleared. Saved clubs are kept.",
+    );
+  }
+  function resetFinder() {
+    cancelRequests();
+    resetPreferences();
+    setChat([]);
+    setDraft("");
+    setNotice(
+      "New conversation started. Previous quiz answers and hidden-club choices cleared.",
+    );
+  }
+  function remember(data: Recommendation) {
+    setContexts((old) => ({
+      ...old,
+      ...Object.fromEntries(
+        data.matches.map((item) => [
+          item.id,
+          { reason: item.whyItFits, kind: item.kind },
+        ]),
+      ),
+    }));
+  }
+  async function requestRecommendations(
+    message: string,
+    history: { role: "user" | "assistant"; content: string }[],
+    intent: "quiz" | "finder",
+    controller: AbortController,
+  ): Promise<Recommendation> {
+    const response = await fetch("/api/finder", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ message, history, preferences, intent }),
+      signal: controller.signal,
+    });
+    if (!response.ok) throw new Error("The Finder could not connect.");
+    return response.json();
+  }
+  async function finishQuiz(reply?: string) {
+    cancelRequests();
+    const id = generation.current;
+    const controller = new AbortController();
+    pending.current = controller;
+    const message =
+      reply?.trim().slice(0, 500) ||
+      "Recommend clubs based on my quiz answers and optional written response.";
+    const history =
+      reply && quizResults?.followUp
+        ? [
+            ...quizHistory,
+            { role: "assistant" as const, content: quizResults.followUp },
+          ]
+        : [];
+    setQuizBusy(true);
+    setQuizReply("");
+    if (view !== "board") navigate("board");
     try {
-      const response = await fetch('/api/finder', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'Recommend clubs based on my quiz preferences and written answer.', preferences, history: [] }), signal: controller.signal });
-      if (!response.ok) throw new Error('Recommendation request failed');
-      const data = await response.json();
-      if (generation === requestGeneration.current) setQuizResults(data);
-    } catch { /* The local five-club board stays available if the request fails. */ }
-    finally { if (generation === requestGeneration.current) { setQuizBusy(false); pendingRequest.current = null; } }
+      const data = await requestRecommendations(
+        message,
+        history,
+        "quiz",
+        controller,
+      );
+      if (id !== generation.current) return;
+      setQuizResults(data);
+      setQuizHistory([...history, { role: "user", content: message }]);
+      remember(data);
+    } catch {
+      if (id === generation.current)
+        setQuizResults({
+          mode: "baseline",
+          message:
+            "The AI connection failed. Your baseline suggestions remain available.",
+          matches: localMatches.map((m) => ({
+            id: m.club.id,
+            whyItFits: m.reason,
+            kind: m.kind,
+          })),
+        });
+    } finally {
+      if (id === generation.current) {
+        setQuizBusy(false);
+        pending.current = null;
+      }
+    }
   }
   async function askFinder(text: string) {
     const message = text.trim().slice(0, 500);
     if (!message || busy) return;
-    cancelRequests(); const generation = requestGeneration.current;
-    const controller = new AbortController(); pendingRequest.current = controller;
-    const history = chat.slice(-6).map(({ role, content }) => ({ role, content }));
-    setDraft(''); setBusy(true);
-    setChat(current => [...current, { role: 'user', content: message }]);
+    cancelRequests();
+    const id = generation.current;
+    const controller = new AbortController();
+    pending.current = controller;
+    const history = chat
+      .slice(-6)
+      .map(({ role, content }) => ({ role, content }));
+    setDraft("");
+    setBusy(true);
+    setChat((old) => [...old, { role: "user", content: message }]);
     try {
-      const response = await fetch('/api/finder', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message, history, preferences }), signal: controller.signal });
-      const data = await response.json();
-      if (!response.ok) throw new Error('The finder is temporarily unavailable.');
-      if (generation !== requestGeneration.current) return;
-      setChat(current => [...current, { role: 'assistant', content: [data.message, data.followUp].filter(Boolean).join(' ') || 'Here are five clubs to explore.', matches: data.matches, mode: data.mode }]);
+      const data = await requestRecommendations(
+        message,
+        history,
+        "finder",
+        controller,
+      );
+      if (id !== generation.current) return;
+      remember(data);
+      setChat((old) => [
+        ...old,
+        {
+          role: "assistant",
+          content: [data.message, data.followUp].filter(Boolean).join(" "),
+          matches: data.matches,
+          mode: data.mode,
+          query: [
+            ...history.filter((x) => x.role === "user").map((x) => x.content),
+            message,
+          ].join(" "),
+        },
+      ]);
     } catch {
-      if (generation === requestGeneration.current) setChat(current => [...current, { role: 'assistant', content: 'The Finder could not connect. Try again or explore clubs below.', matches: matches.map(match => ({ id: match.club.id, whyItFits: match.reason, kind: match.kind })), mode: 'baseline' }]);
-    } finally { if (generation === requestGeneration.current) { setBusy(false); pendingRequest.current = null; } }
+      if (id === generation.current)
+        setChat((old) => [
+          ...old,
+          {
+            role: "assistant",
+            content:
+              "The connection failed. You can still browse clubs or use these baseline suggestions.",
+            mode: "baseline",
+            matches: completeRecommendations(
+              clubs,
+              conversationCandidates(
+                eligibleClubs(clubs, message, preferences.excludedIds),
+                message,
+                "",
+                5,
+              ).map((club) => ({
+                club,
+                score: 0,
+                reason: `A possible match based on the catalog: ${club.description}`,
+              })),
+              5,
+              { text: message, excludedIds: preferences.excludedIds },
+            ).map((m) => ({
+              id: m.club.id,
+              whyItFits: m.reason,
+              kind: m.kind,
+            })),
+            query: message,
+          },
+        ]);
+    } finally {
+      if (id === generation.current) {
+        setBusy(false);
+        pending.current = null;
+        requestAnimationFrame(() =>
+          chatInputRef.current?.focus({ preventScroll: true }),
+        );
+      }
+    }
   }
-  function submitFinder(event: FormEvent) { event.preventDefault(); void askFinder(draft); }
+  function recomposed(items: FinderResult[], text = ""): Match[] {
+    const direct = items
+      .filter((item) => !item.kind || item.kind === "match")
+      .flatMap((item) => {
+        const club = byId.get(item.id);
+        return club ? [{ club, score: 0, reason: item.whyItFits }] : [];
+      });
+    return completeRecommendations(clubs, direct, 5, {
+      text: `${text} ${preferences.written || ""}`,
+      excludedIds: preferences.excludedIds,
+    });
+  }
+  const boardMatches = quizResults
+    ? recomposed(quizResults.matches, preferences.written)
+    : localMatches;
+  const chosenContext = chosen
+    ? contexts[chosen.id] ||
+      (rankClubs([chosen], preferences)[0] && {
+        reason: rankClubs([chosen], preferences)[0].reason,
+        kind: "match" as const,
+      })
+    : null;
+  function cards(items: Match[], featured = false) {
+    return items.map((match, index) => (
+      <ClubCard
+        key={match.club.id}
+        club={match.club}
+        reason={match.reason || undefined}
+        kind={match.kind}
+        featured={featured && index === 0}
+        saved={savedIds.includes(match.club.id)}
+        comparing={compareIds.includes(match.club.id)}
+        onOpen={(id) =>
+          openClub(
+            id,
+            match.reason
+              ? { reason: match.reason, kind: match.kind }
+              : undefined,
+          )
+        }
+        onSave={toggleSaved}
+        onDismiss={dismiss}
+        onCompare={toggleCompare}
+      />
+    ));
+  }
+  function clubCards(items: Club[]) {
+    return cards(items.map((club) => ({ club, score: 0, reason: "" })));
+  }
+  async function shareClub() {
+    if (!chosen) return;
+    const url = `${window.location.origin}/clubs/${chosen.id}`;
+    setShareLink(url);
+    try {
+      await navigator.clipboard.writeText(url);
+      setNotice("Club link copied.");
+    } catch {
+      setNotice("Copy the shareable club link shown below.");
+    }
+  }
+  function submitFinder(event: FormEvent) {
+    event.preventDefault();
+    void askFinder(draft);
+  }
 
-  return <div className="site-shell">
-    <header className="site-header"><div className="header-inner"><button className="wordmark" type="button" onClick={() => navigate('home')} aria-label="BuffMatch home"><span className="mark">b<span>✳</span></span> buff<span className="wordmark-strong">match</span><span className="wordmark-dot">.</span></button>
-      <nav className={`main-nav ${mobileOpen ? 'nav-open' : ''}`} aria-label="Main navigation">
-        <button className={view === 'discover' ? 'active' : ''} onClick={() => navigate('discover')}>Discover</button>
-        <button className={view === 'finder' ? 'active' : ''} onClick={() => navigate('finder')}>AI Finder</button>
-        <button className={view === 'saved' ? 'active' : ''} onClick={() => navigate('saved')}>Saved <span className="nav-count">{savedIds.length}</span></button>
-        <button className={view === 'interests' ? 'active' : ''} onClick={() => navigate('interests')}>My interests</button>
-      </nav><button className="header-cta" onClick={startQuiz}>Find my clubs <ArrowRight size={16}/></button><button className="mobile-menu" onClick={() => setMobileOpen(!mobileOpen)} aria-label={mobileOpen ? 'Close menu' : 'Open menu'} aria-expanded={mobileOpen}>{mobileOpen ? <X/> : <Menu/>}</button>
-    </div></header>
-    <main id="main-content">
-      {view === 'home' && <>
-        <section className="hero"><div className="hero-copy"><div className="hero-kicker"><span className="pulse-dot"/> A better way to find your place at CU</div><h1>Find your people.<br/><em>Discover your thing.</em></h1><p className="hero-description">There’s a whole campus beyond the classroom. Tell us what you’re into, and discover student organizations that feel like you.</p><div className="hero-actions"><button className="button button-primary" onClick={startQuiz}>Find my clubs <ArrowRight size={19}/></button><button className="button button-outline" onClick={() => navigate('discover')}>Explore clubs <Compass size={19}/></button></div><div className="hero-note"><span className="avatars" aria-hidden="true"><i>✳</i><i>◒</i><i>✦</i></span><span>Real organizations. Your kind of community.</span></div></div>
-          <div className="hero-stage" aria-hidden="true"><div className="hero-stage-caption">YOUR CAMPUS, YOUR CALL</div><div className="stage-card stage-one"><span className="stage-glyph">✳</span><span>follow your curiosity</span></div><div className="stage-card stage-two"><span className="stage-glyph">↗</span><span>meet your people</span></div><div className="stage-card stage-three"><span className="stage-glyph">◒</span><span>find your thing</span></div><span className="stage-scribble">made for the<br/>curious ones ↗</span></div></section>
-        <section className="home-strip"><div><span className="eyebrow">DISCOVER MORE</span><h2>However you find your people, start here.</h2></div><div className="path-options"><button onClick={startQuiz}><span className="path-icon"><SlidersHorizontal size={23}/></span><span><strong>Take the quick quiz</strong><small>A few choices. A board made for you.</small></span><ArrowRight size={18}/></button><button onClick={() => navigate('finder')}><span className="path-icon"><MessageCircle size={23}/></span><span><strong>Ask the AI Finder</strong><small>Describe your vibe in your own words.</small></span><ArrowRight size={18}/></button></div></section>
-        <section className="home-preview"><div className="section-heading"><div><span className="eyebrow">A LOOK AROUND</span><h2>Your next good thing might be right here.</h2></div><button className="text-link" onClick={() => navigate('discover')}>View all clubs <ArrowRight size={18}/></button></div>{clubs.length ? <div className="card-grid">{clubs.slice(0, 3).map(club => <ClubCard key={club.id} club={club} saved={savedIds.includes(club.id)} onOpen={openClub} onSave={toggleSaved}/>)}</div> : <p className="empty-state">The verified club catalog is being prepared. Check back soon.</p>}</section>
-      </>}
-      {view === 'quiz' && <section className="quiz-wrap"><div className="quiz-rail"><span className="eyebrow">THE BUFFMATCH QUIZ</span><h2>A little about you.<br/><em>A lot to discover.</em></h2><p>Four quick steps to find clubs that fit your interests and what you want from campus life.</p><div className="step-list">{['Your interests', 'Your goals', 'Your rhythm', 'Your words'].map((label, index) => <div className={`step-item ${quizStep === index ? 'step-current' : ''} ${quizStep > index ? 'step-done' : ''}`} key={label}><span>{quizStep > index ? <Check size={15}/> : `0${index + 1}`}</span>{label}</div>)}</div></div>
-        <div className="quiz-panel"><div className="quiz-progress"><span>STEP {quizStep + 1} OF 4</span><span>{Math.round((quizStep + 1) / 4 * 100)}% complete</span></div><div className="progress-track"><span style={{ width: `${(quizStep + 1) * 25}%` }}/></div>
-          {quizStep === 0 && <div className="quiz-body"><span className="eyebrow">01 / INTERESTS</span><h2>What are you into?</h2><p>Select all that interest you. You can choose more than one.</p><div className="chip-grid">{interestOptions.map(tag => <button key={tag} className={`choice-chip ${preferences.interests.includes(tag) ? 'selected' : ''}`} type="button" aria-pressed={preferences.interests.includes(tag)} onClick={() => togglePreference('interests', tag)}>{tag}<span>{preferences.interests.includes(tag) ? '✓' : '+'}</span></button>)}</div><small className="selection-count">{preferences.interests.length} selected</small></div>}
-          {quizStep === 1 && <div className="quiz-body"><span className="eyebrow">02 / GOALS</span><h2>What would you like to get out of it?</h2><p>Choose all the goals that matter to you.</p><div className="choice-list">{goalOptions.map(goal => <button key={goal} className={`choice-row ${preferences.goals.includes(goal) ? 'selected' : ''}`} type="button" aria-pressed={preferences.goals.includes(goal)} onClick={() => togglePreference('goals', goal)}><span>{goal}</span><span className="row-check">{preferences.goals.includes(goal) && <Check size={16}/>}</span></button>)}</div><small className="selection-count">{preferences.goals.length} selected</small></div>}
-          {quizStep === 2 && <div className="quiz-body"><span className="eyebrow">03 / YOUR RHYTHM</span><h2>What sounds fun to do?</h2><p>Optional. Select multiple activities you enjoy. These describe activities, not how much time you must commit.</p><div className="field-group"><span className="field-label">Activity type</span><div className="segmented">{activityOptions.map(value => <button key={value} className={preferences.activities?.includes(value) ? 'selected' : ''} aria-pressed={!!preferences.activities?.includes(value)} onClick={() => togglePreference('activities', value)}>{value}</button>)}</div></div>{<div className="field-group"><span className="field-label">Time commitment</span><div className="segmented">{['low','medium','high','flexible'].map(value => <button key={value} className={preferences.commitments?.includes(value) ? 'selected' : ''} aria-pressed={!!preferences.commitments?.includes(value)} onClick={() => togglePreference('commitments', value)}>{value}</button>)}</div><p className="data-caveat">Choose all that work for you. Clubs without verified commitment data are not treated as matching or failing these preferences.</p></div>}</div>}
-          {quizStep === 3 && <div className="quiz-body"><span className="eyebrow">04 / IN YOUR WORDS</span><h2>Anything else we should know?</h2><p>Optional. Tell us about your ideal campus experience. Your written answer helps the live AI find relevant clubs. If AI is unavailable, we show labeled baseline suggestions and alternatives.</p><label className="textarea-label" htmlFor="written">Your campus vibe</label><textarea id="written" maxLength={500} value={preferences.written || ''} onChange={e => setPreferences(old => ({ ...old, written: e.target.value }))} placeholder="I’d love to find people to explore the outdoors with, but I’m new to it..."/><small className="selection-count">{preferences.written?.length || 0} / 500 characters</small></div>}
-          <div className="quiz-controls"><button className="button button-subtle" onClick={() => quizStep ? setQuizStep(quizStep - 1) : navigate('home')}><ArrowLeft size={17}/> Back</button><button className="button button-primary" onClick={() => quizStep < 3 ? setQuizStep(quizStep + 1) : finishQuiz()}>{quizStep === 3 ? 'See my matches' : 'Continue'} <ArrowRight size={17}/></button></div>
-        </div></section>}
-      {view === 'board' && <section className="page-container"><div className="board-intro"><div><span className="eyebrow">YOUR VIBE BOARD</span><h1>A good place to <em>begin.</em></h1><p>{quizBusy ? 'Refining your five suggestions with the AI Finder…' : quizResults?.mode === 'live' ? 'AI suggestions based on your interests, goals, activities and written answer. Alternatives are labeled.' : 'Baseline suggestions based on your choices. Similar clubs and other interests are labeled separately.'}</p></div><button className="button button-outline" onClick={startQuiz}><RotateCcw size={17}/> Retake quiz</button></div>{boardMatches.length ? <div className="board-grid">{boardMatches.map((match: Match, index) => <ClubCard key={match.club.id} club={match.club} reason={match.reason} kind={match.kind} featured={index === 0} saved={savedIds.includes(match.club.id)} onOpen={openClub} onSave={toggleSaved}/>)}</div> : <div className="empty-state"><Sparkles size={30}/><h3>No strong matches yet</h3><p>Try another interest or explore the whole catalog. We won’t invent a match just to fill the board.</p><button className="button button-primary" onClick={() => navigate('discover')}>Browse all clubs <ArrowRight size={17}/></button></div>}<div className="board-next"><span><Sparkles size={21}/></span><div><strong>Want to get more specific?</strong><p>Tell the AI Finder what you’re looking for in your own words.</p></div><button className="text-link" onClick={() => navigate('finder')}>Open AI Finder <ArrowRight size={17}/></button></div></section>}
-      {view === 'discover' && <section className="page-container"><div className="page-heading"><span className="eyebrow">THE CLUB EDIT</span><h1>Find something <em>worth joining.</em></h1><p>Explore source-checked student organization listings. Confirm current availability with each club.</p></div><div className="browse-toolbar"><label className="search-field"><Search size={20}/><span className="sr-only">Search clubs</span><input value={query} onChange={e => setQuery(e.target.value)} placeholder="Search clubs or interests..."/></label><label className="category-field"><span className="sr-only">Category</span><select value={category} onChange={e => setCategory(e.target.value)}>{categories.map(cat => <option key={cat}>{cat}</option>)}</select></label></div><div className="result-row"><span>{visible.length} {visible.length === 1 ? 'club' : 'clubs'} found</span>{(query || category !== 'All') && <button onClick={() => { setQuery(''); setCategory('All'); }}>Reset filters <X size={14}/></button>}</div>{visible.length ? <div className="card-grid">{visible.map(club => <ClubCard key={club.id} club={club} saved={savedIds.includes(club.id)} onOpen={openClub} onSave={toggleSaved}/>)}</div> : <div className="empty-state"><Search size={30}/><h3>No clubs found</h3><p>Try a different search or reset the filters.</p><button className="button button-outline" onClick={() => { setQuery(''); setCategory('All'); }}>Show all clubs</button></div>}{browseAlternatives.length > 0 && <section className="browse-alternatives"><h2>{visible.length ? 'More clubs to explore' : 'No exact fit? Explore these clubs'}</h2><p>These alternatives may fall outside your search or category. They are not exact matches.</p><div className="card-grid">{browseAlternatives.map(match => <ClubCard key={match.club.id} club={match.club} reason={match.reason} kind={match.kind} saved={savedIds.includes(match.club.id)} onOpen={openClub} onSave={toggleSaved}/>)}</div></section>}</section>}
-      {view === 'finder' && <section className="finder-layout"><aside className="finder-sidebar"><span className="eyebrow">YOUR CURIOUS COMPANION</span><h1>Ask about <em>anything.</em></h1><p>Describe what you’re looking for, even if you don’t know the name for it yet.</p><div className="finder-hint"><Sparkles size={19}/><span>The AI Finder recommends only clubs from our verified catalog. It may ask questions to narrow things down.</span></div><button className="text-link" onClick={resetFinder}>Start a new conversation <RotateCcw size={16}/></button></aside><div className="chat-panel"><div className="chat-header"><span className="chat-icon"><Sparkles size={19}/></span><span><strong>BuffMatch AI Finder</strong><small>Real clubs. Thoughtful suggestions.</small></span></div><div className="chat-messages" role="log" aria-live="polite">{!chat.length && <div className="chat-welcome"><span className="welcome-glyph">✳</span><h2>What are you looking for?</h2><p>Start with an interest, a goal, or just a feeling. We’ll take it from there.</p><div className="starter-list">{STARTERS.map(prompt => <button key={prompt} onClick={() => void askFinder(prompt)}>{prompt}<ArrowRight size={16}/></button>)}</div></div>}{chat.map((entry, index) => <div key={index} className={`chat-bubble ${entry.role}`}><div className="bubble-label">{entry.role === 'user' ? 'YOU' : entry.mode === 'baseline' ? 'BUFFMATCH · BASELINE FALLBACK' : 'BUFFMATCH · AI FINDER'}</div><p>{entry.content}</p>{entry.matches?.map(item => { const club = byId.get(item.id); return club ? <button key={item.id} className="chat-match" onClick={() => openClub(club.id)}><span><strong>{club.name}</strong><small className="chat-match-kind">{item.kind === 'similar' ? 'Similar club' : item.kind === 'explore' ? 'Explore another interest' : 'Potential match'}</small><small>{item.whyItFits}</small></span><ArrowRight size={18}/></button> : null; })}</div>)}{busy && <div className="chat-bubble assistant"><div className="bubble-label">BUFFMATCH</div><p>Looking through the club catalog…</p></div>}</div><form className="chat-compose" onSubmit={submitFinder}><label className="sr-only" htmlFor="chat-input">Ask the AI Finder</label><input id="chat-input" maxLength={500} value={draft} onChange={e => setDraft(e.target.value)} placeholder="Tell us what you're looking for..." disabled={busy}/><button type="submit" aria-label="Send message" disabled={busy || !draft.trim()}><Send size={19}/></button></form><p className="chat-disclaimer">AI suggestions can be imperfect. Check official listings for current details.</p></div></section>}
-      {view === 'saved' && <section className="page-container"><div className="page-heading"><span className="eyebrow">YOUR SHORTLIST</span><h1>Keep the good <em>ones close.</em></h1><p>Clubs you save stay here on this browser.</p></div>{savedIds.some(id => byId.has(id)) ? <div className="card-grid">{clubs.filter(c => savedIds.includes(c.id)).map(club => <ClubCard key={club.id} club={club} saved={savedIds.includes(club.id)} onOpen={openClub} onSave={toggleSaved}/>)}</div> : <div className="empty-state"><Heart size={30}/><h3>Nothing saved yet</h3><p>See something interesting? Tap the heart on any club to keep it here.</p><button className="button button-primary" onClick={() => navigate('discover')}>Explore clubs <ArrowRight size={17}/></button></div>}</section>}
-      {view === 'interests' && <section className="page-container interests-page"><div className="page-heading"><span className="eyebrow">YOUR PROFILE, YOUR WAY</span><h1>What makes you <em>you?</em></h1><p>Edit your preferences or take the quiz again. Your choices stay on this browser.</p></div><div className="preferences-panel"><div className="preference-section"><h2>Interests <small>select multiple</small></h2><div className="chip-grid">{interestOptions.map(tag => <button key={tag} className={`choice-chip ${preferences.interests.includes(tag) ? 'selected' : ''}`} aria-pressed={preferences.interests.includes(tag)} onClick={() => togglePreference('interests', tag)}>{tag}<span>{preferences.interests.includes(tag) ? '✓' : '+'}</span></button>)}</div></div><div className="preference-section"><h2>Goals <small>select multiple</small></h2><div className="chip-grid">{goalOptions.map(goal => <button key={goal} className={`choice-chip ${preferences.goals.includes(goal) ? 'selected' : ''}`} aria-pressed={preferences.goals.includes(goal)} onClick={() => togglePreference('goals', goal)}>{goal}<span>{preferences.goals.includes(goal) ? '✓' : '+'}</span></button>)}</div></div><div className="preference-section"><h2>Activities <small>select multiple</small></h2><div className="chip-grid">{activityOptions.map(value => <button key={value} className={`choice-chip ${preferences.activities?.includes(value) ? 'selected' : ''}`} aria-pressed={!!preferences.activities?.includes(value)} onClick={() => togglePreference('activities', value)}>{value}</button>)}</div></div><div className="preference-section"><h2>Time preferences <small>select multiple</small></h2><div className="chip-grid">{['low','medium','high','flexible'].map(value => <button key={value} className={`choice-chip ${preferences.commitments?.includes(value) ? 'selected' : ''}`} aria-pressed={!!preferences.commitments?.includes(value)} onClick={() => togglePreference('commitments', value)}>{value}</button>)}</div><p className="data-caveat">Unknown commitment information never establishes or rules out a fit.</p></div><button className="button button-primary" onClick={() => void finishQuiz()}>Refresh recommendations <ArrowRight size={17}/></button><button className="button button-subtle" onClick={startQuiz}>Retake full quiz</button></div></section>}
-      {view === 'detail' && chosen && <section className="page-container detail-page"><button className="back-link" onClick={() => navigate(previousView)}><ArrowLeft size={17}/> Back to {previousView === 'board' ? 'your board' : previousView === 'finder' ? 'AI Finder' : previousView === 'saved' ? 'saved clubs' : 'discovery'}</button><div className="detail-layout"><div><div className="detail-art" data-category={chosen.category.toLowerCase()}><ClubArtwork club={chosen}/></div><div className="source-note"><Check size={17}/> Directory listing checked {chosen.lastVerifiedAt}</div></div><div className="detail-copy"><span className="eyebrow">{chosen.category}</span><h1>{chosen.name}</h1><p className="detail-description">{chosen.detailedDescription || chosen.description}</p>{chosen.highlights?.length ? <ul className="detail-highlights">{chosen.highlights.map(item => <li key={item}>{item}</li>)}</ul> : null}<div className="detail-actions"><a className="button button-primary" href={chosen.officialUrl} target="_blank" rel="noopener noreferrer">Official listing <ExternalLink size={17}/></a><button className="button button-outline" onClick={() => toggleSaved(chosen.id)}><Heart size={17} fill={savedIds.includes(chosen.id) ? 'currentColor' : 'none'}/>{savedIds.includes(chosen.id) ? 'Saved' : 'Save club'}</button></div><div className="detail-facts"><h2>About this club</h2><div><MapPin size={18}/><span><strong>Interests</strong>{chosen.interestTags.join(' · ') || 'Not specified'}</span></div><div><Clock3 size={18}/><span><strong>Meeting information</strong>{chosen.meetingDetails || 'Check the official listing for current details'}</span></div><div><MessageCircle size={18}/><span><strong>Who to contact</strong>{chosen.contactNames?.length ? chosen.contactNames.join(', ') : 'Club officers via BuffConnect'}{chosen.contactEmail && <><br/><a href={`mailto:${chosen.contactEmail}`}>{chosen.contactEmail}</a></>}<br/><a className="text-link" href={chosen.contactUrl || chosen.officialUrl} target="_blank" rel="noopener noreferrer">Contact officers on the official listing <ExternalLink size={14}/></a><small className="detail-help">BuffConnect may ask you to sign in to send a message.</small></span></div><div><Heart size={18}/><span><strong>Member count</strong>{chosen.memberCount == null ? 'Not published in the public listing' : `${chosen.memberCount} members`}</span></div><div><Check size={18}/><span><strong>Listing status</strong>{chosen.listingStatus || 'Public directory listing'}</span></div><div><ArrowRight size={18}/><span><strong>How to get involved</strong>{chosen.joiningInfo || 'Open the official listing and contact the club officers for current joining details.'}</span></div></div><p className="detail-caution">Club details can change. Always confirm schedules and requirements through the official source.</p></div></div></section>}
-    </main><footer className="site-footer"><div><button className="wordmark footer-mark" onClick={() => navigate('home')}>buff<span className="wordmark-strong">match</span><span className="wordmark-dot">.</span></button><p>Find your people. Discover your thing.</p></div><div><span>Made for curious CU Boulder students.</span><span>Student-created project · Not affiliated with CU Boulder</span></div></footer>
-  </div>;
+  return (
+    <div className="site-shell">
+      <a className="skip-link" href="#main-content">
+        Skip to main content
+      </a>
+      <header className="site-header">
+        <div className="header-inner">
+          <button
+            className="wordmark"
+            type="button"
+            onClick={() => navigate("home")}
+            aria-label="BuffMatch home"
+          >
+            <span className="mark">
+              b<span>✳</span>
+            </span>
+            buff<strong>match</strong>
+            <span className="wordmark-dot">.</span>
+          </button>
+          <nav
+            className={`main-nav ${mobileOpen ? "nav-open" : ""}`}
+            aria-label="Main navigation"
+          >
+            {(
+              [
+                ["discover", "Discover"],
+                ["finder", "AI Finder"],
+                ["saved", "Saved"],
+                ["interests", "My interests"],
+              ] as const
+            ).map(([to, label]) => (
+              <button
+                key={to}
+                className={view === to ? "active" : ""}
+                aria-current={view === to ? "page" : undefined}
+                onClick={() => navigate(to)}
+              >
+                {label}
+                {to === "saved" && (
+                  <span className="nav-count">{savedIds.length}</span>
+                )}
+              </button>
+            ))}
+          </nav>
+          <button className="header-cta" onClick={startQuiz}>
+            Find my clubs <ArrowRight size={16} />
+          </button>
+          <button
+            className="mobile-menu"
+            onClick={() => setMobileOpen(!mobileOpen)}
+            onKeyDown={(e) => {
+              if (e.key === "Escape") setMobileOpen(false);
+            }}
+            aria-label={mobileOpen ? "Close menu" : "Open menu"}
+            aria-expanded={mobileOpen}
+          >
+            {mobileOpen ? <X /> : <Menu />}
+          </button>
+        </div>
+      </header>
+      <div className="notice" role="status" aria-live="polite">
+        {notice}
+      </div>
+      <main id="main-content" ref={mainRef} tabIndex={-1}>
+        {(compareIds.length > 0 || !!preferences.excludedIds?.length) &&
+          view !== "quiz" && (
+            <div className="discovery-tools">
+              {compareIds.length > 0 && (
+                <button
+                  className="text-link"
+                  onClick={() => navigate("compare")}
+                >
+                  Compare clubs ({compareIds.length}/3)
+                </button>
+              )}
+              {!!preferences.excludedIds?.length && (
+                <details>
+                  <summary>
+                    Hidden clubs ({preferences.excludedIds.length})
+                  </summary>
+                  <ul>
+                    {preferences.excludedIds.map((id) => (
+                      <li key={id}>
+                        {byId.get(id)?.name}
+                        <button onClick={() => restore(id)}>Restore</button>
+                      </li>
+                    ))}
+                  </ul>
+                  <button onClick={() => restore()}>
+                    Restore all hidden clubs
+                  </button>
+                </details>
+              )}
+            </div>
+          )}
+        {view === "home" && (
+          <>
+            <section className="hero">
+              <div className="hero-copy">
+                <div className="hero-kicker">
+                  <span className="pulse-dot" />A better way to find your place
+                  at CU
+                </div>
+                <h1>
+                  Find your people.
+                  <br />
+                  <em>Discover your thing.</em>
+                </h1>
+                <p className="hero-description">
+                  There’s a whole campus beyond the classroom. Tell us what
+                  you’re into, and discover student organizations that feel like
+                  you.
+                </p>
+                <div className="hero-actions">
+                  <button className="button button-primary" onClick={startQuiz}>
+                    Find my clubs <ArrowRight size={19} />
+                  </button>
+                  <button
+                    className="button button-outline"
+                    onClick={() => navigate("discover")}
+                  >
+                    Explore clubs <Compass size={19} />
+                  </button>
+                </div>
+                <p className="hero-note">
+                  Real organizations. Your kind of community.
+                </p>
+              </div>
+              <div className="hero-stage" aria-hidden="true">
+                <div className="hero-stage-caption">YOUR CAMPUS, YOUR CALL</div>
+                <div className="stage-card stage-one">
+                  <span className="stage-glyph">✳</span>
+                  <span>follow your curiosity</span>
+                </div>
+                <div className="stage-card stage-two">
+                  <span className="stage-glyph">↗</span>
+                  <span>meet your people</span>
+                </div>
+                <div className="stage-card stage-three">
+                  <span className="stage-glyph">◒</span>
+                  <span>find your thing</span>
+                </div>
+              </div>
+            </section>
+            <section className="home-strip">
+              <div>
+                <span className="eyebrow">DISCOVER MORE</span>
+                <h2>However you find your people, start here.</h2>
+              </div>
+              <div className="path-options">
+                <button onClick={startQuiz}>
+                  <SlidersHorizontal />
+                  <span>
+                    <strong>Take the quick quiz</strong>
+                    <small>A few choices. A board made for you.</small>
+                  </span>
+                  <ArrowRight />
+                </button>
+                <button onClick={() => navigate("finder")}>
+                  <MessageCircle />
+                  <span>
+                    <strong>Ask the AI Finder</strong>
+                    <small>Describe your vibe in your own words.</small>
+                  </span>
+                  <ArrowRight />
+                </button>
+              </div>
+            </section>
+            <section className="home-preview">
+              <div className="section-heading">
+                <div>
+                  <span className="eyebrow">A LOOK AROUND</span>
+                  <h2>Your next good thing might be right here.</h2>
+                </div>
+                <button
+                  className="text-link"
+                  onClick={() => navigate("discover")}
+                >
+                  View all clubs <ArrowRight />
+                </button>
+              </div>
+              {available.length ? (
+                <div className="card-grid">
+                  {clubCards(available.slice(0, 3))}
+                </div>
+              ) : (
+                <p className="empty-state">
+                  No clubs are currently visible. Restore hidden clubs or check
+                  back when the catalog is available.
+                </p>
+              )}
+            </section>
+          </>
+        )}
+        {view === "quiz" && (
+          <section className="quiz-wrap">
+            <div className="quiz-rail">
+              <span className="eyebrow">THE BUFFMATCH QUIZ</span>
+              <h2>
+                A little about you.
+                <br />
+                <em>A lot to discover.</em>
+              </h2>
+              <p>
+                Choose what fits. You can select multiple options and skip
+                optional questions.
+              </p>
+              <ol className="step-list">
+                {[
+                  "Your interests",
+                  "Your goals",
+                  "Your rhythm",
+                  "Your words",
+                ].map((label, index) => (
+                  <li
+                    className={`step-item ${quizStep === index ? "step-current" : ""}`}
+                    aria-current={quizStep === index ? "step" : undefined}
+                    key={label}
+                  >
+                    <span>{index + 1}</span>
+                    {label}
+                  </li>
+                ))}
+              </ol>
+            </div>
+            <div className="quiz-panel">
+              <div className="quiz-progress" role="status">
+                STEP {quizStep + 1} OF 4
+              </div>
+              <progress
+                className="quiz-native-progress"
+                aria-label="Quiz progress"
+                value={quizStep + 1}
+                max={4}
+              />
+              <div className="quiz-body">
+                <h1>
+                  {
+                    [
+                      "What are you into?",
+                      "What would you like to get out of it?",
+                      "What sounds fun to do?",
+                      "Anything else we should know?",
+                    ][quizStep]
+                  }
+                </h1>
+                {quizStep === 0 && (
+                  <ChoiceGroup
+                    label="Interests"
+                    options={interests}
+                    selected={preferences.interests}
+                    searchable
+                    onToggle={(value) => togglePreference("interests", value)}
+                  />
+                )}
+                {quizStep === 1 && (
+                  <ChoiceGroup
+                    label="Goals"
+                    options={goals}
+                    selected={preferences.goals}
+                    onToggle={(value) => togglePreference("goals", value)}
+                  />
+                )}
+                {quizStep === 2 && (
+                  <>
+                    <ChoiceGroup
+                      label="Activities"
+                      options={activities}
+                      selected={preferences.activities || []}
+                      searchable
+                      onToggle={(value) =>
+                        togglePreference("activities", value)
+                      }
+                    />
+                    <ChoiceGroup
+                      label="Time preferences"
+                      options={["low", "medium", "high", "flexible"]}
+                      selected={preferences.commitments || []}
+                      onToggle={(value) =>
+                        togglePreference("commitments", value)
+                      }
+                    />
+                    <p className="data-caveat">
+                      These are preferences. Unknown club commitment information
+                      does not establish or rule out a fit.
+                    </p>
+                  </>
+                )}
+                {quizStep === 3 && (
+                  <>
+                    <p>
+                      Optional. Describe your ideal campus experience. Live AI
+                      uses your answer; a baseline fallback remains available.
+                    </p>
+                    <label className="textarea-label" htmlFor="written">
+                      Your campus vibe
+                    </label>
+                    <textarea
+                      id="written"
+                      maxLength={500}
+                      value={preferences.written || ""}
+                      onChange={(e) => updateWritten(e.target.value)}
+                    />
+                    <small className="selection-count">
+                      {preferences.written?.length || 0} / 500 characters
+                    </small>
+                  </>
+                )}
+              </div>
+              <div className="quiz-controls">
+                <button
+                  className="button button-subtle"
+                  onClick={() =>
+                    quizStep
+                      ? go({ ...location, step: quizStep - 1 })
+                      : navigate("home")
+                  }
+                >
+                  <ArrowLeft />
+                  Back
+                </button>
+                <button
+                  className="button button-primary"
+                  onClick={() =>
+                    quizStep < 3
+                      ? go({ ...location, step: quizStep + 1 })
+                      : void finishQuiz()
+                  }
+                >
+                  {quizStep === 3 ? "See my matches" : "Continue"}
+                  <ArrowRight />
+                </button>
+              </div>
+            </div>
+          </section>
+        )}
+        {view === "board" && (
+          <section className="page-container" aria-busy={quizBusy}>
+            <div className="board-intro">
+              <div>
+                <span className="eyebrow">YOUR VIBE BOARD</span>
+                <h1>
+                  A good place to <em>begin.</em>
+                </h1>
+                <p role="status">
+                  {quizBusy
+                    ? "Refining your suggestions…"
+                    : quizResults?.mode === "live"
+                      ? "AI selected these suggestions. Alternatives are labeled."
+                      : "Baseline suggestions based on your choices. Alternatives are labeled."}
+                </p>
+              </div>
+              <button className="button button-outline" onClick={startQuiz}>
+                <RotateCcw />
+                Retake quiz
+              </button>
+            </div>
+            {quizResults?.message && (
+              <p className="data-caveat">{quizResults.message}</p>
+            )}
+            {quizResults?.followUp && (
+              <form
+                className="clarification-box"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  void finishQuiz(quizReply);
+                }}
+              >
+                <h2>Let’s narrow it down</h2>
+                <p>{quizResults.followUp}</p>
+                <label htmlFor="quiz-reply">Your reply</label>
+                <input
+                  id="quiz-reply"
+                  maxLength={500}
+                  value={quizReply}
+                  onChange={(e) => setQuizReply(e.target.value)}
+                />
+                <button
+                  className="button button-primary"
+                  disabled={quizBusy || !quizReply.trim()}
+                >
+                  Refine suggestions
+                </button>
+              </form>
+            )}
+            {boardMatches.length ? (
+              <div className="board-grid">{cards(boardMatches, true)}</div>
+            ) : (
+              <div className="empty-state">
+                <h2>No eligible clubs right now</h2>
+                <p>
+                  Restore hidden clubs, change your exclusions, or browse the
+                  directory.
+                </p>
+                <button
+                  className="button button-primary"
+                  onClick={() => navigate("discover")}
+                >
+                  Explore clubs
+                </button>
+              </div>
+            )}
+            <div className="board-next">
+              <Sparkles />
+              <div>
+                <strong>Want to get more specific?</strong>
+                <p>Describe your interests to the Finder.</p>
+              </div>
+              <button className="text-link" onClick={() => navigate("finder")}>
+                Open AI Finder <ArrowRight />
+              </button>
+            </div>
+          </section>
+        )}
+        {view === "discover" && (
+          <section className="page-container">
+            <div className="page-heading">
+              <span className="eyebrow">THE CLUB EDIT</span>
+              <h1>
+                Find something <em>worth joining.</em>
+              </h1>
+              <p>
+                Explore source-checked listings. Confirm current availability
+                with each club.
+              </p>
+            </div>
+            <div className="browse-toolbar">
+              <label className="search-field">
+                <Search />
+                <span className="sr-only">Search clubs</span>
+                <input
+                  value={query}
+                  maxLength={200}
+                  onChange={(e) => changeFilters({ query: e.target.value })}
+                  placeholder="Search clubs or interests…"
+                />
+              </label>
+              <label className="category-field">
+                <span className="sr-only">Category</span>
+                <select
+                  aria-label="Category"
+                  value={category}
+                  onChange={(e) => changeFilters({ category: e.target.value })}
+                >
+                  {categories.map((value) => (
+                    <option key={value}>{value}</option>
+                  ))}
+                </select>
+              </label>
+              <label className="category-field">
+                <span className="sr-only">Interest</span>
+                <select
+                  aria-label="Interest"
+                  value={interest}
+                  onChange={(e) => changeFilters({ interest: e.target.value })}
+                >
+                  {["All", ...interests].map((value) => (
+                    <option key={value} value={value}>
+                      {value === "All" ? "All interests" : value}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            </div>
+            <div className="result-row">
+              <span>
+                {visible.length} exact {visible.length === 1 ? "club" : "clubs"}{" "}
+                found
+              </span>
+              {(query || category !== "All" || interest !== "All") && (
+                <button
+                  onClick={() =>
+                    changeFilters({
+                      query: "",
+                      category: "All",
+                      interest: "All",
+                    })
+                  }
+                >
+                  Reset filters <X size={14} />
+                </button>
+              )}
+            </div>
+            {visible.length ? (
+              <div className="card-grid">{clubCards(visible)}</div>
+            ) : (
+              <div className="empty-state">
+                <h2>No exact matches</h2>
+                <p>Try a different search or reset your filters.</p>
+                <button
+                  className="button button-outline"
+                  onClick={() =>
+                    changeFilters({
+                      query: "",
+                      category: "All",
+                      interest: "All",
+                    })
+                  }
+                >
+                  Show all clubs
+                </button>
+              </div>
+            )}
+            {alternatives.length > 0 && (
+              <section className="browse-alternatives">
+                <h2>More clubs to explore</h2>
+                <p>
+                  These may fall outside your filters. They respect hidden clubs
+                  and explicit exclusions.
+                </p>
+                <div className="card-grid">{cards(alternatives)}</div>
+              </section>
+            )}
+          </section>
+        )}
+        {view === "finder" && (
+          <section className="finder-layout">
+            <aside className="finder-sidebar">
+              <span className="eyebrow">YOUR CURIOUS COMPANION</span>
+              <h1>
+                Ask about <em>anything.</em>
+              </h1>
+              <p>
+                Describe what you’re looking for, even if you don’t know the
+                club’s name.
+              </p>
+              <div className="finder-hint">
+                <Sparkles />
+                <span>
+                  Suggestions use the catalog. Unknown schedules, fees and
+                  member counts stay unknown.
+                </span>
+              </div>
+              <button className="text-link" onClick={resetFinder}>
+                Start a new conversation <RotateCcw />
+              </button>
+            </aside>
+            <div className="chat-panel">
+              <div className="chat-header">
+                <Sparkles />
+                <span>
+                  <strong>BuffMatch AI Finder</strong>
+                  <small>Real clubs. Thoughtful suggestions.</small>
+                </span>
+              </div>
+              <div
+                className="chat-messages"
+                role="log"
+                aria-live="polite"
+                aria-busy={busy}
+              >
+                {!chat.length && (
+                  <div className="chat-welcome">
+                    <h2>What are you looking for?</h2>
+                    <p>Start with an interest or a goal.</p>
+                    <div className="starter-list">
+                      {STARTERS.map((prompt) => (
+                        <button
+                          key={prompt}
+                          onClick={() => void askFinder(prompt)}
+                        >
+                          {prompt}
+                          <ArrowRight />
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                )}
+                {chat.map((entry, index) => (
+                  <div key={index} className={`chat-bubble ${entry.role}`}>
+                    <div className="bubble-label">
+                      {entry.role === "user"
+                        ? "YOU"
+                        : entry.mode === "baseline"
+                          ? "BUFFMATCH · BASELINE FALLBACK"
+                          : "BUFFMATCH · AI FINDER"}
+                    </div>
+                    <p>{entry.content}</p>
+                    {entry.matches &&
+                      recomposed(entry.matches, entry.query).map((match) => (
+                        <div className="chat-result" key={match.club.id}>
+                          <button
+                            className="chat-match"
+                            onClick={() =>
+                              openClub(match.club.id, {
+                                reason: match.reason,
+                                kind: match.kind,
+                              })
+                            }
+                          >
+                            <span>
+                              <strong>{match.club.name}</strong>
+                              <small className="chat-match-kind">
+                                {matchLabel(match.kind)}
+                              </small>
+                              <small>{match.reason}</small>
+                            </span>
+                            <ArrowRight />
+                          </button>
+                          <button
+                            className="chat-dismiss"
+                            onClick={() => dismiss(match.club.id)}
+                            aria-label={`Not interested in ${match.club.name}`}
+                          >
+                            Not interested
+                          </button>
+                        </div>
+                      ))}
+                  </div>
+                ))}
+                {busy && <p role="status">Looking through the club catalog…</p>}
+                <div ref={chatEndRef} />
+              </div>
+              <form className="chat-compose" onSubmit={submitFinder}>
+                <label className="sr-only" htmlFor="chat-input">
+                  Ask the AI Finder
+                </label>
+                <input
+                  id="chat-input"
+                  ref={chatInputRef}
+                  maxLength={500}
+                  value={draft}
+                  onChange={(e) => setDraft(e.target.value)}
+                  disabled={busy}
+                  placeholder="Tell us what you’re looking for…"
+                />
+                <button
+                  aria-label="Send message"
+                  disabled={busy || !draft.trim()}
+                >
+                  <Send />
+                </button>
+              </form>
+              <p className="chat-disclaimer">
+                AI suggestions can be imperfect. Check official listings for
+                current details.
+              </p>
+            </div>
+          </section>
+        )}
+        {view === "saved" && (
+          <section className="page-container">
+            <div className="page-heading">
+              <span className="eyebrow">YOUR SHORTLIST</span>
+              <h1>
+                Keep the good <em>ones close.</em>
+              </h1>
+              <p>
+                Saved clubs stay on this browser. Select up to three to compare.
+              </p>
+            </div>
+            {savedIds.length ? (
+              <div className="card-grid">
+                {clubCards(clubs.filter((c) => savedIds.includes(c.id)))}
+              </div>
+            ) : (
+              <div className="empty-state">
+                <h2>Nothing saved yet</h2>
+                <button
+                  className="button button-primary"
+                  onClick={() => navigate("discover")}
+                >
+                  Explore clubs
+                </button>
+              </div>
+            )}
+          </section>
+        )}
+        {view === "interests" && (
+          <section className="page-container interests-page">
+            <div className="page-heading">
+              <span className="eyebrow">YOUR PROFILE, YOUR WAY</span>
+              <h1>
+                What makes you <em>you?</em>
+              </h1>
+              <p>
+                Edit your existing choices, or retake the quiz to start fresh.
+              </p>
+            </div>
+            <div className="preferences-panel">
+              <ChoiceGroup
+                label="Interests"
+                options={interests}
+                selected={preferences.interests}
+                searchable
+                onToggle={(v) => togglePreference("interests", v)}
+              />
+              <ChoiceGroup
+                label="Goals"
+                options={goals}
+                selected={preferences.goals}
+                onToggle={(v) => togglePreference("goals", v)}
+              />
+              <ChoiceGroup
+                label="Activities"
+                options={activities}
+                selected={preferences.activities || []}
+                searchable
+                onToggle={(v) => togglePreference("activities", v)}
+              />
+              <ChoiceGroup
+                label="Time preferences"
+                options={["low", "medium", "high", "flexible"]}
+                selected={preferences.commitments || []}
+                onToggle={(v) => togglePreference("commitments", v)}
+              />
+              <p className="data-caveat">
+                Unknown commitment information never establishes or rules out a
+                fit.
+              </p>
+              <label className="textarea-label" htmlFor="edit-written">
+                Your campus vibe
+              </label>
+              <textarea
+                id="edit-written"
+                maxLength={500}
+                value={preferences.written || ""}
+                onChange={(e) => updateWritten(e.target.value)}
+              />
+              <p className="selection-count">
+                {preferences.written?.length || 0} / 500 characters
+              </p>
+              <button
+                className="button button-primary"
+                onClick={() => void finishQuiz()}
+              >
+                Refresh recommendations <ArrowRight />
+              </button>
+              <button className="button button-subtle" onClick={startQuiz}>
+                Retake full quiz
+              </button>
+            </div>
+          </section>
+        )}
+        {view === "detail" && chosen && (
+          <section className="page-container detail-page">
+            <button
+              className="back-link"
+              onClick={() =>
+                go(
+                  readLocation(
+                    new URL(
+                      safeReturnPath(location.from),
+                      window.location.origin,
+                    ),
+                  ),
+                )
+              }
+            >
+              <ArrowLeft />
+              Back to{" "}
+              {previousView === "board"
+                ? "your board"
+                : previousView === "finder"
+                  ? "AI Finder"
+                  : previousView === "saved"
+                    ? "saved clubs"
+                    : previousView === "compare"
+                      ? "comparison"
+                      : "discovery"}
+            </button>
+            <div className="detail-layout">
+              <div>
+                <div className="detail-art">
+                  <ClubArtwork club={chosen} />
+                </div>
+                <p className="source-note">
+                  <Check />
+                  Directory listing checked {chosen.lastVerifiedAt}
+                </p>
+              </div>
+              <div className="detail-copy">
+                <span className="eyebrow">{chosen.category}</span>
+                <h1>{chosen.name}</h1>
+                <p className="detail-description">
+                  {chosen.detailedDescription || chosen.description}
+                </p>
+                {chosen.highlights?.length && (
+                  <ul className="detail-highlights">
+                    {chosen.highlights.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                )}
+                <section className="detail-match">
+                  <h2>Why this club?</h2>
+                  {chosenContext ? (
+                    <>
+                      <span
+                        className={`match-kind match-kind-${chosenContext.kind || "match"}`}
+                      >
+                        {matchLabel(chosenContext.kind)}
+                      </span>
+                      <p className="match-reason">{chosenContext.reason}</p>
+                    </>
+                  ) : (
+                    <p>
+                      You opened this club from the catalog. Choose interests or
+                      ask the Finder for a personalized reason.
+                    </p>
+                  )}
+                  {preferences.excludedIds?.includes(chosen.id) && (
+                    <p>
+                      This club is hidden from your suggestions.{" "}
+                      <button onClick={() => restore(chosen.id)}>
+                        Restore it
+                      </button>
+                    </p>
+                  )}
+                </section>
+                <div className="detail-actions">
+                  <a
+                    className="button button-primary"
+                    href={chosen.officialUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Official listing <ExternalLink />
+                  </a>
+                  <button
+                    className="button button-outline"
+                    onClick={() => toggleSaved(chosen.id)}
+                    aria-pressed={savedIds.includes(chosen.id)}
+                  >
+                    <Heart />
+                    {savedIds.includes(chosen.id) ? "Saved" : "Save club"}
+                  </button>
+                  <button
+                    className="button button-outline"
+                    onClick={() => toggleCompare(chosen.id)}
+                    aria-pressed={compareIds.includes(chosen.id)}
+                  >
+                    {compareIds.includes(chosen.id)
+                      ? "Remove from compare"
+                      : "Compare"}
+                  </button>
+                  <button
+                    className="button button-outline"
+                    onClick={() => void shareClub()}
+                  >
+                    Copy club link
+                  </button>
+                </div>
+                {shareLink && (
+                  <label className="share-link">
+                    Shareable club link
+                    <input
+                      readOnly
+                      value={shareLink}
+                      onFocus={(e) => e.target.select()}
+                    />
+                  </label>
+                )}
+                <dl className="detail-facts">
+                  <dt>Interests</dt>
+                  <dd>{chosen.interestTags.join(" · ")}</dd>
+                  <dt>Meeting information</dt>
+                  <dd>
+                    {chosen.meetingDetails ||
+                      "Check the official listing for current details"}
+                  </dd>
+                  <dt>Who to contact</dt>
+                  <dd>
+                    {chosen.contactNames?.join(", ") ||
+                      "Club officers via BuffConnect"}
+                    {chosen.contactEmail && (
+                      <>
+                        <br />
+                        <a href={`mailto:${chosen.contactEmail}`}>
+                          {chosen.contactEmail}
+                        </a>
+                      </>
+                    )}
+                    <br />
+                    <a
+                      href={chosen.contactUrl || chosen.officialUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Contact officers on the official listing
+                    </a>
+                    <small className="detail-help">
+                      BuffConnect may require sign-in to send a message.
+                    </small>
+                  </dd>
+                  <dt>Member count</dt>
+                  <dd>
+                    {chosen.memberCount == null
+                      ? "Not published in the public listing"
+                      : `${chosen.memberCount} members`}
+                  </dd>
+                  <dt>Listing status</dt>
+                  <dd>{chosen.listingStatus || "Public directory listing"}</dd>
+                  <dt>How to get involved</dt>
+                  <dd>
+                    {chosen.joiningInfo ||
+                      "Ask the official club officers about current joining details."}
+                  </dd>
+                </dl>
+                <p className="detail-caution">
+                  Directory presence does not guarantee current activity.
+                  Confirm schedules and requirements with the official source.
+                </p>
+              </div>
+            </div>
+          </section>
+        )}
+        {view === "compare" && (
+          <section className="page-container">
+            <div className="page-heading">
+              <span className="eyebrow">SIDE BY SIDE</span>
+              <h1>
+                Compare your <em>next steps.</em>
+              </h1>
+              <p>Select up to three clubs. Missing facts stay unknown.</p>
+            </div>
+            {compareIds.length ? (
+              <>
+                <div
+                  className="comparison-scroll"
+                  role="region"
+                  tabIndex={0}
+                  aria-label="Club comparison"
+                >
+                  <table className="comparison-table">
+                    <caption>
+                      Activities and source-backed details for your selected
+                      clubs
+                    </caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Detail</th>
+                        {compareIds.map((id) => {
+                          const club = byId.get(id)!;
+                          return (
+                            <th scope="col" key={id}>
+                              <button
+                                className="text-link"
+                                onClick={() => openClub(id)}
+                              >
+                                {club.name}
+                              </button>
+                              <button
+                                className="compare-remove"
+                                aria-label={`Remove ${club.name} from comparison`}
+                                onClick={() => {
+                                  toggleCompare(id);
+                                  requestAnimationFrame(focusHeading);
+                                }}
+                              >
+                                Remove
+                              </button>
+                            </th>
+                          );
+                        })}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {[
+                        [
+                          "About",
+                          (c: Club) => c.detailedDescription || c.description,
+                        ],
+                        [
+                          "Activities",
+                          (c: Club) =>
+                            c.highlights?.join(" · ") ||
+                            c.activityTags.join(" · "),
+                        ],
+                        ["Interests", (c: Club) => c.interestTags.join(" · ")],
+                        [
+                          "Commitment",
+                          (c: Club) => c.commitmentLevel || "Not verified",
+                        ],
+                        [
+                          "Meetings",
+                          (c: Club) => c.meetingDetails || "Not verified",
+                        ],
+                        [
+                          "Members",
+                          (c: Club) =>
+                            c.memberCount == null
+                              ? "Not published"
+                              : String(c.memberCount),
+                        ],
+                        [
+                          "Contact",
+                          (c: Club) =>
+                            c.contactNames?.join(", ") ||
+                            c.contactEmail ||
+                            "Club officers on the official listing",
+                        ],
+                        [
+                          "Listing status",
+                          (c: Club) =>
+                            c.listingStatus || "Public directory listing",
+                        ],
+                      ].map(([label, value]) => (
+                        <tr key={label as string}>
+                          <th scope="row">{label as string}</th>
+                          {compareIds.map((id) => (
+                            <td key={id}>
+                              {(value as (c: Club) => string)(byId.get(id)!)}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                      <tr>
+                        <th scope="row">Official source</th>
+                        {compareIds.map((id) => (
+                          <td key={id}>
+                            <a
+                              href={byId.get(id)!.officialUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                            >
+                              Open official listing
+                            </a>
+                          </td>
+                        ))}
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <button
+                  className="button button-outline"
+                  onClick={() => navigate("discover")}
+                >
+                  Choose more clubs
+                </button>
+              </>
+            ) : (
+              <div className="empty-state">
+                <h2>No clubs selected</h2>
+                <button
+                  className="button button-primary"
+                  onClick={() => navigate("discover")}
+                >
+                  Explore clubs
+                </button>
+              </div>
+            )}
+          </section>
+        )}
+      </main>
+      <footer className="site-footer">
+        <div>
+          <button
+            className="wordmark footer-mark"
+            onClick={() => navigate("home")}
+          >
+            buff<strong>match</strong>.
+          </button>
+          <p>Find your people. Discover your thing.</p>
+        </div>
+        <div>
+          <span>Made for curious CU Boulder students.</span>
+          <span>Student-created project · Not affiliated with CU Boulder</span>
+        </div>
+      </footer>
+    </div>
+  );
 }
