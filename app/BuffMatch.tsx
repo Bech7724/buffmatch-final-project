@@ -6,6 +6,7 @@ import type { Club, Preferences, Match } from '../lib/ranking';
 import { rankClubs } from '../lib/ranking';
 import { filterClubs } from '../lib/discovery';
 import { availableActivities, hasCommitmentData } from '../lib/preferences';
+import { parsePreferences, parseSavedIds } from '../lib/storage';
 import ClubCard from './ClubCard';
 
 type View = 'home' | 'quiz' | 'board' | 'discover' | 'finder' | 'saved' | 'interests' | 'detail';
@@ -14,10 +15,13 @@ type ChatEntry = { role: 'user' | 'assistant'; content: string; matches?: Finder
 const INITIAL: Preferences = { interests: [], goals: [], activity: null, commitment: null, written: '' };
 const INTERESTS = ['outdoors', 'sports', 'fitness', 'music', 'arts', 'gaming', 'technology', 'business', 'service', 'sustainability', 'culture', 'community'];
 const GOALS = ['make friends', 'learn a skill', 'stay active', 'build professional connections', 'lead', 'volunteer', 'explore a new interest'];
-const STARTERS = ['I want to meet people who love the outdoors', 'I like music and want to try something new', 'What can I join with a busy schedule?'];
+const STARTERS = ['I want to meet people who love the outdoors', 'I like music and want to try something new', 'I want to meet people through volunteering'];
 
-function readSaved<T>(key: string, fallback: T): T {
-  try { const value = localStorage.getItem(key); return value ? JSON.parse(value) as T : fallback; } catch { return fallback; }
+function readSaved(key: string): unknown {
+  try { const value = localStorage.getItem(key); return value ? JSON.parse(value) as unknown : null; } catch { return null; }
+}
+function persist(key: string, value: unknown) {
+  try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* Storage may be disabled or full; in-memory choices still work. */ }
 }
 
 export default function BuffMatch({ clubs }: { clubs: Club[] }) {
@@ -36,12 +40,12 @@ export default function BuffMatch({ clubs }: { clubs: Club[] }) {
   const [busy, setBusy] = useState(false);
 
   useEffect(() => {
-    setPreferences(readSaved('buffmatch-preferences', INITIAL));
-    setSavedIds(readSaved('buffmatch-saved', []));
+    setPreferences(parsePreferences(readSaved('buffmatch-preferences'), clubs));
+    setSavedIds(parseSavedIds(readSaved('buffmatch-saved'), clubs));
     setReady(true);
-  }, []);
-  useEffect(() => { if (ready) localStorage.setItem('buffmatch-preferences', JSON.stringify(preferences)); }, [preferences, ready]);
-  useEffect(() => { if (ready) localStorage.setItem('buffmatch-saved', JSON.stringify(savedIds)); }, [savedIds, ready]);
+  }, [clubs]);
+  useEffect(() => { if (ready) persist('buffmatch-preferences', preferences); }, [preferences, ready]);
+  useEffect(() => { if (ready) persist('buffmatch-saved', savedIds); }, [savedIds, ready]);
 
   const matches = useMemo(() => rankClubs(clubs, preferences), [clubs, preferences]);
   const categories = useMemo(() => ['All', ...Array.from(new Set(clubs.map(c => c.category))).sort()], [clubs]);
