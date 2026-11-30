@@ -57,3 +57,30 @@ test('finder rejects empty requests and keeps browsing available without credent
     assert.equal(Array.isArray(data.matches), true);
   } finally { if (previous === undefined) delete process.env.CLASS_API_KEY; else process.env.CLASS_API_KEY = previous; }
 });
+
+test('finder prompt labels the shortlist as candidates and keeps saved preferences as background', async () => {
+  const saved = { key: process.env.CLASS_API_KEY, chat: process.env.CLASS_CHAT_BASE_URL, embed: process.env.CLASS_EMBED_BASE_URL, fetch: globalThis.fetch };
+  let chatBody: any;
+  process.env.CLASS_API_KEY = 'test-only-key';
+  process.env.CLASS_CHAT_BASE_URL = 'http://localhost:9011/v1';
+  process.env.CLASS_EMBED_BASE_URL = 'http://localhost:9012';
+  globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
+    const body = JSON.parse(String(init?.body));
+    if (String(input).endsWith('/v2/embed')) return Response.json({ embeddings: { float: body.texts.map(() => [1, 0]) } });
+    chatBody = body;
+    return Response.json({ choices: [{ message: { content: '{"matches":[],"follow_up":"Could you tell me more?"}' } }] });
+  }) as typeof fetch;
+  try {
+    await POST(new Request('http://localhost/api/finder', { method: 'POST', body: JSON.stringify({ message: 'anything more casual?', history: [{ role: 'user', content: 'I like hiking' }], preferences: { interests: ['Gaming'], goals: ['Connect'] } }) }));
+    const system = chatBody.messages[0].content as string;
+    const user = chatBody.messages.at(-1).content as string;
+    assert.match(system, /CANDIDATES/);
+    assert.match(system, /larger catalog of \d+ verified clubs/);
+    assert.match(system, /background only/);
+    assert.doesNotMatch(user, /Gaming/);
+    assert.equal(chatBody.chat_template_kwargs?.enable_thinking, false);
+  } finally {
+    globalThis.fetch = saved.fetch;
+    for (const [k, v] of [['CLASS_API_KEY', saved.key], ['CLASS_CHAT_BASE_URL', saved.chat], ['CLASS_EMBED_BASE_URL', saved.embed]] as const) { if (v === undefined) delete process.env[k]; else process.env[k] = v; }
+  }
+});

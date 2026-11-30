@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { validateFinderResponse, lexicalCandidates } from '../lib/finder';
+import { validateFinderResponse, lexicalCandidates, conversationCandidates } from '../lib/finder';
 import type { Club } from '../lib/ranking';
 import catalog from '../data/clubs.json';
 const c = (id: string, description: string): Club => ({ id, name: id, description, category: 'Club', interestTags: id === 'outdoor' ? ['outdoors'] : ['music'], goalTags: ['make friends'], activityTags: [], commitmentLevel: null, officialUrl: 'https://www.colorado.edu/', sourceUrl: 'https://www.colorado.edu/', lastVerifiedAt: '2026-11-29', isVerified: true, meetingDetails: null, contactEmail: null });
@@ -29,4 +29,21 @@ test('response validation rejects fabricated and duplicate IDs', () => {
   assert.throws(() => validateFinderResponse('{"matches":[{"club_id":"fake","why_it_fits":"Test"}],"follow_up":null}', clubs), /unknown/i);
   assert.throws(() => validateFinderResponse('{"matches":[{"club_id":"outdoor","why_it_fits":"A"},{"club_id":"outdoor","why_it_fits":"B"}],"follow_up":null}', clubs), /duplicate/i);
   assert.deepEqual(validateFinderResponse('{"matches":[{"club_id":"music","why_it_fits":"You like music."}],"follow_up":null}', clubs).matches, [{ id: 'music', whyItFits: 'You like music.' }]);
+});
+
+test('short terms like "AI" find the AI club instead of being discarded', () => {
+  assert.equal(lexicalCandidates(catalog, 'i am interested in ai', 1)[0]?.id, 'ai-development-club');
+  assert.equal(lexicalCandidates(catalog, 'I like pottery', 1)[0]?.id, 'cu-ceramics-club');
+});
+
+test('the current message outranks an earlier topic in the conversation', () => {
+  const earlier = 'I want a competitive underwater basket weaving league';
+  const ids = conversationCandidates(catalog, 'i am interested in ai', `i am interested in ai ${earlier}`).map(c => c.id);
+  assert.equal(ids[0], 'ai-development-club');
+});
+
+test('a short follow-up keeps the topic from earlier turns, not just the last reply', () => {
+  const context = ['anything more casual?', 'I like hiking and want to meet people', 'yes'].join(' ');
+  const ids = conversationCandidates(catalog, 'anything more casual?', context).map(c => c.id);
+  assert.ok(ids.includes('alpine-club-at-cu'));
 });

@@ -1,12 +1,14 @@
 import type { Club } from './ranking';
 
 const STOP = new Set(['a','an','and','are','at','be','but','can','club','do','find','for','i','in','is','it','like','me','my','of','or','people','the','to','want','with','you','that','some','something','looking','join','new','meet','love','enjoy','really','please','help','group','through','try']);
-const SYNONYMS: Record<string,string[]> = { hiking:['outdoors','hike'], hike:['outdoors','hiking'], outdoors:['hiking','nature'], friendship:['friends','community'], friends:['community','social'], soccer:['sports'], basketball:['sports'], coding:['technology'], tech:['technology'], skiing:['outdoors','sports'], art:['arts'], creative:['arts'], career:['business'], volunteering:['service','volunteer'], volunteer:['service'] };
+const SYNONYMS: Record<string,string[]> = { hiking:['outdoors','hike'], hike:['outdoors','hiking'], outdoors:['hiking','nature'], friendship:['friends','community'], friends:['community','social'], soccer:['sports'], basketball:['sports'], coding:['technology'], tech:['technology'], skiing:['outdoors','sports'], art:['arts'], creative:['arts'], career:['business'], volunteering:['service','volunteer'], volunteer:['service'], ai:['artificial','intelligence'], ml:['machine','learning','artificial','intelligence'], pottery:['ceramics'], ceramics:['pottery'] };
+// Meaningful two-letter terms that would otherwise be dropped by the three-letter minimum.
+const SHORT_TERMS = new Set(['ai','ml','vr','ar']);
 
 const words = (text: string) => new Set(text.toLowerCase().match(/[a-z]{3,}/g) || []);
 
 export function lexicalCandidates(clubs: Club[], query: string, limit = 8): Club[] {
-  const tokens = query.toLowerCase().match(/[a-z]{3,}/g)?.filter(word => !STOP.has(word)) || [];
+  const tokens = query.toLowerCase().match(/[a-z]{2,}/g)?.filter(word => (word.length >= 3 || SHORT_TERMS.has(word)) && !STOP.has(word)) || [];
   const terms = new Set(tokens.flatMap(token => [token, ...(SYNONYMS[token] || [])]));
   return clubs.map(club => {
     const name = words(club.name), description = words(club.description);
@@ -16,6 +18,13 @@ export function lexicalCandidates(clubs: Club[], query: string, limit = 8): Club
     return { club, score };
   }).filter(item => item.score > 0).sort((a,b) => b.score - a.score || a.club.name.localeCompare(b.club.name))
     .slice(0,limit).map(item => item.club);
+}
+
+/** Current-message matches come first; earlier turns only fill remaining slots so an old topic cannot crowd out a new one. */
+export function conversationCandidates(clubs: Club[], message: string, context: string, limit = 8): Club[] {
+  const seen = new Set<string>();
+  return [...lexicalCandidates(clubs, message, limit), ...lexicalCandidates(clubs, context, limit)]
+    .filter(club => !seen.has(club.id) && seen.add(club.id)).slice(0, limit);
 }
 
 export function validateFinderResponse(raw: string, shortlist: Club[]): { matches: { id: string; whyItFits: string }[]; followUp: string | null } {
