@@ -22,7 +22,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/cu-ceramics-club-v4.webp"
   },
   {
     "id": "boulder-venture-club",
@@ -47,7 +48,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/boulder-venture-club-v4.webp"
   },
   {
     "id": "circle-k-international",
@@ -72,7 +74,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/circle-k-international-v4.webp"
   },
   {
     "id": "african-student-association",
@@ -96,7 +99,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/african-student-association-v4.webp"
   },
   {
     "id": "cu-boulder-swing-dance",
@@ -121,7 +125,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/cu-boulder-swing-dance-v4.webp"
   },
   {
     "id": "ai-development-club",
@@ -146,7 +151,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/ai-development-club-v4.webp"
   },
   {
     "id": "cu-farm-garden-club",
@@ -171,7 +177,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": "farmclub@colorado.edu"
+    "contactEmail": "farmclub@colorado.edu",
+    "imagePath": "/art/cu-farm-garden-club-v4.webp"
   },
   {
     "id": "cu-board-game-club",
@@ -196,7 +203,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/cu-board-game-club-v4.webp"
   },
   {
     "id": "cu-model-united-nations",
@@ -221,7 +229,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": "modelun@colorado.edu"
+    "contactEmail": "modelun@colorado.edu",
+    "imagePath": "/art/cu-model-united-nations-v4.webp"
   },
   {
     "id": "aerospace-graduate-student-organization",
@@ -246,7 +255,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/aerospace-graduate-student-organization-v4.webp"
   },
   {
     "id": "amuse-creative-writing-club",
@@ -271,7 +281,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": "amuse@colorado.edu"
+    "contactEmail": "amuse@colorado.edu",
+    "imagePath": "/art/amuse-creative-writing-club-v4.webp"
   },
   {
     "id": "cu-mock-trial",
@@ -296,7 +307,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": "cumocktrial@colorado.edu"
+    "contactEmail": "cumocktrial@colorado.edu",
+    "imagePath": "/art/cu-mock-trial-v4.webp"
   },
   {
     "id": "alpine-club-at-cu",
@@ -321,7 +333,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/alpine-club-at-cu-v4.webp"
   },
   {
     "id": "cu-boulder-hillel",
@@ -346,7 +359,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/cu-boulder-hillel-v4.webp"
   },
   {
     "id": "cu-astronomy-club",
@@ -371,7 +385,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/cu-astronomy-club-v4.webp"
   },
   {
     "id": "best-buddies",
@@ -396,7 +411,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/best-buddies-v4.webp"
   },
   {
     "id": "buffs-for-reproductive-rights",
@@ -421,7 +437,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/buffs-for-reproductive-rights-v4.webp"
   },
   {
     "id": "crochet-and-conversation",
@@ -446,7 +463,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/crochet-and-conversation-v4.webp"
   },
   {
     "id": "american-sign-language-club",
@@ -471,7 +489,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/american-sign-language-club-v4.webp"
   },
   {
     "id": "badminton-club",
@@ -496,7 +515,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/badminton-club-v4.webp"
   },
   {
     "id": "adobe-creative-club",
@@ -521,7 +541,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/adobe-creative-club-v4.webp"
   },
   {
     "id": "advancing-indigenous-people-in-stem",
@@ -546,7 +567,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/advancing-indigenous-people-in-stem-v4.webp"
   },
   {
     "id": "african-graduate-students-association",
@@ -571,7 +593,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/african-graduate-students-association-v4.webp"
   },
   {
     "id": "alliteration-club-creating-connection",
@@ -596,7 +619,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/alliteration-club-creating-connection-v4.webp"
   },
   {
     "id": "alpha-epsilon-delta",
@@ -621,7 +645,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": "aed@colorado.edu"
+    "contactEmail": "aed@colorado.edu",
+    "imagePath": "/art/alpha-epsilon-delta-v4.webp"
   },
   {
     "id": "alternative-asset-club",
@@ -646,7 +671,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/alternative-asset-club-v4.webp"
   },
   {
     "id": "american-cancer-society",
@@ -671,7 +697,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/american-cancer-society-v4.webp"
   },
   {
     "id": "american-choral-directors-association-cu-boulder-student-chapter",
@@ -696,7 +723,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/american-choral-directors-association-cu-boulder-student-chapter-v4.webp"
   },
   {
     "id": "american-institute-of-architecture-students-cu-boulder-chapter",
@@ -721,7 +749,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/american-institute-of-architecture-students-cu-boulder-chapter-v4.webp"
   },
   {
     "id": "american-medical-student-association",
@@ -746,7 +775,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/american-medical-student-association-v4.webp"
   },
   {
     "id": "american-planning-association-for-students",
@@ -771,7 +801,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/american-planning-association-for-students-v4.webp"
   },
   {
     "id": "anthropology-club",
@@ -796,7 +827,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/anthropology-club-v4.webp"
   },
   {
     "id": "4-13-club",
@@ -821,7 +853,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/4-13-club-v4.webp"
   },
   {
     "id": "american-society-of-civil-engineers",
@@ -846,7 +879,8 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": "asce@colorado.edu"
+    "contactEmail": "asce@colorado.edu",
+    "imagePath": "/art/american-society-of-civil-engineers-v4.webp"
   },
   {
     "id": "american-society-of-mechanical-engineers",
@@ -871,6 +905,7 @@
     "lastVerifiedAt": "2026-11-29",
     "isVerified": true,
     "meetingDetails": null,
-    "contactEmail": null
+    "contactEmail": null,
+    "imagePath": "/art/american-society-of-mechanical-engineers-v4.webp"
   }
 ]

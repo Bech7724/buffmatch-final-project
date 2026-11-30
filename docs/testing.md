@@ -16,7 +16,7 @@ Run on macOS with Node 26.7.0 via `npm run dev`, with the course key in a gitign
 **Endpoint checks**
 - 9001 chat (`cyankiwi/Qwen3.6-35B-A3B-AWQ-4bit`): live Finder answers returned with the `AI FINDER` label (not `BASELINE FALLBACK`). Observed latency for one request: ~7.0 s (`POST /api/finder 200 in 7.0s`).
 - 9002 embeddings (`nvidia/Nemotron-3-Embed-1B-BF16`): direct `POST /v2/embed` query request returned HTTP 200.
-- 9006 images: not yet tested.
+- 9006 images (`black-forest-labs/FLUX.2-klein-4B`): working; see the illustrations section.
 
 **Automated checks (same day, before and after the fixes below)**
 - `npm test` 24/24 before the fixes; 28/28 after (4 new regression tests plus new assertions in the existing route test). `npm run typecheck` and `npm run build` pass. `npm run evaluate:baseline`: 11/11 answerable profiles hit in top 3; no-match profile correct.
@@ -41,12 +41,27 @@ Run on macOS with Node 26.7.0 via `npm run dev`, with the course key in a gitign
 | 4 | Hiking request → clarifying question → "yes" → "anything more casual?" | Stay on the hiking/outdoors topic | "No strong matches in our current catalog" (empty shortlist) | Retrieval only used the last user message ("yes"). Now uses the last 3 user messages as context | Browser: follow-up stayed on Alpine Club instead of "No strong matches". Regression test added |
 | 5 | Hiking request, then "anything more casual?" (intermittent) | Live answer | `BASELINE FALLBACK — Live AI is temporarily unavailable` after 30.2 s. Server log: `[finder] live AI fell back to baseline: Empty model response`. Other requests took 21–23 s | Qwen3.6 is a reasoning model; on harder follow-ups it spent the 2048-token budget on hidden reasoning and returned empty content twice (retry included). Added `chat_template_kwargs: { enable_thinking: false }` to the 9001 request, since picking from ≤8 records does not need extended reasoning. Also added a server log line that records only the failure category (timeout, HTTP status, empty or invalid response), never student text, model output, or the key | Browser, twice: both follow-ups answered live (`AI FINDER`) with a clarifying question; no fallback. Route test asserts thinking is disabled |
 
-**Still open from this session:** no record has commitment data, so the model cannot judge "casual"; after the fixes it asks a clarifying question instead of guessing. Latency should be re-measured with thinking disabled during the 12-profile live evaluation. Image generation (9006) and the 12-profile live evaluation are not yet run.
+**Still open from this session:** no record has commitment data, so the model cannot judge "casual"; after the fixes it asks a clarifying question instead of guessing. Latency should be re-measured with thinking disabled during the 12-profile live evaluation. The 12-profile live evaluation is not yet run.
+
+## Club illustrations (November 30, 2026, Adam Birhane)
+
+Generated with the course 9006 service (`black-forest-labs/FLUX.2-klein-4B`) by `npm run generate:art -- --all` (one request at a time, ~1 s each, 35/35 saved, 0 failed). Prompts live in `scripts/art-prompts.ts`; images are cached in `public/art/<club-id>-<version>.webp` and recorded in each club's `imagePath`, so retakes and page loads never call the image service.
+
+| Iteration | Problem observed | Change |
+|---|---|---|
+| v1 | Garbled text in the image (club name and a misspelled description) and a busy, obviously AI look | The prompt contained the club name and description, which the model rendered as text. v2 uses a hand-written visual subject per club (objects and settings, no people, nothing that usually carries lettering) and never includes the club name. A test enforces both |
+| v2 | Subject cut off at the bottom, empty sky at the top | Square images were center-cropped into wide frames. Added `object-position: center 80%` and switched to 768×512 (3:2) images that match the frames |
+| v3 | Climbing rope floating in mid-air | The prompt asked the subject to fill the frame top to bottom. v4 asks for objects resting naturally on a surface with realistic gravity |
+| v4 | Reviewed all 35. Three corrected individually: Hillel (one candle and a baguette instead of two candles and challah), badminton (racket floating), ASL club (speech bubbles were the wrong symbol for a signed language) | Subjects rewritten and regenerated with `--club=<id>` |
+
+**File size:** the service returns uncompressed PNGs (~1.2 MB each, 41.3 MB total). The script now converts to WebP at quality 85 with `sharp` (~20 KB each, 0.57 MB total) with no visible difference.
+
+**Labeling and fallback:** every illustration shows an "AI-generated illustration" label on cards and detail pages, and alt text says the same. A new `ClubArt` component falls back to the labeled placeholder ("Artwork placeholder") when a club has no image or the image fails to load. Manual check: hid `alpine-club-at-cu-v4.webp`, hard-refreshed, and Alpine Club showed the placeholder and label on both its card and detail page while other clubs kept their illustrations; file restored afterwards. Automated test: `artState` in `tests/image.test.ts`.
 
 ## Open / not tested
 
-1. **Live API (resolved Nov 30 for chat and embeddings):** see the live testing section above. Image generation (9006) has still not been called.
-2. **Artwork:** no generated image assets; club cards use visibly labeled placeholders. Generate and cache only after the 9006 request path is permitted and verified.
+1. **Live API (resolved Nov 30 for chat and embeddings):** see the live testing section above. Image generation (9006) also works; see the illustrations section.
+2. **Artwork (resolved Nov 30):** all 35 clubs have reviewed, cached AI illustrations; see the illustrations section above.
 3. **Grounding:** model explanations need manual review for unsupported claims even if JSON IDs validate. Evaluate baseline and live Finder on the same fixed profiles once endpoints work.
 4. **Coverage:** catalog has 35 public directory listings, within the proposed 30–50. Reverify activity and source evidence over time; the source links are filtered listings, not direct detail pages.
 5. **UI:** a full keyboard/screen-reader audit, tablet/desktop visual pass, and teammate usability testing remain. External official links were inspected in catalog and one browser spot-check; not all 35 were independently opened by this agent.

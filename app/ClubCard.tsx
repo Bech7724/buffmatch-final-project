@@ -1,5 +1,6 @@
 import { ArrowRight, ExternalLink, Heart, Sparkles } from 'lucide-react';
 import type { Club } from '../lib/ranking';
+import ClubArt from './ClubArt';
 
 export default function ClubCard({ club, reason, featured = false, saved, onOpen, onSave }: {
   club: Club; reason?: string; featured?: boolean; saved: boolean;
@@ -7,8 +8,7 @@ export default function ClubCard({ club, reason, featured = false, saved, onOpen
 }) {
   return <article className={`club-card ${featured ? 'club-card-featured' : ''}`}>
     <button className="club-art" type="button" onClick={() => onOpen(club.id)} aria-label={`View ${club.name}`} data-category={club.category.toLowerCase()}>
-      {club.imagePath ? <img src={club.imagePath} alt={`AI-generated illustration for ${club.name}`} loading="lazy" /> : <><span className="art-orbit orbit-one"/><span className="art-orbit orbit-two"/><span className="art-monogram" aria-hidden="true">{club.name.slice(0, 1)}</span></>}
-      <span className="art-label">{club.imagePath ? 'AI-generated illustration' : 'Artwork placeholder'}</span>
+      <ClubArt club={club} variant="card" />
     </button>
     <div className="club-content">
       <div className="card-topline"><span className="eyebrow">{club.category}</span><button className={`save-button ${saved ? 'is-saved' : ''}`} type="button" aria-label={`${saved ? 'Remove' : 'Save'} ${club.name}`} aria-pressed={saved} onClick={() => onSave(club.id)}><Heart size={19} fill={saved ? 'currentColor' : 'none'} /></button></div>
