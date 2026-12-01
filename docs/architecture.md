@@ -1,6 +1,6 @@
 # Architecture and behavior
 
-Next.js 16 / React 19 / TypeScript provide the client interface and server routes. The validated, read-only JSON catalog contains 35 public university directory listings. No account or database service is required.
+Next.js 16.4.6 / React 19.3.1 / TypeScript 5.9.3 provide the client interface and server routes. The validated, read-only JSON catalog contains 35 public university directory listings. No account or database service is required.
 
 ## State and reset
 
@@ -37,3 +37,7 @@ November 30 live evidence is in `live-smoke-results.json` and `embedding-smoke-r
 Native history URLs represent home, quiz steps, results, filters, Finder, favorites, preferences and comparison. `/clubs/[id]` is a real server route that validates the ID and returns a 404 for unknown records. Detail return paths are restricted to local root query routes. Shared links contain only a club ID, never private quiz text.
 
 View changes and quiz steps focus the main heading; removing a saved/comparison card moves focus to a stable heading. A skip link, pressed states, current navigation/steps, progress and live status/loading messages support keyboard use. Long choice lists have search and selected summaries. Comparison is an accessible, horizontally scrollable table at phone widths.
+
+## Visual identity
+
+The interface uses CU Gold `#CFB87C`, black and neutral grays. Accessible CU Gold `#8D7334` provides gold text on light backgrounds. Arial/Helvetica system fonts avoid a third-party font request. See [CU Boulder visual identity](https://www.colorado.edu/imc/cu-boulder-brand/visual-identity). This styling does not imply university affiliation.

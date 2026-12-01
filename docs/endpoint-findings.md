@@ -10,7 +10,7 @@ Observed November 30, 2026 with authorized course credentials. All three `/v1/mo
 
 The embedding request uses `texts`, `input_type: query|document`, `embedding_types: ["float"]` and `truncate: END`. Query and document formats stay consistent. The app does not use the alternative `/v1/embeddings` route.
 
-Chat uses `chat_template_kwargs: {enable_thinking:false}`, `response_format: {type:"json_object"}`, temperature 0.2 and a 4096-token budget. Adam Birhane's live tests found that harder follow-ups could exhaust the previous budget on hidden reasoning and return empty final content. Disabling thinking fixed the observed failure. Only final content is consumed; reasoning and credentials are never logged or sent to the browser.
+Chat uses `chat_template_kwargs: {enable_thinking:false}`, `response_format: {type:"json_object"}`, temperature 0.2 and a 4096-token budget. Earlier live tests found that harder follow-ups could exhaust the previous budget on hidden reasoning and return empty final content. Disabling thinking fixed the observed failure. Only final content is consumed; reasoning and credentials are never logged or sent to the browser.
 
 `CLASS_CHAT_API_KEY`, `CLASS_EMBED_API_KEY` and `CLASS_IMAGE_API_KEY` permit separate endpoint credentials; `CLASS_API_KEY` is a fallback. Origins and keys are server environment configuration, never client input or `NEXT_PUBLIC_*`. Port 9000 is reserved for Hermes and unused. The handout specifies HTTP; use the intended course network with fictional/non-sensitive inputs.
 

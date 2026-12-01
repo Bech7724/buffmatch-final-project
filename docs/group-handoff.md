@@ -1,4 +1,4 @@
-# BuffMatch group handoff — November 30, 2026
+# BuffMatch group handoff — December 1, 2026
 
 ## Current app
 
@@ -16,17 +16,31 @@ Twenty clubs expose named contacts in public directory rows; six expose a missio
 
 All art is illustrative rather than actual event photography. The set was reviewed for subject relevance and absence of lettering. The app labels generated art and handles broken image loads.
 
-## Remaining team deliverables
+## Presentation and team-reported contributions
+
+The [native Google Slides deck](https://docs.google.com/presentation/d/1vXTV-QIy4jo37wlXI6zsFUt66gspwBfwjCPHFOqO5nY/edit) has 11 slides with actual app screenshots, sources, test evidence and an approximately 11-minute talk track. Presentation date: Friday, December 4, 2026. A PDF export is available in the final handoff package.
+
+Team-reported contributions:
+
+- **Jaxon Riley Combs:** idea creation, slide design and finalization, and most app fine-tuning.
+- **Ben Chavez:** initial app draft and GitHub organization.
+- **Seamus Podwoski:** idea design and the initial slide draft.
+- **Jameson Davis:** idea creation and some app fine-tuning.
+- **Adam Birhane:** ideas and team encouragement.
+
+Reported coding tools are Claude, Codex and Hermes, alongside class services. Exact underlying coding-agent model versions were not recorded and remain disclosed as unknown. App runtime models are verified in README and endpoint-findings.md.
+
+## Remaining submission steps
 
 - Confirm instructor access to the private repository.
-- Review the app together and record actual usability feedback and contributions.
+- Review the app together and record actual usability feedback.
 - Submit the final tested source ZIP/TGZ with the repository link; exclude credentials, node_modules and build output. See testing.md for clean-export evidence.
-- Finish the PPTX/PDF deck and 10–12 minute presentation. In-person groups add 3 minutes Q&A; online groups provide MP4.
-- Document actual coding tools and their underlying models, app software/model stack, sources, development iterations, bugs, contributions and limitations.
+- Rehearse the completed deck for the 10–12 minute presentation. In-person groups add 3 minutes Q&A; online groups provide MP4.
+- Confirm exact coding-agent model versions if recoverable. The deck already covers the app stack, sources, iterations, tests, contributions and limitations.
 - Have each member submit their own peer evaluation. Submit non-course testing keys only through Canvas if applicable.
 
 No team member’s work should be inferred from this agent’s commits. This app review does not independently establish instructor approval timing or originality. The obsolete brainstorming/agent prompt was removed from the repository root; earlier versions remain in Git history. Keep the submitted proposal and instructor feedback with the group’s course records.
 
 ## Recorded development evidence
 
-Adam Birhane documented live Finder testing on November 30 and the candidate-label, saved-preference attribution, AI/pottery retrieval, conversational context and empty-reasoning-output fixes. His later v4 illustration update is also retained with its prompt subjects and compact WebP assets. Those Finder fixes and their regression tests are preserved in the combined main branch. This is a record of documented work, not a complete contribution allocation. The team must supply the actual human roles and coding-tool/model details for the final presentation.
+The repository retains the November 30 Finder fixes for candidate labeling, saved-preference attribution, AI/pottery retrieval, conversational context and empty reasoning output. The v4 illustration update, pictorial prompts, compact WebP assets and regression tests are preserved on main. Repository history is development evidence; the latest team-reported human responsibilities appear above.
