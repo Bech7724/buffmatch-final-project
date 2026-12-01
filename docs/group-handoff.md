@@ -14,12 +14,20 @@ Presentation: **Friday, December 4, 2026 — Group A**. The [11-slide native dec
 
 Here, app fine-tuning means application refinements; no model-training claim is made. These roles are the team's account, not an inference from agent commits.
 
-Reported coding tools: **Claude, Codex and Hermes**, alongside course services. Adam's GitHub handoff update reports Claude Opus 5.5 as a coding model. Other exact underlying coding-agent model versions were not recorded. Recover them from actual session records if possible; do not substitute the app's runtime model IDs. [Runtime models](endpoint-findings.md) are recorded separately.
+## Coding tools
+
+| Tool   | Model / configuration                                                                                                       |
+| ------ | --------------------------------------------------------------------------------------------------------------------------- |
+| Claude | Claude Opus 5.5, reported in Adam's GitHub handoff update.                                                                  |
+| Codex  | GPT-6 for this Codex session. No more specific variant is exposed in the session instructions.                              |
+| Hermes | Course-provided endpoints, confirmed by the team. The underlying model ID for the earlier Hermes sessions was not recorded. |
+
+These development tools are separate from the app's [verified runtime models](endpoint-findings.md). A course endpoint identifies a service, not necessarily its underlying model.
 
 ## Submission steps
 
 1. Proposal approval and instructor access to the private [GitHub repository](https://github.com/Bech7724/buffmatch-final-project) were confirmed by the team on December 1, 2026. Retain the approval/feedback records.
-2. Review the remaining items in the [assignment checklist](rubric-checklist.md), including exact coding-agent models and any borrowed design references.
+2. Review the remaining items in the [assignment checklist](rubric-checklist.md), including any borrowed design references and the unrecorded Hermes model ID.
 3. Run the [documented checks](testing.md), then export merged main without secrets, dependencies or build output:
 
    ```bash
