@@ -2159,3 +2159,57 @@ h2 em {
   background: var(--gold);
   color: #000;
 }
+
+/* Illustrations are 3:2 (768x512). Give every art frame the same 3:2 shape so the
+   image fills it exactly: no side bars and nothing cropped. Kept last so it wins
+   over the fixed heights set earlier and in the media queries. */
+.club-art,
+.club-card-featured .club-art,
+.detail-art {
+  height: auto;
+  aspect-ratio: 3 / 2;
+  padding: 0; /* .club-art is a <button>; default button padding left a gap around the image */
+}
+.club-art img,
+.detail-art img {
+  object-fit: cover;
+}
+
+/* Card actions: Compare and Not interested as clear, tappable pill buttons. */
+.card-options {
+  justify-content: flex-start;
+  gap: 8px;
+}
+.card-options button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 6px 14px;
+  border: 1px solid #dddddd;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #111111;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+.card-options button:hover {
+  border-color: #111111;
+}
+.card-options button[aria-pressed="true"] {
+  background: #cfb87c;
+  border-color: #cfb87c;
+  color: #111111;
+  font-weight: 700;
+}
+.card-options button[aria-label^="Not interested"] {
+  margin-left: auto;
+  color: #565a5c;
+  font-weight: 500;
+}
+.card-options button[aria-label^="Not interested"]:hover {
+  color: #111111;
+}

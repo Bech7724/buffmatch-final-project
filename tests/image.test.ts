@@ -56,8 +56,8 @@ test("every catalog illustration decodes at the intended size with matching prov
     const bytes = await readFile(`public${club.imagePath}`);
     const metadata = await sharp(bytes).metadata();
     assert.equal(metadata.format, "webp");
-    assert.equal(metadata.width, 768);
-    assert.equal(metadata.height, 512);
+    assert.equal(metadata.width, 1536); // generated at 768x512, upscaled 2x (see postProcess in each .json)
+    assert.equal(metadata.height, 1024);
     const provenance = JSON.parse(
       await readFile(
         `public${club.imagePath.replace(/\.webp$/, ".json")}`,

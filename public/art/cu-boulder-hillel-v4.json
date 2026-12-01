@@ -7,5 +7,12 @@
   "sourceCommit": "2d68dd05ae44a2ea5eb6053f57985231763d6bba",
   "generationDateReported": "2026-11-30",
   "provenance": "Imported existing course-generated artwork; original exact generation timestamp not recorded.",
-  "sha256": "09aefb5628cd306e3c52f67d229b6d46ac361df4f1dd3d3f2edb2484552b5347"
+  "sha256": "3c862900df4d8a6254e6ffea924231e5e1552210d926eb075c9a82fde6b5e901",
+  "postProcess": {
+    "date": "2026-12-01",
+    "by": "Adam Birhane",
+    "description": "Recolored the same generated image to the CU-inspired app palette with scripts/recolor-art.py: mustard/gold areas mapped to CU Gold #CFB87C, all other colors mapped to brightness-preserving warm greys (greens to charcoal/black, terracotta to grey, cream to off-white). Composition unchanged; no new model call. Then upscaled 2x (768x512 to 1536x1024) with Real-ESRGAN realesr-animevideov3-x2 (ncnn, CPU) so the detail page stays sharp on high-density screens; composition unchanged.",
+    "script": "scripts/recolor-art.py",
+    "size": "1536x1024"
+  }
 }

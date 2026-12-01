@@ -62,6 +62,13 @@ Use the [handoff export procedure](group-handoff.md) for the latest merged main.
 | Baseline misses printed “false” while CI still exited successfully                     | Nonzero evaluator exit on any failed expected result                                                 | Synthetic failing-profile regression                         |
 | Stale docs said images/live APIs were untested                                         | Replaced contradictory status text; removed obsolete root brainstorming prompt                       | Current README/docs; history retained in Git                 |
 
+### Illustration palette and fit (December 1, 2026, Adam Birhane)
+
+- **Palette:** after the CU theme change, the illustrations' forest green and terracotta clashed with CU Gold/black/grey. The same 35 images were recolored without regenerating (`scripts/recolor-art.py`): gold areas to CU Gold `#CFB87C`, all other colors to brightness-preserving warm greys. Each `<id>-v4.json` records the recolor and its new sha256. Before/after review of six clubs; the wooden garden box reads as olive-grey.
+- **Fit:** cards showed grey side bars because the 3:2 images were letterboxed (`object-fit: contain`) in wider frames (about 2.25:1). Art frames now use `aspect-ratio: 3 / 2` with `object-fit: cover` and no button padding (the frame is a `<button>`), so each image fills its frame exactly with nothing cropped. Verified in the browser: frame 279×186, image 279×186.
+- **Sharpness:** the detail page shows the art about 1,050 px wide, about 2,100 device pixels on a Retina screen, so 768×512 images were stretched about 2.7× and looked soft. The same images were upscaled 2× to 1536×1024 with Real-ESRGAN (`realesr-animevideov3-x2`, an illustration model) instead of plain resizing; edges stay crisp. All 35 total 1.1 MB. The image test now expects 1536×1024.
+- **Checks:** 53/53 tests (including the image size/sha256/provenance test), typecheck, build and baseline evaluation pass.
+
 ## Before presenting
 
 Confirm current details with club officers and gather actual teammate usability feedback. See the [assignment checklist](rubric-checklist.md) for access, coding-model and submission gaps. Never commit credentials or actual student conversations.
