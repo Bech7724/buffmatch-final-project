@@ -10,11 +10,11 @@ Presentation: **Friday, December 4, 2026 — Group A**. The [11-slide native dec
 | Ben Chavez        | Initial app draft and GitHub organization.                              |
 | Seamus Podwoski   | Idea design and the initial slide draft.                                |
 | Jameson Davis     | Idea creation and some app fine-tuning.                                 |
-| Adam Birhane      | Ideas and team encouragement; first live tests of the 9001 chat, 9002 embedding and 9006 image services; found and fixed five Finder bugs (shortlist described as the whole catalog, saved choices attributed to the chat, "AI" dropped from search, follow-ups losing context, empty responses from hidden reasoning); built the illustration pipeline and generated and reviewed all 35 club images (commits `cd1cd0e`, `2d68dd0`). |
+| Adam Birhane      | Ideas and team encouragement.                                           |
 
 Here, app fine-tuning means application refinements; no model-training claim is made. These roles are the team's account, not an inference from agent commits.
 
-Reported coding tools: **Claude, Codex and Hermes**, alongside course services. Adam Birhane's live testing, Finder fixes and illustration work used Claude (Claude Opus 5.5). Other exact underlying coding-agent model versions were not recorded. Recover them from actual session records if possible; do not substitute the app's runtime model IDs. [Runtime models](endpoint-findings.md) are recorded separately.
+Reported coding tools: **Claude, Codex and Hermes**, alongside course services. Adam's GitHub handoff update reports Claude Opus 5.5 as a coding model. Other exact underlying coding-agent model versions were not recorded. Recover them from actual session records if possible; do not substitute the app's runtime model IDs. [Runtime models](endpoint-findings.md) are recorded separately.
 
 ## Submission steps
 
