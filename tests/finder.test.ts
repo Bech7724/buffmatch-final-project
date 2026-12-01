@@ -182,3 +182,11 @@ test("valid recommendations may include a bounded refinement question", () => {
   assert.equal(parsed.matches[0].id, "music");
   assert.equal(parsed.followUp, "Do you prefer performance or production?");
 });
+
+test("exact names containing numbers and punctuation remain searchable offline", () => {
+  const catalog = [{ ...clubs[0], id: "4-13-club", name: "4:13 Club" }];
+  assert.equal(
+    lexicalCandidates(catalog, "I want 4:13 Club.")[0]?.id,
+    "4-13-club",
+  );
+});

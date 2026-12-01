@@ -51,7 +51,11 @@ npm run test:live
 npm run evaluate:live
 ```
 
-The baseline evaluation uses 12 fictional profiles and reports top-three hits and exits unsuccessfully if any expected result regresses. It does not measure independent user satisfaction or live-model factual accuracy. See `docs/testing.md` for outcomes and limits, and `docs/rubric-checklist.md` for assignment coverage.
+The baseline evaluation uses 12 fictional profiles and reports top-three hits and exits unsuccessfully if any expected result regresses. It does not measure independent user satisfaction or live-model factual accuracy. See `docs/testing.md` and `docs/stress-testing.md` for outcomes and limits, and `docs/rubric-checklist.md` for assignment coverage.
+
+## Repeated production checks
+
+`npm run test:stress` runs 200 fixed scenarios against a live-configured production server and an explicitly offline server. It checks all 35 detail routes and images as well as quiz/Finder requests, exclusions, histories, filters and invalid inputs. See `docs/stress-testing.md` for the two-server setup, the three-pass results and the separate browser fault checks.
 
 ## Artwork
 

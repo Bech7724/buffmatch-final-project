@@ -44,3 +44,41 @@ test("uncertainty does not hide clubs and dismissed IDs cannot be reintroduced",
     false,
   );
 });
+
+test("comma and conjunction clauses keep positive requests outside a negation", () => {
+  for (const text of [
+    "Avoid sports, I want art and pottery.",
+    "I don’t want badminton, I want pottery.",
+    "No badminton and I want pottery.",
+  ]) {
+    const excluded = excludedClubIds(clubs, text);
+    assert.ok(excluded.has("badminton-club"));
+    assert.ok(!excluded.has("cu-ceramics-club"));
+  }
+  const excluded = excludedClubIds(
+    clubs,
+    "I am not interested in art, I want climbing.",
+  );
+  assert.ok(excluded.has("cu-ceramics-club"));
+  assert.ok(!excluded.has("alpine-club-at-cu"));
+});
+test("lack of experience or a preference is not a dislike", () => {
+  for (const text of [
+    "I don't have any experience with pottery.",
+    "No preference, I like climbing.",
+    "I have no knowledge of artificial intelligence.",
+  ])
+    assert.equal(excludedClubIds(clubs, text).size, 0);
+});
+test("latest explicit preference can revise earlier conversation without unhiding saved dismissals", () => {
+  const text = "No badminton.\nActually, I want badminton now.";
+  assert.ok(!excludedClubIds(clubs, text).has("badminton-club"));
+  assert.ok(
+    excludedClubIds(clubs, text, ["badminton-club"]).has("badminton-club"),
+  );
+  assert.ok(
+    excludedClubIds(clubs, "No music, I want art.").has(
+      "american-choral-directors-association-cu-boulder-student-chapter",
+    ),
+  );
+});

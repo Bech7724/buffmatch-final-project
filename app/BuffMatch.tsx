@@ -145,6 +145,7 @@ export default function BuffMatch({
   const mainRef = useRef<HTMLElement>(null);
   const chatEndRef = useRef<HTMLDivElement>(null);
   const chatInputRef = useRef<HTMLInputElement>(null);
+  const mobileMenuRef = useRef<HTMLButtonElement>(null);
   const generation = useRef(0);
   const pending = useRef<AbortController | null>(null);
   const byId = useMemo(
@@ -485,7 +486,7 @@ export default function BuffMatch({
           query: [
             ...history.filter((x) => x.role === "user").map((x) => x.content),
             message,
-          ].join(" "),
+          ].join("\n"),
         },
       ]);
     } catch {
@@ -537,12 +538,18 @@ export default function BuffMatch({
         return club ? [{ club, score: 0, reason: item.whyItFits }] : [];
       });
     return completeRecommendations(clubs, direct, 5, {
-      text: `${text} ${preferences.written || ""}`,
+      text: `${preferences.written || ""}\n${text}`,
       excludedIds: preferences.excludedIds,
     });
   }
   const boardMatches = quizResults
-    ? recomposed(quizResults.matches, preferences.written)
+    ? recomposed(
+        quizResults.matches,
+        quizHistory
+          .filter((turn) => turn.role === "user")
+          .map((turn) => turn.content)
+          .join("\n"),
+      )
     : localMatches;
   const chosenContext = chosen
     ? contexts[chosen.id] ||
@@ -599,7 +606,15 @@ export default function BuffMatch({
       <a className="skip-link" href="#main-content">
         Skip to main content
       </a>
-      <header className="site-header">
+      <header
+        className="site-header"
+        onKeyDown={(event) => {
+          if (event.key === "Escape" && mobileOpen) {
+            setMobileOpen(false);
+            requestAnimationFrame(() => mobileMenuRef.current?.focus());
+          }
+        }}
+      >
         <div className="header-inner">
           <button
             className="wordmark"
@@ -614,6 +629,7 @@ export default function BuffMatch({
             <span className="wordmark-dot">.</span>
           </button>
           <nav
+            id="main-navigation"
             className={`main-nav ${mobileOpen ? "nav-open" : ""}`}
             aria-label="Main navigation"
           >
@@ -643,6 +659,8 @@ export default function BuffMatch({
           </button>
           <button
             className="mobile-menu"
+            ref={mobileMenuRef}
+            aria-controls="main-navigation"
             onClick={() => setMobileOpen(!mobileOpen)}
             onKeyDown={(e) => {
               if (e.key === "Escape") setMobileOpen(false);
