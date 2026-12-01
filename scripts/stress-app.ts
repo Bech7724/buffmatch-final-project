@@ -343,7 +343,12 @@ const liveExtra: Spec[] = [
   {
     name: "machine-learning",
     message: "I want machine learning and AI.",
-    expected: [ai],
+    expected: [
+      ai,
+      "ai-club-at-cu-boulder",
+      "artificial-intelligence-student-association",
+      "mba-ai-in-business-club",
+    ],
   },
   {
     name: "punctuation-name",
@@ -382,7 +387,11 @@ for (const c of clubs) {
     const r = await request(live + "/clubs/" + c.id);
     assert.equal(r.status, 200);
     const html = unescape(await r.text());
-    assert.ok(html.includes(c.name));
+    assert.equal(
+      html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1],
+      c.name,
+      "selected detail heading, not a name elsewhere in the bundled catalog",
+    );
     assert.ok(html.includes("Not published in the public listing"));
     assert.ok(html.includes(c.officialUrl));
     return { status: r.status };
@@ -434,7 +443,16 @@ for (const [i, url] of urls.entries())
   });
 
 async function main() {
-  assert.equal(cases.length, 200, "fixed scenario count");
+  assert.equal(
+    cases.length,
+    clubs.length * 3 + 95,
+    "catalog-wide scenario count",
+  );
+  assert.equal(
+    new Set(cases.map((c) => c.name)).size,
+    cases.length,
+    "unique scenario names",
+  );
   const results: object[] = [];
   let failures = 0;
   for (const c of cases) {
@@ -460,7 +478,9 @@ async function main() {
       console.log("FAIL " + c.name + ": " + message.split("\n")[0]);
     }
     if (results.length % 20 === 0)
-      console.log(`Completed ${results.length}/200; ${failures} failures`);
+      console.log(
+        `Completed ${results.length}/${cases.length}; ${failures} failures`,
+      );
   }
   const out = process.argv[2] || "docs/stress-results.json";
   await writeFile(
@@ -484,7 +504,9 @@ async function main() {
       2,
     ) + "\n",
   );
-  console.log(`FINAL ${cases.length - failures}/200 passed; report: ${out}`);
+  console.log(
+    `FINAL ${cases.length - failures}/${cases.length} passed; report: ${out}`,
+  );
   if (failures) process.exitCode = 1;
 }
 main().catch((error) => {

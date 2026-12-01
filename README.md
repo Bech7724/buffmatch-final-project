@@ -22,8 +22,8 @@ For live AI, copy `.env.example` to `.env.local` and add your authorized course 
 ## What you can do
 
 - Select multiple interests, goals, activities and time preferences in a four-step quiz, or describe what you want in Finder.
-- Receive five distinct suggestions when at least five clubs remain eligible. **Similar club** and **Explore another interest** labels distinguish alternatives from potential matches. Exclusions take priority over the five-club target.
-- Browse 35 clubs, filter results, save favorites, hide/restore suggestions and compare up to three clubs.
+- Receive five distinct suggestions when at least five clubs remain eligible. **Related option** and **Explore another interest** labels distinguish alternatives from potential matches. Exclusions take priority over the five-club target.
+- Browse 744 listings, filter by listing type, category and interest, move through 24-item pages, save favorites, hide/restore suggestions and compare up to three clubs.
 - Open shareable club details with source links, activities and available public contact information.
 - Edit **My interests**, or use **Retake quiz** / **Start a new conversation** to clear previous preferences and hidden clubs. Favorites and comparison selections stay saved in this browser.
 
@@ -31,9 +31,9 @@ For live AI, copy `.env.example` to `.env.local` and add your authorized course 
 
 ## Data and AI limits
 
-Club facts come from public BuffConnect listings. Twenty clubs have named contacts and six publish emails; member counts, current schedules and commitment levels remain unknown. A directory listing does not establish current activity or eligibility. Check the official listing before joining.
+The catalog includes all 620 distinct records in the December 1 BuffConnect snapshot, plus additional listings from official CU sources: 744 total. It distinguishes student organizations, sport clubs, Greek life, residence communities, programs, events and campus resources. There are 256 records with named contacts and 91 with published emails; member counts, current schedules and commitment levels remain unknown. A directory listing does not establish current activity or eligibility. Check the official listing before joining.
 
-Wordless AI illustrations depict activities, not real club events. Their prompts, model IDs and provenance accompany each asset. Finder validates catalog IDs and screens risky factual claims, but generated explanations still require source checking. Service failures produce labeled baseline suggestions. This curated catalog does not cover every CU club.
+Wordless AI illustrations depict activities, not real club events. The original 35 individual illustrations are supplemented by labeled shared topic covers. Their prompts, model IDs and provenance accompany each asset. Finder validates catalog IDs and screens risky factual claims, but generated explanations still require source checking. Service failures produce labeled baseline suggestions. Coverage is a dated snapshot, not an automatic feed or a claim that every group is currently active. [Coverage and link issues](docs/catalog-expansion.md) explain the scope.
 
 ## Check the project
 
@@ -45,7 +45,7 @@ npm run evaluate:baseline
 npm audit --audit-level=high
 ```
 
-The regression suite has 53 tests. Recorded production evidence contains five 200-scenario passes: an initial 187/200, then four 200/200 reruns. These are HTTP scenarios, not 1,000 manual user sessions. See [testing and limits](docs/testing.md) for dates, live/fallback modes and reproduction steps.
+The regression suite has 59 tests, including full-catalog name discovery, pagination and bounded embedding batches. The expanded 744-listing matrix passed **2,327/2,327** scenarios, with 39 live responses and one safe fallback among 40 live-configured requests. Historical prototype evidence contains five 200-scenario passes: an initial 187/200, then four 200/200 reruns. These are HTTP scenarios, not 1,000 manual user sessions. See [testing and limits](docs/testing.md) for dates, live/fallback modes and reproduction steps.
 
 ## Navigate the repository
 
@@ -53,7 +53,7 @@ The regression suite has 53 tests. Recorded production evidence contains five 20
 | ------------------------------------------------ | ------------------------------------------------------------------ |
 | `app/`                                           | Interface, detail routes and server-side Finder API                |
 | `lib/`                                           | Catalog validation, ranking, retrieval, state and grounding guards |
-| `data/clubs.json`                                | Curated club facts and editorial discovery tags                    |
+| `data/clubs.json`                                | Source-backed listings and editorial discovery tags                |
 | `public/art/`                                    | Cached illustrations and per-image provenance                      |
 | `scripts/`, `tests/`, `evaluation/`              | Generation tools, checks and fictional test profiles               |
 | [Documentation index](docs/README.md)            | User guide, architecture, sources and test evidence                |

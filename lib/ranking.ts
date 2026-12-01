@@ -1,4 +1,4 @@
-import { eligibleClubs } from "./constraints";
+import { eligibleClubs, positiveQueryText } from "./constraints";
 export type Club = {
   id: string;
   name: string;
@@ -22,6 +22,11 @@ export type Club = {
   listingStatus?: string;
   joiningInfo?: string;
   highlights?: string[];
+  entryType?: string;
+  audience?: string;
+  imageTopic?: string;
+  additionalSources?: { label: string; url: string }[];
+  directoryId?: string | null;
 };
 
 export type Preferences = {
@@ -156,6 +161,31 @@ export function completeRecommendations(
   );
   const categories = new Set(unique.map((match) => match.club.category));
   const topics = new Set(unique.flatMap((match) => clubTopics(match.club)));
+  const queryTerms = [
+    ...new Set(
+      positiveQueryText(rules.text || "")
+        .toLowerCase()
+        .match(/\b[a-z]{3,}\b/g) || [],
+    ),
+  ].filter(
+    (term) =>
+      ![
+        "the",
+        "and",
+        "for",
+        "with",
+        "club",
+        "clubs",
+        "want",
+        "like",
+        "find",
+        "please",
+        "interested",
+        "recommend",
+        "some",
+        "looking",
+      ].includes(term),
+  );
   const extras = clubs
     .filter((club) => !ids.has(club.id))
     .map((club) => {
@@ -169,14 +199,23 @@ export function completeRecommendations(
       const sharedTopics = clubTopics(club).filter((topic) =>
         topics.has(topic),
       );
+      const recordWords = new Set(
+        `${club.name} ${club.interestTags.join(" ")}`
+          .toLowerCase()
+          .match(/\b[a-z]{3,}\b/g) || [],
+      );
+      const sharedQuery = queryTerms.filter((term) => recordWords.has(term));
       const score =
+        sharedQuery.length * 24 +
         sharedTopics.length * 3 +
         sharedInterests.length * 4 +
         sharedActivities.length * 2 +
         (category ? 12 : 0);
-      const reason = score
-        ? `Similar option: ${category ? `shares the ${club.category} category` : sharedInterests.length || sharedActivities.length ? `shares ${[...sharedInterests, ...sharedActivities].join(", ")}` : `has a related ${sharedTopics.join(" / ")} theme`} with a result above. ${club.description}`
-        : `Explore another interest: this is not a direct match to your request. ${club.description}`;
+      const reason = sharedQuery.length
+        ? `Similar option: its name or interest tags also mention ${sharedQuery.join(" and ")}. ${club.description}`
+        : score
+          ? `Similar option: ${category ? `shares the ${club.category} category` : sharedInterests.length || sharedActivities.length ? `shares ${[...sharedInterests, ...sharedActivities].join(", ")}` : `has a related ${sharedTopics.join(" / ")} theme`} with a result above. ${club.description}`
+          : `Explore another interest: this is not a direct match to your request. ${club.description}`;
       return {
         club,
         score,

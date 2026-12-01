@@ -1,6 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { rankClubs, recommendClubs, type Club } from "../lib/ranking";
+import {
+  rankClubs,
+  recommendClubs,
+  completeRecommendations,
+  type Club,
+} from "../lib/ranking";
 
 const club = (
   id: string,
@@ -126,6 +131,29 @@ test("five suggestions keep direct matches first and label alternatives honestly
   assert.equal(unrelated.length, 5);
   assert.ok(unrelated.every((x) => x.kind === "explore"));
   assert.equal(recommendClubs([], { interests: [], goals: [] }).length, 0);
+  const soccer = {
+    ...club("soccer-team", ["Sports"]),
+    name: "Soccer Team",
+    category: "Sport Clubs",
+  };
+  const rowing = { ...club("rowing", ["Sports"]), category: "Sport Clubs" };
+  const pickup = {
+    ...club("pickup-soccer", ["Soccer"]),
+    name: "Pickup Soccer",
+    category: "Recreation",
+  };
+  const related = completeRecommendations(
+    [soccer, rowing, pickup],
+    [{ club: soccer, score: 1, reason: "Soccer" }],
+    3,
+    { text: "Soccer" },
+  );
+  assert.equal(
+    related[1].club.id,
+    pickup.id,
+    "same-sport alternatives outrank a generic shared category",
+  );
+  assert.equal(related[1].kind, "similar");
 });
 test("multiple activities count once each and unknown commitment never counts", () => {
   const result = rankClubs(

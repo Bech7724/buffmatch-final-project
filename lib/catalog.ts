@@ -1,5 +1,6 @@
 import bundledCatalog from "../data/clubs.json";
 import type { Club } from "./ranking";
+import topics from "../data/art-topics.json";
 
 export function validateCatalog(input: unknown): Club[] {
   if (!Array.isArray(input)) throw new Error("Catalog must be an array");
@@ -78,6 +79,38 @@ export function validateCatalog(input: unknown): Club[] {
     )
       throw new Error(`Invalid image path for ${club.id}`);
     if (ids.has(club.id)) throw new Error(`Duplicate club ID: ${club.id}`);
+    if (
+      club.entryType !== undefined &&
+      ![
+        "Student organization",
+        "Fraternity or sorority",
+        "Sport club",
+        "Program",
+        "Campus resource",
+        "Event or competition",
+        "Residence community",
+        "Student government",
+      ].includes(club.entryType)
+    )
+      throw new Error(`Invalid entry type for ${club.id}`);
+    if (
+      club.imageTopic !== undefined &&
+      !Object.hasOwn(topics, club.imageTopic)
+    )
+      throw new Error(`Unknown artwork topic for ${club.id}`);
+    if (
+      club.additionalSources !== undefined &&
+      (!Array.isArray(club.additionalSources) ||
+        club.additionalSources.some(
+          (source) =>
+            !source ||
+            typeof source.label !== "string" ||
+            !source.label.trim() ||
+            typeof source.url !== "string" ||
+            !/^https:\/\//.test(source.url),
+        ))
+    )
+      throw new Error(`Invalid additional sources for ${club.id}`);
     ids.add(club.id);
     if (club.isVerified !== true)
       throw new Error(`Unverified record in live catalog: ${club.id}`);
@@ -85,6 +118,7 @@ export function validateCatalog(input: unknown): Club[] {
       club.officialUrl,
       club.sourceUrl,
       ...(club.contactUrl ? [club.contactUrl] : []),
+      ...(club.additionalSources?.map((source) => source.url) || []),
     ]) {
       if (typeof link !== "string" || !link.startsWith("https://"))
         throw new Error(`HTTPS URL required for ${club.id}`);

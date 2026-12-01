@@ -1,7 +1,32 @@
 import type { Club } from "./ranking";
+import { positiveQueryText } from "./constraints";
 
 const STOP = new Set([
   "a",
+  "am",
+  "interested",
+  "more",
+  "anything",
+  "else",
+  "another",
+  "other",
+  "thing",
+  "things",
+  "ones",
+  "one",
+  "yes",
+  "also",
+  "maybe",
+  "now",
+  "actually",
+  "this",
+  "there",
+  "these",
+  "those",
+  "all",
+  "sure",
+  "whether",
+  "prefer",
   "an",
   "and",
   "are",
@@ -60,6 +85,8 @@ const SYNONYMS: Record<string, string[]> = {
   hiking: ["outdoors", "hike"],
   hike: ["outdoors", "hiking"],
   outdoors: ["hiking", "nature"],
+  outdoor: ["outdoors", "nature"],
+  climbing: ["climbers"],
   friendship: ["friends", "community"],
   friends: ["community", "social"],
   soccer: ["sports"],
@@ -88,6 +115,8 @@ export function lexicalCandidates(
   query: string,
   limit = 8,
 ): Club[] {
+  const originalQuery = query;
+  query = positiveQueryText(query);
   const tokens =
     query
       .toLowerCase()
@@ -99,6 +128,7 @@ export function lexicalCandidates(
   const terms = new Set(
     tokens.flatMap((token) => [token, ...(SYNONYMS[token] || [])]),
   );
+  const expandedQuery = ` ${query.toLowerCase()} ${tokens.includes("ai") || tokens.includes("ml") ? "artificial intelligence" : ""} `;
   return clubs
     .map((club) => {
       const name = words(club.name),
@@ -113,12 +143,29 @@ export function lexicalCandidates(
           .replace(/[’']/g, "")
           .replace(/[^a-z0-9]+/g, " ")
           .trim();
-      const phrase = ` ${canonical(query)} `;
-      const exactName = [club.name, club.id].some((value) =>
-        phrase.includes(` ${canonical(value)} `),
-      );
+      const phrase = ` ${canonical(originalQuery)} `;
+      const exactName = [club.name, club.id].some((value) => {
+        if (!phrase.includes(` ${canonical(value)} `)) return false;
+        // A name such as Engineers Without Borders contains a negation word.
+        // Protect the complete name, then test whether the request excludes it.
+        const escaped = value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        const masked = originalQuery.replace(
+          new RegExp(escaped, "gi"),
+          "catalogexactname",
+        );
+        return positiveQueryText(masked).includes("catalogexactname");
+      });
       const score =
         (exactName ? 100 : 0) +
+        club.interestTags.reduce(
+          (sum, tag) =>
+            sum +
+            (tag.trim().split(/\s+/).length > 1 &&
+            expandedQuery.includes(` ${tag.toLowerCase()} `)
+              ? 6
+              : 0),
+          0,
+        ) +
         [...terms].reduce(
           (sum, term) =>
             sum +
@@ -146,9 +193,13 @@ export function conversationCandidates(
   limit = 8,
 ): Club[] {
   const seen = new Set<string>();
+  const followUp =
+    /^(?:anything|something|any|what about|how about)?\s*(?:more casual|less competitive|more relaxed|more social|less intense)\??$/i.test(
+      message.trim(),
+    );
   return [
-    ...lexicalCandidates(clubs, message, limit),
-    ...lexicalCandidates(clubs, context, limit),
+    ...lexicalCandidates(clubs, followUp && context ? context : message, limit),
+    ...lexicalCandidates(clubs, followUp && context ? message : context, limit),
   ]
     .filter((club) => !seen.has(club.id) && seen.add(club.id))
     .slice(0, limit);

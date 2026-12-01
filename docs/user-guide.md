@@ -1,8 +1,10 @@
 # User guide
 
-BuffMatch helps you explore a curated set of 35 CU Boulder clubs. It does not enroll you in a club or guarantee membership. You do not need an account.
+BuffMatch helps you explore 744 CU Boulder organizations and campus opportunities. It does not enroll you in a club or guarantee membership. You do not need an account.
 
 ## Launch
+
+[Open the public BuffMatch app](https://buffmatch-group-a.jaxonrileycombs.chatgpt.site). No installation is needed for the hosted demo. To run the source locally:
 
 Install Node.js 22+ and npm, open a terminal in the project folder, then run:
 
@@ -15,12 +17,12 @@ Visit [localhost:3000](http://localhost:3000). Keep the terminal running; press 
 
 ## Find and refine clubs
 
-1. Choose **Find my clubs**. Select multiple interests, goals, activities and time preferences. Use the choice-list search for long lists. Back preserves your answers. The final written answer is optional and limited to 500 characters.
-2. Review the results. Potential matches appear first. **Similar club** uses related discovery tags; **Explore another interest** offers a different direction. These labels are suggestions, not compatibility percentages. The board aims for five distinct clubs, but never restores excluded clubs just to fill space.
+1. Choose **Find my clubs**. Select multiple interests, goals, activities and time preferences. Use the choice-list search for long lists. Choices load in groups of 48; **Show more options** reveals the next group while preserving selections. Back preserves your answers. The final written answer is optional and limited to 500 characters.
+2. Review the results. Potential matches appear first. **Related option** uses related discovery tags; **Explore another interest** offers a different direction. These labels are suggestions, not compatibility percentages. The board aims for five distinct clubs, but never restores excluded clubs just to fill space.
 3. Open a club for its description, activities, public contacts, source date and official listing. Some officer messaging requires BuffConnect sign-in. Unpublished counts/schedules stay unknown. Confirm current participation details with the club.
 4. Use **Save club** to build a shortlist and **Compare** to select up to three clubs. Open **Compare clubs** for the table. Use **Not interested** to hide a club; **Hidden clubs** restores it.
 
-Choose **Explore clubs** to browse with keyword, category and interest filters. When fewer than five clubs match, additional suggestions appear separately and may fall outside your filter. Detail links and browse filters survive refresh; a shared club link does not contain your quiz text.
+Choose **Explore clubs** to browse with keyword, category, interest and listing-type filters. Browse pages show up to 24 records; **Previous** and **Next** move through every result. A **Program** or **Campus resource** is not a student club. Open **Official campus guides and directories** for all 38 supplied source pages. When fewer than five clubs match, additional suggestions appear separately and may fall outside your filter. Detail links and browse filters survive refresh; a shared club link does not contain your quiz text.
 
 ## Finder and resets
 

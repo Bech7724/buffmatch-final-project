@@ -22,7 +22,11 @@ export default function ClubArtwork({ club }: { club: Club }) {
       {hasImage ? (
         <img
           src={club.imagePath!}
-          alt={`AI-generated illustration of ${club.interestTags.join(", ")} activities`}
+          alt={
+            club.imageTopic
+              ? `AI-generated topic illustration: ${club.imageTopic.replaceAll("-", " ")}`
+              : `AI-generated illustration of ${club.interestTags.join(", ")} activities`
+          }
           loading="lazy"
           onError={() => setFailed(true)}
         />
@@ -35,7 +39,11 @@ export default function ClubArtwork({ club }: { club: Club }) {
           </span>
         </>
       )}
-      <span className="art-label">{label}</span>
+      <span className="art-label">
+        {hasImage && club.imageTopic
+          ? "AI-generated topic illustration"
+          : label}
+      </span>
     </>
   );
 }

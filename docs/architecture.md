@@ -1,6 +1,6 @@
 # Architecture and behavior
 
-Next.js 16.4.6 / React 19.3.1 / TypeScript 5.9.3 provide the client interface and server routes. The validated, read-only JSON catalog contains 35 public university directory listings. The catalog is bundled with the application, with a fresh copy per load, so it works in Node and hosted Worker runtimes. No account or database service is required.
+Next.js 16.4.6 / React 19.3.1 / TypeScript 5.9.3 provide the client interface and server routes. The validated, read-only JSON catalog contains 744 source-checked listings across organizations, sport clubs, programs and resources. The catalog is bundled with the application, with a fresh copy per load, so it works in Node and hosted Worker runtimes. No account or database service is required.
 
 ## State and reset
 
@@ -10,7 +10,7 @@ Retaking the quiz clears all preferences. Starting a new Finder conversation cle
 
 ## Retrieval and generation
 
-The quiz and conversational Finder share `/api/finder`. The server validates choices against the catalog and uses structured choices and written answers for quiz retrieval. Finder prioritizes the current message and uses user messages from up to six recent conversation entries; saved quiz choices are system background for tie-breaking, never claimed as text typed into chat. Short AI/ML/VR/AR terms and pottery synonyms are supported. A lexical shortlist runs without services. With credentials, 9002 query/document embeddings are fused with lexical ranks using reciprocal rank fusion (k=60); no more than eight candidates go to 9001 chat.
+The quiz and conversational Finder share `/api/finder`. The server validates choices against the catalog and uses structured choices and written answers for quiz retrieval. Finder prioritizes the current message and uses user messages from up to six recent conversation entries; saved quiz choices are system background for tie-breaking, never claimed as text typed into chat. Short AI/ML/VR/AR terms and pottery synonyms are supported. A lexical shortlist runs without services. Negated topics are removed from positive retrieval text, while complete names such as Engineers Without Borders remain searchable. Short refinements retain the preceding topic. With credentials, 9002 query/document embeddings are fused with lexical ranks using reciprocal rank fusion (k=60); no more than eight candidates go to 9001 chat. Document requests are split into batches of at most 64, with three concurrent batches. The full catalog cache is reused across exclusions, and concurrent cold requests share the pending embedding operation. Failed batches do not populate the cache.
 
 Explicit negative clauses and hidden club IDs are filtered before retrieval and all filler selection. The model may accept zero to five candidates. The server validates JSON shape, explanation length, known IDs and duplicates; accepted matches preserve retrieval order. A factual-risk guard replaces unsupported numeric, schedule, fee, membership or commitment claims with catalog-backed explanations. This is a guardrail, not a complete semantic proof; manual grounding review remains necessary. Zero accepted matches require a nonempty clarification. Valid matches may also include one bounded refinement question; this does not invalidate useful results. Malformed/empty output gets one corrective request, followed by a labeled baseline fallback. Provider details and credentials are not exposed to the client.
 
@@ -18,13 +18,13 @@ Explicit negative clauses and hidden club IDs are filtered before retrieval and 
 
 The result composer preserves potential matches first and fills to five distinct records when at least five eligible records remain. Exclusions take precedence when fewer are available. Alternatives use shared categories, tags, activities and editorial topics: outdoor exploration, movement/recreation, creativity, technology/engineering, service/advocacy and professional learning. Equal-scoring alternatives preserve catalog order. If nothing is related, the remaining records are explicitly marked as another interest to explore. These topic associations are discovery heuristics, not club eligibility or verified participation facts.
 
-Browse retains keyword/category/interest results and presents additional suggestions separately when fewer than five records match. A smaller or empty catalog never generates fictional clubs. Baseline evaluation still reports top-three hit rates independently of this display policy.
+Browse retains keyword/category/interest/type results, with URL-backed pagination of 24 records per page, and presents additional suggestions separately when fewer than five records match. A smaller or empty catalog never generates fictional clubs. Baseline evaluation still reports top-three hit rates independently of this display policy.
 
 ## Data and artwork
 
 Expanded descriptions/highlights are public-mission paraphrases reviewed for unsupported claims. Named contacts, emails and listing caveats come directly from public BuffConnect rows. Missing member counts and meeting details stay unknown. A directory listing is not proof of current registration, meetings or eligibility.
 
-All illustrations are cached `public/art/*-v4.webp` files generated through class 9006 from reviewed pictorial subjects in `scripts/art-prompts.ts`. Metadata includes prompt, model, endpoint, hash and provenance. Imported artwork references its original source commit rather than inventing exact generation timestamps. The generator converts returned PNGs to compact WebP. Illustrations are text-free and explicitly labeled as generated rather than real event photos. The stable ClubArtwork component handles image load failures.
+Individual and shared topic illustrations are cached WebP files generated through class 9006. The UI identifies shared topic covers, and `data/art-topics.json` holds their subjects. Individual pictorial subjects remain in `scripts/art-prompts.ts`. Metadata includes prompt, model, endpoint, hash and provenance. Imported artwork references its original source commit rather than inventing exact generation timestamps. The generator converts returned PNGs to compact WebP. Illustrations are text-free and explicitly labeled as generated rather than real event photos. The stable ClubArtwork component handles image load failures.
 
 ## Service and security boundary
 

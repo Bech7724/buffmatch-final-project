@@ -41,3 +41,22 @@ test("detail return links stay inside the app and malformed quiz steps are bound
     0,
   );
 });
+
+test("type filters and listing pages survive detail return and reload", () => {
+  const state = readLocation(
+    new URL(
+      "https://example.com/?view=discover&type=Sport+club&page=2&q=soccer",
+    ),
+  );
+  const restored = readLocation(
+    new URL(locationPath(state), "https://example.com"),
+  );
+  assert.equal(restored.entryType, "Sport club");
+  assert.equal(restored.page, 2);
+  assert.equal(restored.query, "soccer");
+  assert.equal(
+    readLocation(new URL("https://example.com/?page=Infinity")).page,
+    10000,
+  );
+  assert.equal(readLocation(new URL("https://example.com/?page=oops")).page, 1);
+});

@@ -39,7 +39,9 @@ test("uncertainty does not hide clubs and dismissed IDs cannot be reintroduced",
   assert.ok(results.every((m) => !hidden.includes(m.club.id)));
   assert.equal(
     eligibleClubs(clubs, "no AI or pottery").some((c) =>
-      /Development|Ceramics/.test(c.name),
+      /artificial intelligence|ceramics|pottery/i.test(
+        [c.name, ...c.interestTags].join(" "),
+      ),
     ),
     false,
   );
