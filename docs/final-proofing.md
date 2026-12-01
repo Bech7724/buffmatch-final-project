@@ -16,7 +16,7 @@ A separate review compared all 35 short/expanded descriptions and activity highl
 
 Names, links and contacts are catalog data. Generated recommendation explanations are separately constrained and screened, but the risk guard cannot prove complete semantic grounding. Illustrations are labeled AI representations, not photographs or official club artwork.
 
-[Testing](testing.md) distinguishes 53 automated tests, 800 historical HTTP scenario executions, actual live/fallback modes and browser observations. It does not describe those scenarios as 800 manual sessions or an independent user study. [Endpoint findings](endpoint-findings.md) records observed runtime model IDs; exact underlying coding-agent models remain unrecorded.
+[Testing](testing.md) distinguishes 53 automated tests, 800 historical HTTP scenario executions, actual live/fallback modes and browser observations. It does not describe those scenarios as 800 manual sessions or an independent user study. [Endpoint findings](endpoint-findings.md) records observed runtime model IDs; Adam now reports Claude Opus 5.5 for his work in the handoff; other exact underlying coding-agent models remain unrecorded.
 
 ## Handoff limits
 
