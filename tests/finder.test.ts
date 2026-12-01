@@ -83,21 +83,19 @@ test("retrieval ignores incidental substrings and maps volunteering to service",
 });
 
 test("starter prompts prioritize directly tagged catalog clubs over broad categories", () => {
-  assert.equal(
+  assert.ok(
     lexicalCandidates(
       catalog,
       "I like music and want to try something new",
       1,
-    )[0]?.name,
-    "American Choral Directors Association CU Boulder Student Chapter",
+    )[0]?.interestTags.some((tag) => /music/i.test(tag)),
   );
-  assert.equal(
+  assert.ok(
     lexicalCandidates(
       catalog,
       "I want to meet people through volunteering",
       1,
-    )[0]?.name,
-    "Circle K International",
+    )[0]?.interestTags.some((tag) => /service|volunteer/i.test(tag)),
   );
 });
 
@@ -146,9 +144,12 @@ test("an empty model result requires a meaningful clarification", () => {
 });
 
 test("short terms like AI and pottery find their clubs offline", () => {
-  assert.equal(
-    lexicalCandidates(catalog, "i am interested in ai", 1)[0]?.id,
-    "ai-development-club",
+  assert.ok(
+    lexicalCandidates(
+      catalog,
+      "i am interested in ai",
+      1,
+    )[0]?.interestTags.includes("Artificial Intelligence"),
   );
   assert.equal(
     lexicalCandidates(catalog, "I like pottery", 1)[0]?.id,
@@ -156,14 +157,13 @@ test("short terms like AI and pottery find their clubs offline", () => {
   );
 });
 test("current messages outrank previous topics and short follow-ups retain context", () => {
-  assert.equal(
+  assert.ok(
     conversationCandidates(
       catalog,
       "i am interested in ai",
       "I want a competitive outdoor club",
       8,
-    )[0]?.id,
-    "ai-development-club",
+    )[0]?.interestTags.includes("Artificial Intelligence"),
   );
   assert.ok(
     conversationCandidates(
@@ -188,5 +188,34 @@ test("exact names containing numbers and punctuation remain searchable offline",
   assert.equal(
     lexicalCandidates(catalog, "I want 4:13 Club.")[0]?.id,
     "4-13-club",
+  );
+});
+
+test("negated topics never outrank the positive request in the expanded catalog", () => {
+  const found = lexicalCandidates(
+    catalog,
+    "I am not interested in art, I want climbing.",
+    3,
+  );
+  assert.ok(found.some((club) => club.id === "alpine-club-at-cu"));
+  assert.ok(
+    found.every((club) =>
+      /climb/i.test(
+        [club.name, club.description, ...club.interestTags].join(" "),
+      ),
+    ),
+  );
+  const followUp = conversationCandidates(
+    catalog,
+    "Anything more casual?",
+    "I want climbing.",
+    3,
+  );
+  assert.ok(
+    followUp.every((club) =>
+      /climb/i.test(
+        [club.name, club.description, ...club.interestTags].join(" "),
+      ),
+    ),
   );
 });

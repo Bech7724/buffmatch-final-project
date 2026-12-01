@@ -1,0 +1,9 @@
+{
+  "topicId": "outdoors",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a hiking backpack, boots and a folded blank map resting on a rock with mountains beyond. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:56:56.907Z",
+  "sha256": "0866bc954c333617dfc2d55e01b4b63e06430a84317d2567c9e24e2cc6a3235c"
+}

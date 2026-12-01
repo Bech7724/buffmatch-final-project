@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { POST } from "../app/api/finder/route";
+import catalog from "../data/clubs.json";
 
 test("finder keeps provider requests server-side and accepts only catalog IDs", async () => {
   const previousKey = process.env.CLASS_API_KEY;
@@ -72,7 +73,7 @@ test("finder keeps provider requests server-side and accepts only catalog IDs", 
     );
     assert.equal(
       calls.filter((call) => call.body.input_type === "document").length,
-      1,
+      Math.ceil(catalog.length / 64),
     );
     assert.equal(
       calls.filter((call) => call.body.input_type === "query").length,
@@ -217,7 +218,11 @@ test("finder prompt labels the shortlist as candidates and keeps saved preferenc
     const system = chatBody.messages[0].content as string;
     const user = chatBody.messages.at(-1).content as string;
     assert.match(system, /CANDIDATES/);
-    assert.match(system, /larger catalog of \d+ verified clubs/);
+    assert.match(
+      system,
+      /larger catalog of \d+ source-checked clubs and campus opportunities/,
+    );
+    assert.match(system, /audience/);
     assert.match(system, /background only/);
     assert.doesNotMatch(user, /Gaming/);
     assert.equal(chatBody.chat_template_kwargs?.enable_thinking, false);
@@ -252,7 +257,9 @@ test("offline Finder honors negative clauses and hidden clubs before filling to 
     const data = await response.json();
     assert.equal(data.mode, "baseline");
     assert.equal(data.matches.length, 5);
-    assert.equal(data.matches[0].id, "alpine-club-at-cu");
+    assert.ok(
+      ["alpine-club-at-cu", "cu-climbing-team"].includes(data.matches[0].id),
+    );
     assert.ok(
       !data.matches.some((m: { id: string }) =>
         [

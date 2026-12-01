@@ -1,4 +1,6 @@
-# Testing and bug log
+# Testing and maintenance
+
+The current 744-listing catalog passed **59 automated tests** and **2,327/2,327 production HTTP scenarios** on December 1, 2026. The expanded run returned 39 live replies and one safe baseline fallback among 40 live-configured requests. [Expansion coverage and fixes](catalog-expansion.md) and [raw results](stress-catalog-expansion.json) describe this revision. The earlier sections below retain dated prototype evidence.
 
 Reviewed December 1, 2026. Inputs are fictional. Recorded checks establish specific observed behavior, not independent user satisfaction, perfect factual accuracy or future provider availability.
 
@@ -26,7 +28,7 @@ npm run evaluate:live
 
 | Check                        | Recorded result                                                                                                                                                                                                                                                                           |
 | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Automated suite              | 53 tests: catalog, ranking/ties, exclusions, five-result composition, storage/migration, navigation, retrieval, grounding guards, provider failure, images/embeddings and evaluation failure detection.                                                                                   |
+| Automated suite              | 59 tests: catalog, ranking/ties, exclusions, five-result composition, storage/migration, navigation, retrieval, grounding guards, provider failure, images/embeddings and evaluation failure detection.                                                                                   |
 | Typecheck / production build | Passed. Unknown detail IDs return 404. CI repeats install, audit, tests, typecheck, build and baseline evaluation.                                                                                                                                                                        |
 | Dependency audit             | No vulnerabilities reported at the December 1 check. Advisories can change; rerun before submission.                                                                                                                                                                                      |
 | Baseline evaluation          | 12 fixed profiles: 11/11 answerable top-three hits; the intentional no-fit case has no direct matches. The evaluator exits nonzero on failed expectations.                                                                                                                                |

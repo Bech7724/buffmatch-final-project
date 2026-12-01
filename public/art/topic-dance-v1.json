@@ -1,0 +1,9 @@
+{
+  "topicId": "dance",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: dance shoes resting on a wooden studio floor beside a folded dance ribbon. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:56:45.113Z",
+  "sha256": "fb682fc58989e7552e46036826d6104b767e88612695e8343b40edfad5229296"
+}

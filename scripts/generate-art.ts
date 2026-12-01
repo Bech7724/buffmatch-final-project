@@ -17,7 +17,9 @@ async function main() {
   const catalogPath = path.join(process.cwd(), "data", "clubs.json");
   const load = async () =>
     validateCatalog(JSON.parse(await readFile(catalogPath, "utf8")));
-  const clubs = (await load()).filter((club) => all || club.id === id);
+  const clubs = (await load()).filter(
+    (club) => !club.imageTopic && (all || club.id === id),
+  );
   if (!clubs.length) throw new Error("Unknown verified club ID");
   const key = process.env.CLASS_IMAGE_API_KEY || process.env.CLASS_API_KEY;
   const base = process.env.CLASS_IMAGE_BASE_URL || "http://dobolyi.com:9006/v1";

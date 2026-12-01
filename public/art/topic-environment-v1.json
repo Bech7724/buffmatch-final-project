@@ -1,0 +1,9 @@
+{
+  "topicId": "environment",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a potted sapling, solar panel model and reusable water bottle on a table with mountain silhouettes beyond. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:56:51.801Z",
+  "sha256": "792ccf83a18283816627d36e95a45ae7d90b1f312a690baaa5b9f4167d3f7cd1"
+}

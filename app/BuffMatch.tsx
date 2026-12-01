@@ -26,7 +26,7 @@ import {
   type Match,
 } from "../lib/ranking";
 import { conversationCandidates } from "../lib/finder";
-import { filterClubs } from "../lib/discovery";
+import { filterClubs, discoveryPage, PAGE_SIZE } from "../lib/discovery";
 import { eligibleClubs } from "../lib/constraints";
 import { availableActivities } from "../lib/preferences";
 import { parsePreferences, parseSavedIds } from "../lib/storage";
@@ -41,6 +41,7 @@ import {
 import ClubCard, { matchLabel, type MatchKind } from "./ClubCard";
 import ClubArtwork from "./ClubArtwork";
 import ChoiceGroup from "./ChoiceGroup";
+import campusGuides from "../data/campus-guides.json";
 
 type FinderResult = { id: string; whyItFits: string; kind?: MatchKind };
 type Recommendation = {
@@ -96,8 +97,7 @@ function resultContext(
   const result: Record<string, ContextRecord> = {};
   for (const club of clubs) {
     const item = (value as Record<string, unknown>)[club.id] as
-      | ContextRecord
-      | undefined;
+      ContextRecord | undefined;
     if (item && typeof item.reason === "string" && item.reason.length <= 1500)
       result[club.id] = {
         reason: item.reason,
@@ -122,6 +122,8 @@ export default function BuffMatch({
     query,
     category,
     interest,
+    entryType,
+    page,
     selected,
     step: quizStep,
   } = location;
@@ -169,6 +171,15 @@ export default function BuffMatch({
     () => eligibleClubs(clubs, "", preferences.excludedIds),
     [clubs, preferences.excludedIds],
   );
+  const entryTypes = useMemo(
+    () => [
+      "All",
+      ...[
+        ...new Set(clubs.map((c) => c.entryType || "Student organization")),
+      ].sort(),
+    ],
+    [clubs],
+  );
   const localMatches = useMemo(
     () => recommendClubs(clubs, preferences),
     [clubs, preferences],
@@ -178,12 +189,14 @@ export default function BuffMatch({
     new URL(safeReturnPath(location.from), "http://localhost"),
   ).view;
   const visible = useMemo(
-    () => filterClubs(available, query, category, interest),
-    [available, query, category, interest],
+    () => filterClubs(available, query, category, interest, entryType),
+    [available, query, category, interest, entryType],
   );
+  const browsePage = discoveryPage(visible, page);
   const alternatives = useMemo(
     () =>
-      visible.length < 5 && (query || category !== "All" || interest !== "All")
+      visible.length < 5 &&
+      (query || category !== "All" || interest !== "All" || entryType !== "All")
         ? completeRecommendations(
             available,
             visible.map((club) => ({ club, score: 0, reason: "" })),
@@ -193,7 +206,7 @@ export default function BuffMatch({
             (match) => !visible.some((club) => club.id === match.club.id),
           )
         : [],
-    [available, visible, query, category, interest],
+    [available, visible, query, category, interest, entryType],
   );
 
   useEffect(() => {
@@ -273,7 +286,7 @@ export default function BuffMatch({
     });
   }
   function changeFilters(patch: Partial<LocationState>) {
-    go({ ...location, ...patch }, true);
+    go({ ...location, ...patch, page: patch.page ?? 1 }, true);
   }
   function openClub(id: string, context?: ContextRecord) {
     if (context) setContexts((old) => ({ ...old, [id]: context }));
@@ -722,8 +735,8 @@ export default function BuffMatch({
                 </h1>
                 <p className="hero-description">
                   There’s a whole campus beyond the classroom. Tell us what
-                  you’re into, and discover student organizations that feel like
-                  you.
+                  you’re into, and discover clubs and campus opportunities that
+                  feel like you.
                 </p>
                 <div className="hero-actions">
                   <button className="button button-primary" onClick={startQuiz}>
@@ -737,7 +750,8 @@ export default function BuffMatch({
                   </button>
                 </div>
                 <p className="hero-note">
-                  Real organizations. Your kind of community.
+                  {clubs.length} source-checked listings. Your kind of
+                  community.
                 </p>
               </div>
               <div className="hero-stage" aria-hidden="true">
@@ -1029,13 +1043,15 @@ export default function BuffMatch({
         {view === "discover" && (
           <section className="page-container">
             <div className="page-heading">
-              <span className="eyebrow">THE CLUB EDIT</span>
+              <span className="eyebrow">CLUBS & CAMPUS OPPORTUNITIES</span>
               <h1>
                 Find something <em>worth joining.</em>
               </h1>
               <p>
-                Explore source-checked listings. Confirm current availability
-                with each club.
+                Explore student organizations, sport clubs, Greek life, programs
+                and campus resources. Listing types are shown on every card.
+                Check the official source for current availability and
+                eligibility.
               </p>
             </div>
             <div className="browse-toolbar">
@@ -1046,7 +1062,7 @@ export default function BuffMatch({
                   value={query}
                   maxLength={200}
                   onChange={(e) => changeFilters({ query: e.target.value })}
-                  placeholder="Search clubs or interests…"
+                  placeholder="Search clubs, programs or interests…"
                 />
               </label>
               <label className="category-field">
@@ -1075,19 +1091,37 @@ export default function BuffMatch({
                   ))}
                 </select>
               </label>
+              <label className="category-field">
+                <span className="sr-only">Listing type</span>
+                <select
+                  aria-label="Listing type"
+                  value={entryType}
+                  onChange={(e) => changeFilters({ entryType: e.target.value })}
+                >
+                  {entryTypes.map((value) => (
+                    <option key={value} value={value}>
+                      {value === "All" ? "All listing types" : value}
+                    </option>
+                  ))}
+                </select>
+              </label>
             </div>
             <div className="result-row">
               <span>
-                {visible.length} exact {visible.length === 1 ? "club" : "clubs"}{" "}
-                found
+                {visible.length} exact{" "}
+                {visible.length === 1 ? "listing" : "listings"} found
               </span>
-              {(query || category !== "All" || interest !== "All") && (
+              {(query ||
+                category !== "All" ||
+                interest !== "All" ||
+                entryType !== "All") && (
                 <button
                   onClick={() =>
                     changeFilters({
                       query: "",
                       category: "All",
                       interest: "All",
+                      entryType: "All",
                     })
                   }
                 >
@@ -1096,7 +1130,39 @@ export default function BuffMatch({
               )}
             </div>
             {visible.length ? (
-              <div className="card-grid">{clubCards(visible)}</div>
+              <>
+                <div className="card-grid">{clubCards(browsePage.records)}</div>
+                {browsePage.pages > 1 && (
+                  <nav className="browse-pagination" aria-label="Listing pages">
+                    <button
+                      className="button button-outline"
+                      disabled={browsePage.page === 1}
+                      onClick={() => {
+                        changeFilters({ page: browsePage.page - 1 });
+                        requestAnimationFrame(focusHeading);
+                      }}
+                    >
+                      Previous
+                    </button>
+                    <span role="status">
+                      Page {browsePage.page} of {browsePage.pages} ·{" "}
+                      {(browsePage.page - 1) * PAGE_SIZE + 1}–
+                      {Math.min(browsePage.page * PAGE_SIZE, visible.length)} of{" "}
+                      {visible.length}
+                    </span>
+                    <button
+                      className="button button-outline"
+                      disabled={browsePage.page === browsePage.pages}
+                      onClick={() => {
+                        changeFilters({ page: browsePage.page + 1 });
+                        requestAnimationFrame(focusHeading);
+                      }}
+                    >
+                      Next
+                    </button>
+                  </nav>
+                )}
+              </>
             ) : (
               <div className="empty-state">
                 <h2>No exact matches</h2>
@@ -1108,6 +1174,7 @@ export default function BuffMatch({
                       query: "",
                       category: "All",
                       interest: "All",
+                      entryType: "All",
                     })
                   }
                 >
@@ -1117,7 +1184,7 @@ export default function BuffMatch({
             )}
             {alternatives.length > 0 && (
               <section className="browse-alternatives">
-                <h2>More clubs to explore</h2>
+                <h2>More opportunities to explore</h2>
                 <p>
                   These may fall outside your filters. They respect hidden clubs
                   and explicit exclusions.
@@ -1125,6 +1192,28 @@ export default function BuffMatch({
                 <div className="card-grid">{cards(alternatives)}</div>
               </section>
             )}
+            <details className="official-guides">
+              <summary>
+                Official campus guides and directories ({campusGuides.length})
+              </summary>
+              <p>
+                Explore the university sources behind these listings. Program
+                schedules and eligibility can change.
+              </p>
+              <ul>
+                {campusGuides.map((guide) => (
+                  <li key={guide.url}>
+                    <a
+                      href={guide.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {guide.label} <ExternalLink size={14} />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </details>
           </section>
         )}
         {view === "finder" && (
@@ -1384,7 +1473,10 @@ export default function BuffMatch({
                 </p>
               </div>
               <div className="detail-copy">
-                <span className="eyebrow">{chosen.category}</span>
+                <span className="eyebrow">
+                  {chosen.entryType || "Student organization"} ·{" "}
+                  {chosen.category}
+                </span>
                 <h1>{chosen.name}</h1>
                 <p className="detail-description">
                   {chosen.detailedDescription || chosen.description}
@@ -1397,7 +1489,7 @@ export default function BuffMatch({
                   </ul>
                 )}
                 <section className="detail-match">
-                  <h2>Why this club?</h2>
+                  <h2>Why this opportunity?</h2>
                   {chosenContext ? (
                     <>
                       <span
@@ -1468,6 +1560,14 @@ export default function BuffMatch({
                 <dl className="detail-facts">
                   <dt>Interests</dt>
                   <dd>{chosen.interestTags.join(" · ")}</dd>
+                  <dt>Listing type</dt>
+                  <dd>{chosen.entryType || "Student organization"}</dd>
+                  {chosen.audience && (
+                    <>
+                      <dt>Audience or eligibility note</dt>
+                      <dd>{chosen.audience}</dd>
+                    </>
+                  )}
                   <dt>Meeting information</dt>
                   <dd>
                     {chosen.meetingDetails ||
@@ -1476,7 +1576,7 @@ export default function BuffMatch({
                   <dt>Who to contact</dt>
                   <dd>
                     {chosen.contactNames?.join(", ") ||
-                      "Club officers via BuffConnect"}
+                      "See the official page for a contact"}
                     {chosen.contactEmail && (
                       <>
                         <br />
@@ -1491,10 +1591,11 @@ export default function BuffMatch({
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      Contact officers on the official listing
+                      Open the official contact or listing page
                     </a>
                     <small className="detail-help">
-                      BuffConnect may require sign-in to send a message.
+                      BuffConnect and some registration services may require
+                      sign-in.
                     </small>
                   </dd>
                   <dt>Member count</dt>
@@ -1511,6 +1612,24 @@ export default function BuffMatch({
                       "Ask the official club officers about current joining details."}
                   </dd>
                 </dl>
+                {!!chosen.additionalSources?.length && (
+                  <section className="detail-sources">
+                    <h2>Official sources and related links</h2>
+                    <ul>
+                      {chosen.additionalSources.map((source) => (
+                        <li key={source.url}>
+                          <a
+                            href={source.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            {source.label} <ExternalLink size={14} />
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </section>
+                )}
                 <p className="detail-caution">
                   Directory presence does not guarantee current activity.
                   Confirm schedules and requirements with the official source.

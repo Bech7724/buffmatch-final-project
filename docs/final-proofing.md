@@ -1,4 +1,10 @@
-# Final factual review — December 1, 2026
+# Final proofing
+
+The final catalog expansion is documented in [coverage and link issues](catalog-expansion.md). Current checks cover 744 source-backed listings, 38 supplied source guides, 102 cached illustrations, 59 automated tests and a 2,327/2,327 production HTTP matrix. Contacts and missing facts are distinguished from discovery metadata; the complete directory snapshot is not a guarantee of current activity.
+
+The native presentation and PDF now show the expanded coverage and final test figures. Six affected speaker-note sections were updated and verified after reload. Team contributions were preserved.
+
+## Earlier prototype proofing
 
 ## Catalog and claims
 

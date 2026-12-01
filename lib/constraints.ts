@@ -6,6 +6,7 @@ const normalize = (text: string) =>
     .replace(/[^a-z0-9]+/g, " ")
     .trim();
 const aliases: [RegExp, RegExp][] = [
+  [/\barts?\b/, /\barts?\b|creative|ceramic|pottery|painting|drawing|sculpt/],
   [
     /\breligio(?:us|n)\b|\bfaith\b|\bspiritual\b/,
     /religion|spiritual|christian|jewish/,
@@ -21,6 +22,10 @@ const negative =
   /\b(?:do\s+not|don['’]?t|dont|not\s+interested\s+in|not\s+into|avoid|exclude|except|without|no|not)\s+(.+)/i;
 const positive =
   /\b(?:want|like|love|prefer|include|restore|suggest|recommend|try|interested\s+in|looking\s+for)\s+(.+)/i;
+const preferenceClauses = (text: string) =>
+  text.split(
+    /[.!?;\n]+|,\s*(?=(?:i\b|we\b|but\b|however\b|instead\b|actually\b))|\b(?:but|however|instead)\b|\band\s+(?=(?:i|we)\b)/i,
+  );
 function uncertainty(text: string) {
   return (
     /^(?:sure|certain|idea|experience|knowledge|preference|preferences|necessary|listed|provided|known|more than|less than|only)\b/.test(
@@ -31,6 +36,17 @@ function uncertainty(text: string) {
     ) ||
     /^(?:any|much|prior|previous)\s+(?:experience|knowledge)\b/.test(text)
   );
+}
+
+/** Excluded topics must not become positive retrieval keywords. */
+export function positiveQueryText(text: string): string {
+  return preferenceClauses(text)
+    .map((clause) => {
+      const match = negative.exec(clause);
+      if (!match || uncertainty(normalize(match[1]))) return clause;
+      return clause.slice(0, match.index);
+    })
+    .join(" ");
 }
 function mentions(club: Club, text: string, specific = false) {
   const terms = [
@@ -64,9 +80,7 @@ export function excludedClubIds(
   dismissed: string[] = [],
 ): Set<string> {
   const excluded = new Set<string>();
-  const clauses = text.split(
-    /[.!?;\n]+|,\s*(?=(?:i\b|we\b|but\b|however\b|instead\b|actually\b))|\b(?:but|however|instead)\b|\band\s+(?=(?:i|we)\b)/i,
-  );
+  const clauses = preferenceClauses(text);
   function affirm(raw: string) {
     const match = positive.exec(raw);
     if (!match) return;

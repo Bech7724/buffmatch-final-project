@@ -1,4 +1,14 @@
-# 200-scenario production checks — December 1, 2026
+# Production HTTP checks
+
+Two corrected full runs of the current catalog-wide matrix each passed **2,327/2,327 scenarios** for 744 listings. It runs one offline exact-name Finder request, one detail request and one artwork request per listing, plus 95 shared regression scenarios. Forty requests use a live-configured server; the final run returned 39 live responses and one baseline fallback. [Raw results](stress-catalog-expansion.json) and the [expansion report](catalog-expansion.md) record the checks and fixes. The script now scales with catalog size instead of requiring exactly 200 cases.
+
+Run a production server with course configuration and a second production server with both chat keys blank, then run:
+
+```bash
+LIVE_APP_URL=http://127.0.0.1:3101 BASELINE_APP_URL=http://127.0.0.1:3102 npm run test:stress -- docs/stress-results.json
+```
+
+## Original 35-club prototype runs
 
 Five complete passes exercised **1,000 named HTTP scenarios** against production Next.js servers, in addition to interactive browser checks and the automated regression suite. These are varied requests and workflows, not 1,000 manual end-to-end student sessions.
 

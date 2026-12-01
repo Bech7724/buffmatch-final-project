@@ -1,0 +1,9 @@
+{
+  "topicId": "service",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a tidy box of donated goods, a watering can and folded heart-shaped paper on a community table. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:56:45.945Z",
+  "sha256": "6a616b0c417ce238e0d594b7d1aa32a6df465f9ddb95da626c16a7d88caa77dd"
+}

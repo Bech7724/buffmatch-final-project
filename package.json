@@ -12,7 +12,8 @@
     "generate:art": "node --env-file=.env.local --import tsx scripts/generate-art.ts",
     "test:live": "node --env-file=.env.local --import tsx scripts/smoke-live.ts",
     "evaluate:live": "node --env-file=.env.local --import tsx scripts/evaluate-live.ts",
-    "test:stress": "tsx scripts/stress-app.ts"
+    "test:stress": "tsx scripts/stress-app.ts",
+    "generate:topic-art": "node --env-file=.env.local --import tsx scripts/generate-topic-art.ts"
   },
   "dependencies": {
     "lucide-react": "1.84.0",

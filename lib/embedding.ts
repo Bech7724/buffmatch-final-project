@@ -24,3 +24,34 @@ export function parseEmbeddingVectors(
     throw new Error("Embedding dimensions mismatch");
   return data as number[][];
 }
+
+/** Bound provider payloads while preserving catalog order, including concurrent batches. */
+export async function batchedEmbeddings(
+  texts: string[],
+  embed: (batch: string[]) => Promise<number[][]>,
+  batchSize = 64,
+): Promise<number[][]> {
+  if (!Number.isInteger(batchSize) || batchSize < 1)
+    throw new Error("Invalid embedding batch size");
+  const batches = Array.from(
+    { length: Math.ceil(texts.length / batchSize) },
+    (_, i) => texts.slice(i * batchSize, (i + 1) * batchSize),
+  );
+  const results: number[][][] = new Array(batches.length);
+  let next = 0;
+  async function worker() {
+    while (next < batches.length) {
+      const index = next++;
+      results[index] = await embed(batches[index]);
+      if (results[index].length !== batches[index].length)
+        throw new Error("Embedding batch count mismatch");
+    }
+  }
+  await Promise.all(
+    Array.from({ length: Math.min(3, batches.length) }, () => worker()),
+  );
+  const vectors = results.flat();
+  if (vectors.length)
+    parseEmbeddingVectors({ embeddings: { float: vectors } }, texts.length);
+  return vectors;
+}

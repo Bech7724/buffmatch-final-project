@@ -92,7 +92,10 @@
       "commitment": null
     },
     "acceptableIds": [
-      "cu-boulder-swing-dance"
+      "cu-boulder-swing-dance",
+      "buffalo-country-swing",
+      "capoeira-club",
+      "cu-boulder-milana"
     ]
   },
   {
@@ -174,7 +177,10 @@
     },
     "acceptableIds": [
       "crochet-and-conversation",
-      "cu-ceramics-club"
+      "cu-ceramics-club",
+      "art-unbound",
+      "painting-pals",
+      "adobe-creative-club"
     ]
   },
   {

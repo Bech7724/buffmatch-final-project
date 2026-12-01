@@ -1,0 +1,344 @@
+[
+  {
+    "label": "Leeds Undergraduate Organizations and Contacts",
+    "url": "https://www.colorado.edu/business-students/current-students/additional-resources/student-organizations",
+    "suppliedUrl": "https://www.colorado.edu/business-students/current-students/additional-resources/student-organizations",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "BuffConnect Complete Group Directory",
+    "url": "https://buffconnect.colorado.edu/club_signup",
+    "suppliedUrl": "https://buffconnect.colorado.edu/club_signup",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Burridge Finance Resources and Clubs",
+    "url": "https://www.colorado.edu/business/burridge-center/resources",
+    "suppliedUrl": "https://www.colorado.edu/business/burridge-center/resources",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Leeds MBA Clubs and Competitions",
+    "url": "https://www.colorado.edu/business/mba/mba-program-extras/clubs-and-competitions",
+    "suppliedUrl": "https://www.colorado.edu/business/mba/mba-program-extras/clubs-and-competitions",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Leeds Certified Organizations",
+    "url": "https://www.colorado.edu/studentgroups/lsg/leeds-certified-organizations",
+    "suppliedUrl": "https://www.colorado.edu/studentgroups/lsg/leeds-certified-organizations",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "CU Interfraternity Council Directory",
+    "url": "https://www.colorado.edu/greeks/cuifc-chapters",
+    "suppliedUrl": "https://www.colorado.edu/greeks/cuifc-chapters",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Panhellenic Sorority Directory",
+    "url": "https://www.colorado.edu/greeks/panhellenic-council-sorority-chapters",
+    "suppliedUrl": "https://www.colorado.edu/greeks/panhellenic-council-sorority-chapters",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Intramural Sports",
+    "url": "https://www.colorado.edu/recreation/intramural-sports",
+    "suppliedUrl": "https://www.colorado.edu/recreation/intramural-sports",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "CU Sport Clubs",
+    "url": "https://www.colorado.edu/sportclubs",
+    "suppliedUrl": "https://www.colorado.edu/sportclubs",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Outdoor Pursuits",
+    "url": "https://www.colorado.edu/recreation/outdoor-pursuits",
+    "suppliedUrl": "https://www.colorado.edu/recreation/outdoor-pursuits",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Fitness and Wellness",
+    "url": "https://www.colorado.edu/recreation/fitness-wellness",
+    "suppliedUrl": "https://www.colorado.edu/recreation/fitness-wellness",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Multicultural Greek Council Directory",
+    "url": "https://www.colorado.edu/greeks/mgc-chapters",
+    "suppliedUrl": "https://www.colorado.edu/greeks/mgc-chapters",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "National Pan-Hellenic Council Directory",
+    "url": "https://www.colorado.edu/greeks/national-pan-hellenic-council-chapters",
+    "suppliedUrl": "https://www.colorado.edu/greeks/national-pan-hellenic-council-chapters",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Leeds Undergraduate Case Competitions",
+    "url": "https://www.colorado.edu/business/undergraduate-programs/enhance-your-experience/case-competitions",
+    "suppliedUrl": "https://www.colorado.edu/business/undergraduate-programs/enhance-your-experience/case-competitions",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Leeds Sustainability Case Competition",
+    "url": "https://www.colorado.edu/business/cesr/current-students/graduate-programs/leeds-sustainability-case-competition",
+    "suppliedUrl": "https://www.colorado.edu/business/cesr/current-students/graduate-programs/leeds-sustainability-case-competition",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Case Competitions for Undergraduates",
+    "url": "https://www.colorado.edu/business-students/current-students/additional-resources/case-competitions-undergraduates",
+    "suppliedUrl": "https://www.colorado.edu/business-students/current-students/additional-resources/case-competitions-undergraduates",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "CESR Student Opportunities",
+    "url": "https://www.colorado.edu/business/cesr/student-opportunities",
+    "suppliedUrl": "https://www.colorado.edu/business/cesr/student-opportunities",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "CSI Leadership Programs",
+    "url": "https://www.colorado.edu/involvement/leadership",
+    "suppliedUrl": "https://www.colorado.edu/involvement/leadership",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Career and Internship Fairs",
+    "url": "https://www.colorado.edu/career/career-and-internship-fairs",
+    "suppliedUrl": "https://www.colorado.edu/career/career-and-internship-fairs",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Volunteer Opportunities",
+    "url": "https://www.colorado.edu/volunteer/volunteer-opportunities",
+    "suppliedUrl": "https://www.colorado.edu/volunteer/volunteer-opportunities",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Student Media Opportunities",
+    "url": "https://www.colorado.edu/cmdi/current-students/student-media",
+    "suppliedUrl": "https://www.colorado.edu/cmdi/current-students/student-media",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Engineering Undergraduate Research Experience",
+    "url": "https://www.colorado.edu/engineering/undergraduate-research-experience",
+    "suppliedUrl": "https://www.colorado.edu/engineering/undergraduate-research-experience",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "CU Research Opportunities",
+    "url": "https://www.colorado.edu/research/opportunities",
+    "suppliedUrl": "https://www.colorado.edu/research/opportunities",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Innovation Events and Opportunities",
+    "url": "https://www.colorado.edu/innovate/events",
+    "suppliedUrl": "https://www.colorado.edu/innovate/events",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "CU Boulder Events Calendar",
+    "url": "https://calendar.colorado.edu/",
+    "suppliedUrl": "https://calendar.colorado.edu/",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Involvement 101",
+    "url": "https://www.colorado.edu/involvement/involvement-101",
+    "suppliedUrl": "https://www.colorado.edu/involvement/involvement-101",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Dennis Small Cultural Center",
+    "url": "https://www.colorado.edu/involvement/dscc",
+    "suppliedUrl": "https://www.colorado.edu/involvement/dscc",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Graduate and Professional Student Government",
+    "url": "https://www.colorado.edu/lead/graduate-and-professional-student-government",
+    "suppliedUrl": "https://www.colorado.edu/lead/graduate-and-professional-student-government",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Residence Hall Association",
+    "url": "https://www.colorado.edu/living/student-leadership-programs/rha",
+    "suppliedUrl": "https://www.colorado.edu/living/student-leadership-programs/rha",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Student Sustainability Opportunities",
+    "url": "https://www.colorado.edu/sustainability/get-involved-students",
+    "suppliedUrl": "https://www.colorado.edu/sustainability/get-involved-students",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Undergraduate Research Opportunities Program (UROP)",
+    "url": "https://www.colorado.edu/researchinnovation/undergraduate-research-opportunities-program-urop",
+    "suppliedUrl": "https://www.colorado.edu/researchinnovation/undergraduate-research-opportunities-program-urop",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Handshake",
+    "url": "https://www.colorado.edu/career/handshake",
+    "suppliedUrl": "https://www.colorado.edu/career/handshake",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Alienware Buffalo Esports and Gaming Lounge",
+    "url": "https://www.colorado.edu/involvement/gaming-lounge",
+    "suppliedUrl": "https://www.colorado.edu/involvement/gaming-lounge",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Meet Buffs with Similar Hobbies",
+    "url": "https://www.colorado.edu/studentlife/blog/hobbies",
+    "suppliedUrl": "https://www.colorado.edu/studentlife/blog/hobbies",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Education Abroad",
+    "url": "https://www.colorado.edu/abroad/",
+    "suppliedUrl": "https://www.colorado.edu/abroad/",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "College of Music Ensembles",
+    "url": "https://www.colorado.edu/music/ensembles",
+    "suppliedUrl": "https://www.colorado.edu/music/ensembles",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Bowling at The Connection",
+    "url": "https://www.colorado.edu/umc/connection/bowling",
+    "suppliedUrl": "https://www.colorado.edu/umc/connection/bowling",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 200,
+    "note": ""
+  },
+  {
+    "label": "Music Classes for Non-Majors",
+    "url": "https://www.colorado.edu/music/academics/non-major-studies",
+    "suppliedUrl": "https://www.colorado.edu/music/acdemics/non-major-studies",
+    "checkedAt": "2026-12-01",
+    "status": 200,
+    "suppliedStatus": 404,
+    "note": "Corrected acdemics to academics; working replacement verified."
+  }
+]

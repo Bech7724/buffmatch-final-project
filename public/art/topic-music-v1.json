@@ -1,0 +1,9 @@
+{
+  "topicId": "music",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: an acoustic guitar, violin and small keyboard resting naturally in a rehearsal studio. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:56:44.238Z",
+  "sha256": "84bbf8fe128ec7480cf555ecba0c3fca9ce9fcae8659627c23db22090c240f98"
+}

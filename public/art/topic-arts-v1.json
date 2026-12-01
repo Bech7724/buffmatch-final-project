@@ -1,0 +1,9 @@
+{
+  "topicId": "arts",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a paintbrush, ceramic bowl, drawing tablet and color swatch fan arranged on a studio table. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:56:43.339Z",
+  "sha256": "86848ab08b48f92dc7a6980ef00a777eb8f1ec9f515c67691d58110f961f6f0e"
+}

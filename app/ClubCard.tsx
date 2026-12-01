@@ -4,7 +4,7 @@ import type { Club } from "../lib/ranking";
 export type MatchKind = "match" | "similar" | "explore";
 export const matchLabel = (kind?: MatchKind) =>
   kind === "similar"
-    ? "Similar club"
+    ? "Related option"
     : kind === "explore"
       ? "Explore another interest"
       : "Potential match";
@@ -44,7 +44,9 @@ export default function ClubCard({
       </button>
       <div className="club-content">
         <div className="card-topline">
-          <span className="eyebrow">{club.category}</span>
+          <span className="eyebrow">
+            {club.entryType || "Student organization"} · {club.category}
+          </span>
           <button
             className={`save-button ${saved ? "is-saved" : ""}`}
             type="button"
@@ -73,7 +75,7 @@ export default function ClubCard({
             ? `Contact: ${club.contactNames.slice(0, 2).join(", ")}`
             : club.contactEmail
               ? `Contact: ${club.contactEmail}`
-              : "Contact club officers through the official listing"}
+              : "Contact the organization through its official page"}
         </p>
         <div className="card-footer">
           <button

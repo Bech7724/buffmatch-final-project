@@ -1,0 +1,9 @@
+{
+  "topicId": "water-polo",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a water polo ball floating beside the edge of a swimming pool with a goal in the background. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:57:04.736Z",
+  "sha256": "6cb2f01e417af995c0188b93259d23991101c95e59dc70d8562a165ef764914d"
+}

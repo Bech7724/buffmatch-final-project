@@ -1,0 +1,9 @@
+{
+  "topicId": "ultimate",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a flying disc resting on a grassy sports field beside two plain field cones. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:57:06.551Z",
+  "sha256": "a6163e06b427302d872a7240c1ec027d3f03740761d2e4204de15b07a5c0a1b2"
+}

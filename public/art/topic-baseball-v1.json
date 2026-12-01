@@ -1,0 +1,9 @@
+{
+  "topicId": "baseball",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a baseball, glove and wooden bat resting on a baseball diamond. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:57:07.447Z",
+  "sha256": "18256cd369f065a1b1235986efc454d9a02a9f6249bbc62b8a7f51f5a1895660"
+}

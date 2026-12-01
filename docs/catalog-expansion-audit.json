@@ -1,0 +1,3790 @@
+{
+  "checkedAt": "2026-12-01",
+  "directoryUrl": "https://buffconnect.colorado.edu/club_signup?view=all",
+  "directoryRawRows": 623,
+  "directoryDistinctRecords": 620,
+  "repeatedRowsRemoved": 3,
+  "totalListings": 744,
+  "types": {
+    "Student organization": 484,
+    "Program": 47,
+    "Fraternity or sorority": 42,
+    "Residence community": 41,
+    "Campus resource": 74,
+    "Student government": 24,
+    "Event or competition": 5,
+    "Sport club": 27
+  },
+  "namedContactRecords": 256,
+  "emailRecords": 91,
+  "unknownMemberCounts": 744,
+  "summaryDraftModel": "cyankiwi/Qwen3.6-35B-A3B-AWQ-4bit",
+  "directorySnapshotSha256": "812c4a6565c12ae0bac8a3dfaed9f369f8f279d3be49f27c6db8c9017f071587",
+  "directoryRecordIds": [
+    {
+      "id": "4-13-club",
+      "directoryId": "35503",
+      "name": "4:13 Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=4%3A13+Club"
+    },
+    {
+      "id": "adobe-creative-club",
+      "directoryId": "35446",
+      "name": "Adobe Creative Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Adobe+Creative+Club"
+    },
+    {
+      "id": "advancing-indigenous-people-in-stem",
+      "directoryId": "35459",
+      "name": "Advancing Indigenous People in STEM",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Advancing+Indigenous+People+in+STEM"
+    },
+    {
+      "id": "aerospace-graduate-student-organization",
+      "directoryId": "36198",
+      "name": "Aerospace Graduate Student Organization",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Aerospace+Graduate+Student+Organization"
+    },
+    {
+      "id": "african-graduate-students-association",
+      "directoryId": "36184",
+      "name": "African Graduate Students Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=African+Graduate+Students+Association"
+    },
+    {
+      "id": "african-student-association",
+      "directoryId": "35448",
+      "name": "African Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=African+Student+Association"
+    },
+    {
+      "id": "ai-club-at-cu-boulder",
+      "directoryId": "36253",
+      "name": "AI Club at CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=AI+Club+at+CU+Boulder"
+    },
+    {
+      "id": "ai-development-club",
+      "directoryId": "36288",
+      "name": "AI Development Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=AI+Development+Club"
+    },
+    {
+      "id": "alliteration-club-creating-connection",
+      "directoryId": "36349",
+      "name": "Alliteration Club - Creating Connection",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Alliteration+Club+-+Creating+Connection"
+    },
+    {
+      "id": "alpha-chi-omega",
+      "directoryId": "35450",
+      "name": "Alpha Chi Omega",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Alpha+Chi+Omega"
+    },
+    {
+      "id": "alpha-epsilon-delta",
+      "directoryId": "35452",
+      "name": "Alpha Epsilon Delta",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Alpha+Epsilon+Delta"
+    },
+    {
+      "id": "alpha-kappa-chapter-alpha-kappa-alpha-sorority-incorporated",
+      "directoryId": "36261",
+      "name": "Alpha Kappa Chapter, Alpha Kappa Alpha, Sorority Incorporated",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Alpha+Kappa+Chapter%2C+Alpha+Kappa+Alpha%2C+Sorority+Incorporated"
+    },
+    {
+      "id": "alpha-kappa-psi",
+      "directoryId": "35453",
+      "name": "Alpha Kappa Psi",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Alpha+Kappa+Psi"
+    },
+    {
+      "id": "alpha-omega-boulder-campus-ministry",
+      "directoryId": "35511",
+      "name": "Alpha Omega - Boulder Campus Ministry",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Alpha+Omega+-+Boulder+Campus+Ministry"
+    },
+    {
+      "id": "alpha-phi",
+      "directoryId": "35454",
+      "name": "Alpha Phi",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Alpha+Phi"
+    },
+    {
+      "id": "alpine-club-at-cu",
+      "directoryId": "35456",
+      "name": "Alpine Club at CU",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Alpine+Club+at+CU"
+    },
+    {
+      "id": "alternative-asset-club",
+      "directoryId": "36333",
+      "name": "Alternative Asset Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Alternative+Asset+Club"
+    },
+    {
+      "id": "alternative-investment-club",
+      "directoryId": "36119",
+      "name": "Alternative Investment Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Alternative+Investment+Club"
+    },
+    {
+      "id": "american-association-of-engineers-of-indian-origin",
+      "directoryId": "35457",
+      "name": "American Association of Engineers of Indian Origin",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=American+Association+of+Engineers+of+Indian+Origin"
+    },
+    {
+      "id": "american-cancer-society",
+      "directoryId": "36308",
+      "name": "American Cancer Society",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=American+Cancer+Society"
+    },
+    {
+      "id": "american-choral-directors-association-cu-boulder-student-chapter",
+      "directoryId": "36165",
+      "name": "American Choral Directors Association CU Boulder Student Chapter",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=American+Choral+Directors+Association+CU+Boulder+Student+Chapter"
+    },
+    {
+      "id": "american-institute-of-aeronautics-and-astronautics-cu-boulder-branch",
+      "directoryId": "35460",
+      "name": "American Institute of Aeronautics and Astronautics - CU Boulder Branch",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=American+Institute+of+Aeronautics+and+Astronautics+-+CU+Boulder+Branch"
+    },
+    {
+      "id": "american-institute-of-architecture-students-cu-boulder-chapter",
+      "directoryId": "36265",
+      "name": "American Institute of Architecture Students CU Boulder Chapter",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=American+Institute+of+Architecture+Students+CU+Boulder+Chapter"
+    },
+    {
+      "id": "american-institute-of-chemical-engineers",
+      "directoryId": "35461",
+      "name": "American Institute of Chemical Engineers",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=American+Institute+of+Chemical+Engineers"
+    },
+    {
+      "id": "american-medical-student-association",
+      "directoryId": "35462",
+      "name": "American Medical Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=American+Medical+Student+Association"
+    },
+    {
+      "id": "american-medical-women-s-association",
+      "directoryId": "35463",
+      "name": "American Medical Women's Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=American+Medical+Women%27s+Association"
+    },
+    {
+      "id": "american-planning-association-for-students",
+      "directoryId": "35464",
+      "name": "American Planning Association for Students",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=American+Planning+Association+for+Students"
+    },
+    {
+      "id": "american-sign-language-club",
+      "directoryId": "35465",
+      "name": "American Sign Language Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=American+Sign+Language+Club"
+    },
+    {
+      "id": "american-society-of-civil-engineers",
+      "directoryId": "35467",
+      "name": "American Society of Civil Engineers",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=American+Society+of+Civil+Engineers"
+    },
+    {
+      "id": "american-society-of-mechanical-engineers",
+      "directoryId": "35468",
+      "name": "American Society of Mechanical Engineers",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=American+Society+of+Mechanical+Engineers"
+    },
+    {
+      "id": "amuse-creative-writing-club",
+      "directoryId": "35469",
+      "name": "Amuse Creative Writing Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Amuse+Creative+Writing+Club"
+    },
+    {
+      "id": "andrews-hall",
+      "directoryId": null,
+      "name": "Andrews Hall",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Andrews+Hall"
+    },
+    {
+      "id": "ann-s-test-organization",
+      "directoryId": "36353",
+      "name": "Ann's Test Organization",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Ann%27s+Test+Organization"
+    },
+    {
+      "id": "anthropology-club",
+      "directoryId": "35472",
+      "name": "Anthropology Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Anthropology+Club"
+    },
+    {
+      "id": "anthropology-graduate-student-association",
+      "directoryId": "35473",
+      "name": "Anthropology Graduate Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Anthropology+Graduate+Student+Association"
+    },
+    {
+      "id": "antibiotics-and-armor",
+      "directoryId": "35474",
+      "name": "Antibiotics and ARMOR",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Antibiotics+and+ARMOR"
+    },
+    {
+      "id": "apo-cu-boulder-chapter",
+      "directoryId": "35455",
+      "name": "APO--CU Boulder Chapter",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=APO--CU+Boulder+Chapter"
+    },
+    {
+      "id": "armenian-student-association",
+      "directoryId": "35477",
+      "name": "Armenian Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Armenian+Student+Association"
+    },
+    {
+      "id": "arnett-hall",
+      "directoryId": null,
+      "name": "Arnett Hall",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Arnett+Hall"
+    },
+    {
+      "id": "arnold-air-society-onizuka-squadron",
+      "directoryId": "35479",
+      "name": "Arnold Air Society - Onizuka Squadron",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Arnold+Air+Society+-+Onizuka+Squadron"
+    },
+    {
+      "id": "art-unbound",
+      "directoryId": "36104",
+      "name": "Art Unbound",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Art+Unbound"
+    },
+    {
+      "id": "artificial-intelligence-student-association",
+      "directoryId": "36166",
+      "name": "Artificial Intelligence Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Artificial+Intelligence+Student+Association"
+    },
+    {
+      "id": "arts-and-sciences-student-government",
+      "directoryId": "35481",
+      "name": "Arts and Sciences Student Government",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Arts+and+Sciences+Student+Government"
+    },
+    {
+      "id": "asian-pacific-american-law-student-association",
+      "directoryId": "35484",
+      "name": "Asian Pacific American Law Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Asian+Pacific+American+Law+Student+Association"
+    },
+    {
+      "id": "asian-unity",
+      "directoryId": "35485",
+      "name": "Asian Unity",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Asian+Unity"
+    },
+    {
+      "id": "aspire-student-association",
+      "directoryId": "36161",
+      "name": "ASPIRE Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=ASPIRE+Student+Association"
+    },
+    {
+      "id": "associated-general-contractors-student-chapter",
+      "directoryId": "36009",
+      "name": "Associated General Contractors Student Chapter",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Associated+General+Contractors+Student+Chapter"
+    },
+    {
+      "id": "association-for-students-with-disabilities",
+      "directoryId": "35487",
+      "name": "Association for Students with Disabilities",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Association+for+Students+with+Disabilities"
+    },
+    {
+      "id": "association-of-latino-professionals-for-america-student-chapter-at-cu-boulder",
+      "directoryId": "35488",
+      "name": "Association of Latino Professionals for America Student Chapter at CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Association+of+Latino+Professionals+for+America+Student+Chapter+at+CU+Boulder"
+    },
+    {
+      "id": "association-of-non-traditional-students",
+      "directoryId": "36216",
+      "name": "Association of Non-Traditional Students",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Association+of+Non-Traditional+Students"
+    },
+    {
+      "id": "atoc-graduate-students",
+      "directoryId": "35489",
+      "name": "ATOC Graduate Students",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=ATOC+Graduate+Students"
+    },
+    {
+      "id": "austin-s-test-portal",
+      "directoryId": null,
+      "name": "Austin's Test Portal",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Austin%27s+Test+Portal"
+    },
+    {
+      "id": "backcountry-club-at-cu",
+      "directoryId": "35490",
+      "name": "Backcountry Club at CU",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Backcountry+Club+at+CU"
+    },
+    {
+      "id": "backcountry-squatters",
+      "directoryId": "35491",
+      "name": "Backcountry Squatters",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Backcountry+Squatters"
+    },
+    {
+      "id": "badminton-club",
+      "directoryId": "36152",
+      "name": "Badminton Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Badminton+Club"
+    },
+    {
+      "id": "baker-hall",
+      "directoryId": "35492",
+      "name": "Baker Hall",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Baker+Hall"
+    },
+    {
+      "id": "bangladeshi-student-association",
+      "directoryId": "36115",
+      "name": "Bangladeshi Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Bangladeshi+Student+Association"
+    },
+    {
+      "id": "basic-needs-center",
+      "directoryId": null,
+      "name": "Basic Needs Center",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Basic+Needs+Center"
+    },
+    {
+      "id": "batman-comics-club",
+      "directoryId": "36266",
+      "name": "Batman & Comics Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Batman+%26+Comics+Club"
+    },
+    {
+      "id": "benson-center-for-the-study-of-western-civilization",
+      "directoryId": "36195",
+      "name": "Benson Center for the Study of Western Civilization",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Benson+Center+for+the+Study+of+Western+Civilization"
+    },
+    {
+      "id": "best-buddies",
+      "directoryId": "35498",
+      "name": "Best Buddies",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Best+Buddies"
+    },
+    {
+      "id": "beta-alpha-psi",
+      "directoryId": "36020",
+      "name": "Beta Alpha Psi",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Beta+Alpha+Psi"
+    },
+    {
+      "id": "beta-gamma-nu",
+      "directoryId": "36123",
+      "name": "Beta Gamma Nu",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Beta+Gamma+Nu"
+    },
+    {
+      "id": "beta-theta-pi",
+      "directoryId": "35499",
+      "name": "Beta Theta Pi",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Beta+Theta+Pi"
+    },
+    {
+      "id": "beyond-campus-buffs",
+      "directoryId": null,
+      "name": "Beyond Campus Buffs",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Beyond+Campus+Buffs"
+    },
+    {
+      "id": "big-dumb-rockets",
+      "directoryId": "36269",
+      "name": "Big Dumb Rockets",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Big+Dumb+Rockets"
+    },
+    {
+      "id": "big-mountain-club",
+      "directoryId": "36080",
+      "name": "Big Mountain Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Big+Mountain+Club"
+    },
+    {
+      "id": "bilingual-education-student-organization",
+      "directoryId": "36279",
+      "name": "Bilingual Education Student Organization",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Bilingual+Education+Student+Organization"
+    },
+    {
+      "id": "biomedical-engineering-graduate-student-organization",
+      "directoryId": "36174",
+      "name": "Biomedical Engineering Graduate Student Organization",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Biomedical+Engineering+Graduate+Student+Organization"
+    },
+    {
+      "id": "biomedical-engineering-society",
+      "directoryId": "35501",
+      "name": "Biomedical Engineering Society",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Biomedical+Engineering+Society"
+    },
+    {
+      "id": "black-law-students-association",
+      "directoryId": "35505",
+      "name": "Black Law Students Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Black+Law+Students+Association"
+    },
+    {
+      "id": "black-men-rising",
+      "directoryId": "36319",
+      "name": "Black Men Rising",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Black+Men+Rising"
+    },
+    {
+      "id": "black-student-alliance",
+      "directoryId": "35506",
+      "name": "Black Student Alliance",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Black+Student+Alliance"
+    },
+    {
+      "id": "black-women-s-alliance",
+      "directoryId": "36159",
+      "name": "Black Women's Alliance",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Black+Women%27s+Alliance"
+    },
+    {
+      "id": "blueprint-boulder",
+      "directoryId": "35507",
+      "name": "Blueprint Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Blueprint+Boulder"
+    },
+    {
+      "id": "boulder-anthro-club",
+      "directoryId": "36048",
+      "name": "Boulder Anthro Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Boulder+Anthro+Club"
+    },
+    {
+      "id": "boulder-bole-bhangra",
+      "directoryId": "35510",
+      "name": "Boulder Bole Bhangra",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Boulder+Bole+Bhangra"
+    },
+    {
+      "id": "boulder-film-buffs",
+      "directoryId": "35512",
+      "name": "Boulder Film Buffs",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Boulder+Film+Buffs"
+    },
+    {
+      "id": "boulder-freeride",
+      "directoryId": "35513",
+      "name": "Boulder Freeride",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Boulder+Freeride"
+    },
+    {
+      "id": "boulder-launchpad",
+      "directoryId": "36061",
+      "name": "Boulder Launchpad",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Boulder+Launchpad"
+    },
+    {
+      "id": "boulder-venture-club",
+      "directoryId": "35782",
+      "name": "Boulder Venture Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Boulder+Venture+Club"
+    },
+    {
+      "id": "boulderite-chess-club",
+      "directoryId": "35516",
+      "name": "Boulderite Chess Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Boulderite+Chess+Club"
+    },
+    {
+      "id": "brawlstars-student-association",
+      "directoryId": "36212",
+      "name": "Brawlstars Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Brawlstars+Student+Association"
+    },
+    {
+      "id": "brazilian-student-association-at-university-of-colorado-boulder",
+      "directoryId": "35517",
+      "name": "Brazilian Student Association at University of Colorado Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Brazilian+Student+Association+at+University+of+Colorado+Boulder"
+    },
+    {
+      "id": "bread-belonging",
+      "directoryId": "35790",
+      "name": "Bread + Belonging",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Bread+%2B+Belonging"
+    },
+    {
+      "id": "bridge-cu",
+      "directoryId": "36083",
+      "name": "Bridge CU",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Bridge+CU"
+    },
+    {
+      "id": "bridges-international",
+      "directoryId": "35519",
+      "name": "Bridges International",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Bridges+International"
+    },
+    {
+      "id": "buckingham-hall",
+      "directoryId": "35520",
+      "name": "Buckingham Hall",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Buckingham+Hall"
+    },
+    {
+      "id": "buff-onecard-office",
+      "directoryId": null,
+      "name": "Buff OneCard Office",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Buff+OneCard+Office"
+    },
+    {
+      "id": "buffalo-catholic",
+      "directoryId": "35523",
+      "name": "Buffalo Catholic",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Buffalo+Catholic"
+    },
+    {
+      "id": "buffalo-country-swing",
+      "directoryId": "35524",
+      "name": "Buffalo Country Swing",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Buffalo+Country+Swing"
+    },
+    {
+      "id": "buffoons",
+      "directoryId": "35525",
+      "name": "Buffoons",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Buffoons"
+    },
+    {
+      "id": "buffs-for-reproductive-rights",
+      "directoryId": "35527",
+      "name": "Buffs for Reproductive Rights",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Buffs+for+Reproductive+Rights"
+    },
+    {
+      "id": "buffs-in-action",
+      "directoryId": "35605",
+      "name": "Buffs in Action",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Buffs+in+Action"
+    },
+    {
+      "id": "buffs4israel",
+      "directoryId": "35529",
+      "name": "Buffs4Israel",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Buffs4Israel"
+    },
+    {
+      "id": "buffy-buffs",
+      "directoryId": "36203",
+      "name": "Buffy Buffs",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Buffy+Buffs"
+    },
+    {
+      "id": "campus-bible-fellowship",
+      "directoryId": "35530",
+      "name": "Campus Bible Fellowship",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Campus+Bible+Fellowship"
+    },
+    {
+      "id": "campus-crusade-for-christ",
+      "directoryId": "35531",
+      "name": "Campus Crusade For Christ",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Campus+Crusade+For+Christ"
+    },
+    {
+      "id": "campus-dining-hospitality",
+      "directoryId": null,
+      "name": "Campus Dining & Hospitality",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Campus+Dining+%26+Hospitality"
+    },
+    {
+      "id": "cannabuffs",
+      "directoryId": "35534",
+      "name": "CannaBuffs",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CannaBuffs"
+    },
+    {
+      "id": "capoeira-club",
+      "directoryId": "35535",
+      "name": "Capoeira Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Capoeira+Club"
+    },
+    {
+      "id": "career-services",
+      "directoryId": null,
+      "name": "Career Services",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Career+Services"
+    },
+    {
+      "id": "center-for-cultural-connections-community",
+      "directoryId": "36137",
+      "name": "Center for Cultural Connections & Community",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Center+for+Cultural+Connections+%26+Community"
+    },
+    {
+      "id": "center-for-student-involvement",
+      "directoryId": "18633",
+      "name": "Center for Student Involvement",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Center+for+Student+Involvement"
+    },
+    {
+      "id": "cu-gold-gaining-opportunities-through-leadership-development",
+      "directoryId": "35977",
+      "name": "CU GOLD (Gaining Opportunities through Leadership Development)",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+GOLD+%28Gaining+Opportunities+through+Leadership+Development%29"
+    },
+    {
+      "id": "program-council",
+      "directoryId": "36003",
+      "name": "Program Council",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Program+Council"
+    },
+    {
+      "id": "senior-class-council",
+      "directoryId": "35865",
+      "name": "Senior Class Council",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Senior+Class+Council"
+    },
+    {
+      "id": "cg-support4",
+      "directoryId": null,
+      "name": "CG Support4",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CG+Support4"
+    },
+    {
+      "id": "chem-and-biochem-club",
+      "directoryId": "35539",
+      "name": "Chem and Biochem Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Chem+and+Biochem+Club"
+    },
+    {
+      "id": "chemunity",
+      "directoryId": "35540",
+      "name": "CHEMunity",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CHEMunity"
+    },
+    {
+      "id": "cheyenne-arapaho-hall",
+      "directoryId": "35542",
+      "name": "Cheyenne Arapaho Hall",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Cheyenne+Arapaho+Hall"
+    },
+    {
+      "id": "chi-alpha",
+      "directoryId": "35543",
+      "name": "Chi Alpha",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Chi+Alpha"
+    },
+    {
+      "id": "chi-omega",
+      "directoryId": "35544",
+      "name": "Chi Omega",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Chi+Omega"
+    },
+    {
+      "id": "chinese-and-taiwanese-student-association",
+      "directoryId": "36151",
+      "name": "Chinese and Taiwanese Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Chinese+and+Taiwanese+Student+Association"
+    },
+    {
+      "id": "christian-buffalo-fellowship",
+      "directoryId": "35546",
+      "name": "Christian Buffalo Fellowship",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Christian+Buffalo+Fellowship"
+    },
+    {
+      "id": "christian-challenge",
+      "directoryId": "35547",
+      "name": "Christian Challenge",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Christian+Challenge"
+    },
+    {
+      "id": "circle-k-international",
+      "directoryId": "35549",
+      "name": "Circle K International",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Circle+K+International"
+    },
+    {
+      "id": "classics-graduate-colloquium",
+      "directoryId": "36074",
+      "name": "Classics Graduate Colloquium",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Classics+Graduate+Colloquium"
+    },
+    {
+      "id": "climate-action-knowledge-exchange",
+      "directoryId": "36219",
+      "name": "Climate Action Knowledge Exchange",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Climate+Action+Knowledge+Exchange"
+    },
+    {
+      "id": "club-for-applied-machine-learning",
+      "directoryId": "36391",
+      "name": "Club for Applied Machine Learning",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Club+for+Applied+Machine+Learning"
+    },
+    {
+      "id": "cmdi-student-government",
+      "directoryId": "35975",
+      "name": "CMDI Student Government",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CMDI+Student+Government"
+    },
+    {
+      "id": "code-talker-hall",
+      "directoryId": null,
+      "name": "Code Talker Hall",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Code+Talker+Hall"
+    },
+    {
+      "id": "collar-scholars",
+      "directoryId": "35554",
+      "name": "Collar Scholars",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Collar+Scholars"
+    },
+    {
+      "id": "college-of-music-student-government",
+      "directoryId": "35976",
+      "name": "College of Music Student Government",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=College+of+Music+Student+Government"
+    },
+    {
+      "id": "colorado-evans-scholars",
+      "directoryId": "35559",
+      "name": "Colorado Evans Scholars",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Colorado+Evans+Scholars"
+    },
+    {
+      "id": "colorado-gymnastics-club",
+      "directoryId": "35593",
+      "name": "Colorado Gymnastics Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Colorado+Gymnastics+Club"
+    },
+    {
+      "id": "colorado-homeless-assistance-with-medicine-program",
+      "directoryId": "35560",
+      "name": "Colorado Homeless Assistance with Medicine Program",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Colorado+Homeless+Assistance+with+Medicine+Program"
+    },
+    {
+      "id": "colorado-ski-racing",
+      "directoryId": "35565",
+      "name": "Colorado Ski Racing",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Colorado+Ski+Racing"
+    },
+    {
+      "id": "committee-for-equity-in-mechanical-engineering",
+      "directoryId": "35566",
+      "name": "Committee for Equity in Mechanical Engineering",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Committee+for+Equity+in+Mechanical+Engineering"
+    },
+    {
+      "id": "community-and-society-rap",
+      "directoryId": null,
+      "name": "Community and Society RAP",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Community+and+Society+RAP"
+    },
+    {
+      "id": "competitive-programming-club",
+      "directoryId": "36286",
+      "name": "Competitive Programming Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Competitive+Programming+Club"
+    },
+    {
+      "id": "computer-science-graduate-professional-development-club",
+      "directoryId": "35568",
+      "name": "Computer Science Graduate Professional Development Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Computer+Science+Graduate+Professional+Development+Club"
+    },
+    {
+      "id": "computer-science-graduate-student-association",
+      "directoryId": "35569",
+      "name": "Computer Science Graduate Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Computer+Science+Graduate+Student+Association"
+    },
+    {
+      "id": "counseling-and-psychiatric-services",
+      "directoryId": null,
+      "name": "Counseling and Psychiatric Services",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Counseling+and+Psychiatric+Services"
+    },
+    {
+      "id": "creative-minds-rap",
+      "directoryId": null,
+      "name": "Creative Minds RAP",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Creative+Minds+RAP"
+    },
+    {
+      "id": "creative-nonfiction-club",
+      "directoryId": "35572",
+      "name": "Creative Nonfiction Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Creative+Nonfiction+Club"
+    },
+    {
+      "id": "crochet-and-conversation",
+      "directoryId": "35574",
+      "name": "Crochet and Conversation",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Crochet+and+Conversation"
+    },
+    {
+      "id": "csi-test-organization",
+      "directoryId": "35442",
+      "name": "CSI Test Organization",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CSI+Test+Organization"
+    },
+    {
+      "id": "cu-abhinaya",
+      "directoryId": "35575",
+      "name": "CU Abhinaya",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Abhinaya"
+    },
+    {
+      "id": "cu-actuarial-club",
+      "directoryId": "36320",
+      "name": "CU Actuarial Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Actuarial+Club"
+    },
+    {
+      "id": "cu-advertising-club",
+      "directoryId": "35576",
+      "name": "CU Advertising Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Advertising+Club"
+    },
+    {
+      "id": "cu-amateur-radio-club",
+      "directoryId": "36098",
+      "name": "CU Amateur Radio Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Amateur+Radio+Club"
+    },
+    {
+      "id": "cu-american-marketing-association",
+      "directoryId": "35577",
+      "name": "CU American Marketing Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+American+Marketing+Association"
+    },
+    {
+      "id": "cu-anime-club",
+      "directoryId": "35579",
+      "name": "CU Anime Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Anime+Club"
+    },
+    {
+      "id": "cu-art-museum",
+      "directoryId": "36197",
+      "name": "CU Art Museum",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Art+Museum"
+    },
+    {
+      "id": "cu-astronomy-club",
+      "directoryId": "35580",
+      "name": "CU Astronomy Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Astronomy+Club"
+    },
+    {
+      "id": "cu-autonomous-racing",
+      "directoryId": "36285",
+      "name": "CU Autonomous Racing",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Autonomous+Racing"
+    },
+    {
+      "id": "cu-aviation-club",
+      "directoryId": "35929",
+      "name": "CU Aviation Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Aviation+Club"
+    },
+    {
+      "id": "cu-barbell",
+      "directoryId": "35646",
+      "name": "CU Barbell",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Barbell"
+    },
+    {
+      "id": "cu-basketball-organization",
+      "directoryId": "36276",
+      "name": "CU Basketball Organization",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Basketball+Organization"
+    },
+    {
+      "id": "cu-blockchain",
+      "directoryId": "35582",
+      "name": "CU Blockchain",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Blockchain"
+    },
+    {
+      "id": "cu-board-game-club",
+      "directoryId": "35583",
+      "name": "CU Board Game Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Board+Game+Club"
+    },
+    {
+      "id": "cu-boulder-american-meteorological-society-student-chapter",
+      "directoryId": "35585",
+      "name": "CU Boulder American Meteorological Society Student Chapter",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boulder+American+Meteorological+Society+Student+Chapter"
+    },
+    {
+      "id": "cu-boulder-asian-studies-graduate-association",
+      "directoryId": "35586",
+      "name": "CU Boulder Asian Studies Graduate Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boulder+Asian+Studies+Graduate+Association"
+    },
+    {
+      "id": "cu-boulder-collegiate-chapter-of-mtna",
+      "directoryId": "35588",
+      "name": "CU Boulder Collegiate Chapter of MTNA",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boulder+Collegiate+Chapter+of+MTNA"
+    },
+    {
+      "id": "cu-boulder-democrats",
+      "directoryId": "35590",
+      "name": "CU Boulder Democrats",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boulder+Democrats"
+    },
+    {
+      "id": "cu-boulder-design-club",
+      "directoryId": "36142",
+      "name": "CU Boulder Design Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boulder+Design+Club"
+    },
+    {
+      "id": "cu-boulder-esports",
+      "directoryId": "36378",
+      "name": "CU Boulder Esports",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boulder+Esports"
+    },
+    {
+      "id": "cu-boulder-hillel",
+      "directoryId": "35594",
+      "name": "CU Boulder Hillel",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boulder+Hillel"
+    },
+    {
+      "id": "cu-boulder-ice-skating-club",
+      "directoryId": "35595",
+      "name": "CU Boulder Ice Skating Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boulder+Ice+Skating+Club"
+    },
+    {
+      "id": "cu-boulder-marxists",
+      "directoryId": "35597",
+      "name": "CU Boulder Marxists",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boulder+Marxists"
+    },
+    {
+      "id": "cu-boulder-milana",
+      "directoryId": "35598",
+      "name": "CU Boulder Milana",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boulder+Milana"
+    },
+    {
+      "id": "cu-boulder-nordic-ski-club",
+      "directoryId": "36077",
+      "name": "CU Boulder Nordic Ski Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boulder+Nordic+Ski+Club"
+    },
+    {
+      "id": "cu-boulder-racing-team",
+      "directoryId": "35599",
+      "name": "CU Boulder Racing Team",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boulder+Racing+Team"
+    },
+    {
+      "id": "cu-boulder-slavic-club",
+      "directoryId": "36118",
+      "name": "CU Boulder Slavic Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boulder+Slavic+Club"
+    },
+    {
+      "id": "cu-boulder-squash-club",
+      "directoryId": "36280",
+      "name": "CU Boulder Squash Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boulder+Squash+Club"
+    },
+    {
+      "id": "cu-boulder-swing-dance",
+      "directoryId": "35603",
+      "name": "CU Boulder Swing Dance",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boulder+Swing+Dance"
+    },
+    {
+      "id": "cu-boulder-theme-park-engineering-and-design-club",
+      "directoryId": "36207",
+      "name": "CU Boulder Theme Park Engineering and Design Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boulder+Theme+Park+Engineering+and+Design+Club"
+    },
+    {
+      "id": "cu-boxing",
+      "directoryId": "36033",
+      "name": "CU Boxing",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Boxing"
+    },
+    {
+      "id": "cu-brazilian-jiu-jitsu-club",
+      "directoryId": "36287",
+      "name": "CU Brazilian Jiu-Jitsu Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Brazilian+Jiu-Jitsu+Club"
+    },
+    {
+      "id": "cu-breaking-hip-hop-club",
+      "directoryId": "36164",
+      "name": "CU Breaking & Hip-Hop Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Breaking+%26+Hip-Hop+Club"
+    },
+    {
+      "id": "cu-buffs-team-handball-club",
+      "directoryId": "36322",
+      "name": "CU Buffs Team Handball Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Buffs+Team+Handball+Club"
+    },
+    {
+      "id": "cu-burlesque",
+      "directoryId": "35607",
+      "name": "CU Burlesque",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Burlesque"
+    },
+    {
+      "id": "cu-car-club",
+      "directoryId": "36200",
+      "name": "CU Car Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Car+Club"
+    },
+    {
+      "id": "cu-ceramics-club",
+      "directoryId": "35609",
+      "name": "CU Ceramics Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Ceramics+Club"
+    },
+    {
+      "id": "cu-chapter-of-north-american-saxophone-alliance",
+      "directoryId": "36055",
+      "name": "CU Chapter of North American Saxophone Alliance",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Chapter+of+North+American+Saxophone+Alliance"
+    },
+    {
+      "id": "cu-citizen-s-climate-lobby",
+      "directoryId": "35610",
+      "name": "CU Citizen's Climate Lobby",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Citizen%27s+Climate+Lobby"
+    },
+    {
+      "id": "cu-climbing-team",
+      "directoryId": "35611",
+      "name": "CU Climbing Team",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Climbing+Team"
+    },
+    {
+      "id": "cu-collegiate-recovery-community",
+      "directoryId": null,
+      "name": "CU Collegiate Recovery Community",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Collegiate+Recovery+Community"
+    },
+    {
+      "id": "cu-conference-services",
+      "directoryId": null,
+      "name": "CU Conference Services",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Conference+Services"
+    },
+    {
+      "id": "cu-cornhole-club",
+      "directoryId": "35613",
+      "name": "CU Cornhole Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Cornhole+Club"
+    },
+    {
+      "id": "cu-creators-influencers",
+      "directoryId": "36292",
+      "name": "CU Creators & Influencers",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Creators+%26+Influencers"
+    },
+    {
+      "id": "cu-criminal-justice-club",
+      "directoryId": "36330",
+      "name": "CU Criminal Justice Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Criminal+Justice+Club"
+    },
+    {
+      "id": "cu-cyber-club",
+      "directoryId": "35615",
+      "name": "CU Cyber Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Cyber+Club"
+    },
+    {
+      "id": "cu-disc-golf",
+      "directoryId": "35617",
+      "name": "CU Disc Golf",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Disc+Golf"
+    },
+    {
+      "id": "cu-economics-club",
+      "directoryId": "36272",
+      "name": "CU Economics Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Economics+Club"
+    },
+    {
+      "id": "cu-energy-club",
+      "directoryId": "35619",
+      "name": "CU Energy Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Energy+Club"
+    },
+    {
+      "id": "cu-engineering-activists",
+      "directoryId": "36210",
+      "name": "CU Engineering Activists",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Engineering+Activists"
+    },
+    {
+      "id": "cu-equestrian-team",
+      "directoryId": "35621",
+      "name": "CU Equestrian Team",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Equestrian+Team"
+    },
+    {
+      "id": "cu-events-planning-catering",
+      "directoryId": null,
+      "name": "CU Events Planning & Catering",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Events+Planning+%26+Catering"
+    },
+    {
+      "id": "cu-farm-garden-club",
+      "directoryId": "35622",
+      "name": "CU Farm & Garden Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Farm+%26+Garden+Club"
+    },
+    {
+      "id": "cu-fighting-games",
+      "directoryId": "36221",
+      "name": "CU Fighting Games",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Fighting+Games"
+    },
+    {
+      "id": "cu-fly-fishing",
+      "directoryId": "36005",
+      "name": "CU Fly Fishing",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Fly+Fishing"
+    },
+    {
+      "id": "cu-gaelic-club",
+      "directoryId": "35623",
+      "name": "CU Gaelic Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Gaelic+Club"
+    },
+    {
+      "id": "cu-game-development-and-graphics-club",
+      "directoryId": "35624",
+      "name": "CU Game Development and Graphics Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Game+Development+and+Graphics+Club"
+    },
+    {
+      "id": "cu-garage-bands",
+      "directoryId": "36296",
+      "name": "CU Garage Bands",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Garage+Bands"
+    },
+    {
+      "id": "cu-heerey-bhangra",
+      "directoryId": "35555",
+      "name": "CU Heerey Bhangra",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Heerey+Bhangra"
+    },
+    {
+      "id": "cu-herpetology-club",
+      "directoryId": "36188",
+      "name": "CU Herpetology Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Herpetology+Club"
+    },
+    {
+      "id": "cu-hyperloop",
+      "directoryId": "35627",
+      "name": "CU Hyperloop",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Hyperloop"
+    },
+    {
+      "id": "cu-in-space",
+      "directoryId": "36106",
+      "name": "CU in Space",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+in+Space"
+    },
+    {
+      "id": "cu-independent",
+      "directoryId": "35628",
+      "name": "CU Independent",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Independent"
+    },
+    {
+      "id": "cu-jam-society",
+      "directoryId": "35630",
+      "name": "CU Jam Society",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Jam+Society"
+    },
+    {
+      "id": "cu-juggling-club",
+      "directoryId": "35631",
+      "name": "CU Juggling Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Juggling+Club"
+    },
+    {
+      "id": "cu-linguistics-club",
+      "directoryId": "36273",
+      "name": "CU Linguistics Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Linguistics+Club"
+    },
+    {
+      "id": "cu-mahjong-club",
+      "directoryId": "36149",
+      "name": "CU Mahjong Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Mahjong+Club"
+    },
+    {
+      "id": "cu-marginalized-genders-in-gaming",
+      "directoryId": "36032",
+      "name": "CU Marginalized Genders in Gaming",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Marginalized+Genders+in+Gaming"
+    },
+    {
+      "id": "cu-melee-club",
+      "directoryId": "35911",
+      "name": "CU Melee Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Melee+Club"
+    },
+    {
+      "id": "cu-mock-trial",
+      "directoryId": "35635",
+      "name": "CU Mock Trial",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Mock+Trial"
+    },
+    {
+      "id": "cu-model-united-nations",
+      "directoryId": "35636",
+      "name": "CU Model United Nations",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Model+United+Nations"
+    },
+    {
+      "id": "cu-motorcycle-club",
+      "directoryId": "36150",
+      "name": "CU Motorcycle Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Motorcycle+Club"
+    },
+    {
+      "id": "cu-mountain-bike-club",
+      "directoryId": "36162",
+      "name": "CU Mountain Bike Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Mountain+Bike+Club"
+    },
+    {
+      "id": "cu-museum-club",
+      "directoryId": "35638",
+      "name": "CU Museum Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Museum+Club"
+    },
+    {
+      "id": "cu-neuroscience-club",
+      "directoryId": "35640",
+      "name": "CU Neuroscience Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Neuroscience+Club"
+    },
+    {
+      "id": "cu-off-road",
+      "directoryId": "36270",
+      "name": "CU Off-Road",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Off-Road"
+    },
+    {
+      "id": "cu-physician-assistant-club",
+      "directoryId": "35642",
+      "name": "CU Physician Assistant Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Physician+Assistant+Club"
+    },
+    {
+      "id": "cu-poker-club",
+      "directoryId": "36143",
+      "name": "CU Poker Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Poker+Club"
+    },
+    {
+      "id": "cu-political-science-club",
+      "directoryId": "35645",
+      "name": "CU Political Science Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Political+Science+Club"
+    },
+    {
+      "id": "cu-pre-law",
+      "directoryId": "36218",
+      "name": "CU Pre-Law",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Pre-Law"
+    },
+    {
+      "id": "cu-pre-pharmacy-society",
+      "directoryId": "36305",
+      "name": "CU Pre-Pharmacy Society",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Pre-Pharmacy+Society"
+    },
+    {
+      "id": "cu-predental-society",
+      "directoryId": "35647",
+      "name": "CU Predental Society",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Predental+Society"
+    },
+    {
+      "id": "cu-propulsion-laboratory",
+      "directoryId": "36392",
+      "name": "CU Propulsion Laboratory",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Propulsion+Laboratory"
+    },
+    {
+      "id": "cu-psychology-club",
+      "directoryId": "35648",
+      "name": "CU Psychology Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Psychology+Club"
+    },
+    {
+      "id": "cu-public-speaking-club",
+      "directoryId": "36214",
+      "name": "CU Public Speaking Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Public+Speaking+Club"
+    },
+    {
+      "id": "cu-quants",
+      "directoryId": "35650",
+      "name": "CU Quants",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Quants"
+    },
+    {
+      "id": "cu-quiz-bowl",
+      "directoryId": "35651",
+      "name": "CU Quiz Bowl",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Quiz+Bowl"
+    },
+    {
+      "id": "cu-real-estate-club",
+      "directoryId": "35654",
+      "name": "CU Real Estate Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Real+Estate+Club"
+    },
+    {
+      "id": "cu-robotics",
+      "directoryId": "35655",
+      "name": "CU Robotics",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Robotics"
+    },
+    {
+      "id": "cu-rotaract-club",
+      "directoryId": "35656",
+      "name": "CU Rotaract Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Rotaract+Club"
+    },
+    {
+      "id": "cu-roundnet-club",
+      "directoryId": "36215",
+      "name": "CU Roundnet Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Roundnet+Club"
+    },
+    {
+      "id": "cu-rover-team",
+      "directoryId": "35657",
+      "name": "CU Rover Team",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Rover+Team"
+    },
+    {
+      "id": "cu-sailing",
+      "directoryId": "35658",
+      "name": "CU Sailing",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Sailing"
+    },
+    {
+      "id": "cu-scuba",
+      "directoryId": "36109",
+      "name": "CU Scuba",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Scuba"
+    },
+    {
+      "id": "cu-skate-club",
+      "directoryId": "36031",
+      "name": "CU Skate Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Skate+Club"
+    },
+    {
+      "id": "cu-slackline-club",
+      "directoryId": "36275",
+      "name": "CU Slackline Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Slackline+Club"
+    },
+    {
+      "id": "cu-smash-ultimate",
+      "directoryId": "36095",
+      "name": "CU Smash Ultimate",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Smash+Ultimate"
+    },
+    {
+      "id": "cu-social-deduction-game-club",
+      "directoryId": "36340",
+      "name": "CU Social Deduction Game Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Social+Deduction+Game+Club"
+    },
+    {
+      "id": "cu-social-psychology-lab",
+      "directoryId": "35659",
+      "name": "CU Social Psychology Lab",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Social+Psychology+Lab"
+    },
+    {
+      "id": "cu-sounding-rocket-laboratory",
+      "directoryId": "35661",
+      "name": "CU Sounding Rocket Laboratory",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Sounding+Rocket+Laboratory"
+    },
+    {
+      "id": "cu-special-olympics",
+      "directoryId": "36179",
+      "name": "CU Special Olympics",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Special+Olympics"
+    },
+    {
+      "id": "cu-speech-and-debate",
+      "directoryId": "36220",
+      "name": "CU Speech and Debate",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Speech+and+Debate"
+    },
+    {
+      "id": "cu-student-academy-of-audiology",
+      "directoryId": "35663",
+      "name": "CU Student Academy of Audiology",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Student+Academy+of+Audiology"
+    },
+    {
+      "id": "cu-student-chapter-of-the-society-of-american-military-engineers",
+      "directoryId": "35886",
+      "name": "CU Student Chapter of the Society of American Military Engineers",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Student+Chapter+of+the+Society+of+American+Military+Engineers"
+    },
+    {
+      "id": "cu-student-government",
+      "directoryId": "35978",
+      "name": "CU Student Government",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Student+Government"
+    },
+    {
+      "id": "cu-students-demand-action",
+      "directoryId": "36157",
+      "name": "CU Students Demand Action",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Students+Demand+Action"
+    },
+    {
+      "id": "cu-tabletop-rpg-club",
+      "directoryId": "35665",
+      "name": "CU Tabletop RPG Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Tabletop+RPG+Club"
+    },
+    {
+      "id": "cu-trombone-society",
+      "directoryId": "36081",
+      "name": "CU Trombone Society",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Trombone+Society"
+    },
+    {
+      "id": "cu-warhammer-buffs",
+      "directoryId": "35667",
+      "name": "CU Warhammer Buffs",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Warhammer+Buffs"
+    },
+    {
+      "id": "cu-waterski",
+      "directoryId": "36079",
+      "name": "CU Waterski",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Waterski"
+    },
+    {
+      "id": "cu-wildlife-club",
+      "directoryId": "35670",
+      "name": "CU Wildlife Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Wildlife+Club"
+    },
+    {
+      "id": "cu-women-in-business",
+      "directoryId": "35673",
+      "name": "CU Women in Business",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Women+in+Business"
+    },
+    {
+      "id": "cu-women-in-computing",
+      "directoryId": "35674",
+      "name": "CU Women in Computing",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Women+in+Computing"
+    },
+    {
+      "id": "cu-women-s-flag-football-club",
+      "directoryId": "36306",
+      "name": "CU Women's Flag Football Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Women%27s+Flag+Football+Club"
+    },
+    {
+      "id": "cu-zen-collective",
+      "directoryId": "36281",
+      "name": "CU Zen Collective",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU+Zen+Collective"
+    },
+    {
+      "id": "cu-prime",
+      "directoryId": "35677",
+      "name": "CU-Prime",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU-Prime"
+    },
+    {
+      "id": "cu3d",
+      "directoryId": "36145",
+      "name": "CU3D",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=CU3D"
+    },
+    {
+      "id": "darley-towers",
+      "directoryId": "35678",
+      "name": "Darley Towers",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Darley+Towers"
+    },
+    {
+      "id": "data-buffs",
+      "directoryId": "35679",
+      "name": "Data Buffs",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Data+Buffs"
+    },
+    {
+      "id": "data-science-students-association",
+      "directoryId": "35680",
+      "name": "Data Science Students Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Data+Science+Students+Association"
+    },
+    {
+      "id": "dean-of-students",
+      "directoryId": null,
+      "name": "Dean of Students",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Dean+of+Students"
+    },
+    {
+      "id": "delta-chi",
+      "directoryId": "35681",
+      "name": "Delta Chi",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Delta+Chi"
+    },
+    {
+      "id": "delta-delta-delta",
+      "directoryId": "35682",
+      "name": "Delta Delta Delta",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Delta+Delta+Delta"
+    },
+    {
+      "id": "delta-gamma",
+      "directoryId": "35683",
+      "name": "Delta Gamma",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Delta+Gamma"
+    },
+    {
+      "id": "delta-rho-chapter-of-mu-phi-epsilon",
+      "directoryId": "35684",
+      "name": "Delta Rho Chapter of Mu Phi Epsilon",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Delta+Rho+Chapter+of+Mu+Phi+Epsilon"
+    },
+    {
+      "id": "delta-sigma-pi",
+      "directoryId": "35686",
+      "name": "Delta Sigma Pi",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Delta+Sigma+Pi"
+    },
+    {
+      "id": "delta-tau-delta",
+      "directoryId": "35687",
+      "name": "Delta Tau Delta",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Delta+Tau+Delta"
+    },
+    {
+      "id": "democracy-matters",
+      "directoryId": "36293",
+      "name": "Democracy Matters",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Democracy+Matters"
+    },
+    {
+      "id": "design-build-fly",
+      "directoryId": "35689",
+      "name": "Design Build Fly",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Design+Build+Fly"
+    },
+    {
+      "id": "design-your-path-llc",
+      "directoryId": "36359",
+      "name": "Design your Path LLC",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Design+your+Path+LLC"
+    },
+    {
+      "id": "disability-services-testing-center",
+      "directoryId": null,
+      "name": "Disability Services & Testing Center",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Disability+Services+%26+Testing+Center"
+    },
+    {
+      "id": "distinguished-speakers-board",
+      "directoryId": "35981",
+      "name": "Distinguished Speakers Board",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Distinguished+Speakers+Board"
+    },
+    {
+      "id": "division-of-student-life",
+      "directoryId": null,
+      "name": "Division of Student Life",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Division+of+Student+Life"
+    },
+    {
+      "id": "ecoreps-sustainability-leadership-program",
+      "directoryId": "35696",
+      "name": "EcoReps: Sustainability Leadership Program",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=EcoReps%3A+Sustainability+Leadership+Program"
+    },
+    {
+      "id": "elevation-k-pop-dance-crew",
+      "directoryId": "35698",
+      "name": "Elevation K-pop Dance Crew",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Elevation+K-pop+Dance+Crew"
+    },
+    {
+      "id": "emergency-painting",
+      "directoryId": "35701",
+      "name": "Emergency Painting",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Emergency+Painting"
+    },
+    {
+      "id": "end-overdose-at-cu-boulder",
+      "directoryId": "35703",
+      "name": "End Overdose at CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=End+Overdose+at+CU+Boulder"
+    },
+    {
+      "id": "engineering-academic-success-programs-events",
+      "directoryId": null,
+      "name": "Engineering Academic Success Programs & Events",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Engineering+Academic+Success+Programs+%26+Events"
+    },
+    {
+      "id": "engineering-bold-llc",
+      "directoryId": null,
+      "name": "Engineering BOLD LLC",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Engineering+BOLD+LLC"
+    },
+    {
+      "id": "engineering-connections",
+      "directoryId": null,
+      "name": "Engineering Connections",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Engineering+Connections"
+    },
+    {
+      "id": "engineering-connections-residence-life",
+      "directoryId": null,
+      "name": "Engineering Connections — Residence Life",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Engineering+Connections"
+    },
+    {
+      "id": "engineering-first-year-advising",
+      "directoryId": null,
+      "name": "Engineering First Year Advising",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Engineering+First+Year+Advising"
+    },
+    {
+      "id": "engineering-honors-rap",
+      "directoryId": null,
+      "name": "Engineering Honors RAP",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Engineering+Honors+RAP"
+    },
+    {
+      "id": "engineering-leadership-and-literature-association",
+      "directoryId": "36114",
+      "name": "Engineering Leadership and Literature Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Engineering+Leadership+and+Literature+Association"
+    },
+    {
+      "id": "engineers-without-borders",
+      "directoryId": "35704",
+      "name": "Engineers Without Borders",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Engineers+Without+Borders"
+    },
+    {
+      "id": "english-graduate-student-council",
+      "directoryId": "35705",
+      "name": "English Graduate Student Council",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=English+Graduate+Student+Council"
+    },
+    {
+      "id": "entomology-club",
+      "directoryId": "36350",
+      "name": "Entomology Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Entomology+Club"
+    },
+    {
+      "id": "environment-and-natural-sciences-rap",
+      "directoryId": null,
+      "name": "Environment and Natural Sciences RAP",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Environment+and+Natural+Sciences+RAP"
+    },
+    {
+      "id": "environmental-center",
+      "directoryId": "36011",
+      "name": "Environmental Center",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Environmental+Center"
+    },
+    {
+      "id": "environmental-design",
+      "directoryId": null,
+      "name": "Environmental Design",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Environmental+Design"
+    },
+    {
+      "id": "environmental-policy-student-alliance",
+      "directoryId": "36329",
+      "name": "Environmental Policy Student Alliance",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Environmental+Policy+Student+Alliance"
+    },
+    {
+      "id": "evening-mba-association",
+      "directoryId": "35708",
+      "name": "Evening MBA Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Evening+MBA+Association"
+    },
+    {
+      "id": "extreme-measures-a-cappella",
+      "directoryId": "35709",
+      "name": "Extreme Measures A Cappella",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Extreme+Measures+A+Cappella"
+    },
+    {
+      "id": "farrand-hall",
+      "directoryId": "35711",
+      "name": "Farrand Hall",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Farrand+Hall"
+    },
+    {
+      "id": "fashion-case-club",
+      "directoryId": "36298",
+      "name": "Fashion Case Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Fashion+Case+Club"
+    },
+    {
+      "id": "federalist-society-for-law-and-public-policy-studies",
+      "directoryId": "35712",
+      "name": "Federalist Society for Law and Public Policy Studies",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Federalist+Society+for+Law+and+Public+Policy+Studies"
+    },
+    {
+      "id": "fellowship-of-christian-athletes",
+      "directoryId": "36314",
+      "name": "Fellowship of Christian Athletes",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Fellowship+of+Christian+Athletes"
+    },
+    {
+      "id": "filipino-student-association",
+      "directoryId": "36085",
+      "name": "Filipino Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Filipino+Student+Association"
+    },
+    {
+      "id": "financial-planning-club",
+      "directoryId": "35714",
+      "name": "Financial Planning Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Financial+Planning+Club"
+    },
+    {
+      "id": "first-alumni-association",
+      "directoryId": "36326",
+      "name": "FIRST Alumni Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=FIRST+Alumni+Association"
+    },
+    {
+      "id": "forever-buffs",
+      "directoryId": null,
+      "name": "Forever Buffs",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Forever+Buffs"
+    },
+    {
+      "id": "french-club",
+      "directoryId": "35718",
+      "name": "French Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=French+Club"
+    },
+    {
+      "id": "friends-of-chip",
+      "directoryId": "36068",
+      "name": "Friends Of Chip",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Friends+Of+Chip"
+    },
+    {
+      "id": "friends-of-doctors-without-borders-at-cu-boulder",
+      "directoryId": "35719",
+      "name": "Friends of Doctors Without Borders at CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Friends+of+Doctors+Without+Borders+at+CU+Boulder"
+    },
+    {
+      "id": "gamma-phi-beta",
+      "directoryId": "35720",
+      "name": "Gamma Phi Beta",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Gamma+Phi+Beta"
+    },
+    {
+      "id": "gender-sexuality-alliance",
+      "directoryId": "35721",
+      "name": "Gender & Sexuality Alliance",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Gender+%26+Sexuality+Alliance"
+    },
+    {
+      "id": "geological-sciences-graduate-association",
+      "directoryId": "35723",
+      "name": "Geological Sciences Graduate Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Geological+Sciences+Graduate+Association"
+    },
+    {
+      "id": "geology-club-at-cu-boulder",
+      "directoryId": "36168",
+      "name": "Geology Club at CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Geology+Club+at+CU+Boulder"
+    },
+    {
+      "id": "girl-gains-at-cu",
+      "directoryId": "36101",
+      "name": "Girl Gains at CU",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Girl+Gains+at+CU"
+    },
+    {
+      "id": "girls-run-the-world",
+      "directoryId": "36331",
+      "name": "Girls Run The World",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Girls+Run+The+World"
+    },
+    {
+      "id": "give-us-the-f-ing-camera-productions",
+      "directoryId": "36194",
+      "name": "Give Us The F***ing Camera Productions",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Give+Us+The+F%2A%2A%2Aing+Camera+Productions"
+    },
+    {
+      "id": "global-business-club",
+      "directoryId": "36262",
+      "name": "Global Business Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Global+Business+Club"
+    },
+    {
+      "id": "global-dental-brigades",
+      "directoryId": "36339",
+      "name": "Global Dental Brigades",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Global+Dental+Brigades"
+    },
+    {
+      "id": "global-engineering-rap",
+      "directoryId": null,
+      "name": "Global Engineering RAP",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Global+Engineering+RAP"
+    },
+    {
+      "id": "global-medical-brigades",
+      "directoryId": "35725",
+      "name": "Global Medical Brigades",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Global+Medical+Brigades"
+    },
+    {
+      "id": "global-studies-rap",
+      "directoryId": null,
+      "name": "Global Studies RAP",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Global+Studies+RAP"
+    },
+    {
+      "id": "graduate-family-housing",
+      "directoryId": null,
+      "name": "Graduate & Family Housing",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Graduate+%26+Family+Housing"
+    },
+    {
+      "id": "graduate-and-professional-student-government",
+      "directoryId": "35984",
+      "name": "Graduate and Professional Student Government",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Graduate+and+Professional+Student+Government"
+    },
+    {
+      "id": "graduate-creative-writing-collective",
+      "directoryId": "36141",
+      "name": "Graduate Creative Writing Collective",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Graduate+Creative+Writing+Collective"
+    },
+    {
+      "id": "graduate-musicology-society",
+      "directoryId": "35730",
+      "name": "Graduate Musicology Society",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Graduate+Musicology+Society"
+    },
+    {
+      "id": "graduate-society-of-women-engineers",
+      "directoryId": "36144",
+      "name": "Graduate Society of Women Engineers",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Graduate+Society+of+Women+Engineers"
+    },
+    {
+      "id": "grand-canonical-ensemble",
+      "directoryId": "35731",
+      "name": "Grand Canonical Ensemble",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Grand+Canonical+Ensemble"
+    },
+    {
+      "id": "hackcu",
+      "directoryId": "35734",
+      "name": "HackCU",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=HackCU"
+    },
+    {
+      "id": "hallett-hall",
+      "directoryId": "35736",
+      "name": "Hallett Hall",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Hallett+Hall"
+    },
+    {
+      "id": "health-equity-and-applied-learning",
+      "directoryId": "35727",
+      "name": "Health Equity and Applied Learning",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Health+Equity+and+Applied+Learning"
+    },
+    {
+      "id": "health-professions-rap",
+      "directoryId": null,
+      "name": "Health Professions RAP",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Health+Professions+RAP"
+    },
+    {
+      "id": "health-promotion",
+      "directoryId": null,
+      "name": "Health Promotion",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Health+Promotion"
+    },
+    {
+      "id": "healthy-buffs",
+      "directoryId": null,
+      "name": "Healthy Buffs",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Healthy+Buffs"
+    },
+    {
+      "id": "her-campus-cu-boulder",
+      "directoryId": "36014",
+      "name": "Her Campus CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Her+Campus+CU+Boulder"
+    },
+    {
+      "id": "hike-for-help",
+      "directoryId": "36067",
+      "name": "Hike for Help",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Hike+for+Help"
+    },
+    {
+      "id": "hiking-club-at-cu",
+      "directoryId": "36016",
+      "name": "Hiking Club at CU",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Hiking+Club+at+CU"
+    },
+    {
+      "id": "hindu-yuva",
+      "directoryId": "35738",
+      "name": "Hindu YUVA",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Hindu+YUVA"
+    },
+    {
+      "id": "history-club",
+      "directoryId": "35740",
+      "name": "History Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=History+Club"
+    },
+    {
+      "id": "history-graduate-student-association",
+      "directoryId": "35741",
+      "name": "History Graduate Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=History+Graduate+Student+Association"
+    },
+    {
+      "id": "honor-guard",
+      "directoryId": "35742",
+      "name": "Honor Guard",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Honor+Guard"
+    },
+    {
+      "id": "honors-business-llc",
+      "directoryId": null,
+      "name": "Honors Business LLC",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Honors+Business+LLC"
+    },
+    {
+      "id": "honors-rap",
+      "directoryId": null,
+      "name": "Honors RAP",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Honors+RAP"
+    },
+    {
+      "id": "housing-facilities-services",
+      "directoryId": null,
+      "name": "Housing Facilities Services",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Housing+Facilities+Services"
+    },
+    {
+      "id": "humans-versus-zombies-at-cu-boulder",
+      "directoryId": "35745",
+      "name": "Humans versus Zombies at CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Humans+versus+Zombies+at+CU+Boulder"
+    },
+    {
+      "id": "if-when-how-lawyering-for-reproductive-justice",
+      "directoryId": "35746",
+      "name": "If/When/How: Lawyering For Reproductive Justice",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=If%2FWhen%2FHow%3A+Lawyering+For+Reproductive+Justice"
+    },
+    {
+      "id": "ignite-national",
+      "directoryId": "36336",
+      "name": "IGNITE National",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=IGNITE+National"
+    },
+    {
+      "id": "impact-playback",
+      "directoryId": "36193",
+      "name": "Impact Playback",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Impact+Playback"
+    },
+    {
+      "id": "in-the-buff-a-cappella",
+      "directoryId": "35749",
+      "name": "In The Buff A Cappella",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=In+The+Buff+A+Cappella"
+    },
+    {
+      "id": "industrial-design-society-of-america-cu-boulder",
+      "directoryId": "35751",
+      "name": "Industrial Design Society of America CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Industrial+Design+Society+of+America+CU+Boulder"
+    },
+    {
+      "id": "info-buffs",
+      "directoryId": "35985",
+      "name": "INFO Buffs",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=INFO+Buffs"
+    },
+    {
+      "id": "information-science-graduate-student-association",
+      "directoryId": "35752",
+      "name": "Information Science Graduate Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Information+Science+Graduate+Student+Association"
+    },
+    {
+      "id": "institute-of-electrical-and-electronics-engineers",
+      "directoryId": "35753",
+      "name": "Institute of Electrical and Electronics Engineers",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Institute+of+Electrical+and+Electronics+Engineers"
+    },
+    {
+      "id": "integrative-physiology-club",
+      "directoryId": "35754",
+      "name": "Integrative Physiology Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Integrative+Physiology+Club"
+    },
+    {
+      "id": "interfraternity-council",
+      "directoryId": "35986",
+      "name": "Interfraternity Council",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Interfraternity+Council"
+    },
+    {
+      "id": "international-affairs-club",
+      "directoryId": "36224",
+      "name": "International Affairs Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=International+Affairs+Club"
+    },
+    {
+      "id": "international-society-of-pharmaceutical-engineering",
+      "directoryId": "36346",
+      "name": "International Society of Pharmaceutical Engineering",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=International+Society+of+Pharmaceutical+Engineering"
+    },
+    {
+      "id": "intervarsity-graduate-christian-fellowship",
+      "directoryId": "35758",
+      "name": "InterVarsity Graduate Christian Fellowship",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=InterVarsity+Graduate+Christian+Fellowship"
+    },
+    {
+      "id": "investment-banking-club",
+      "directoryId": "36058",
+      "name": "Investment Banking Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Investment+Banking+Club"
+    },
+    {
+      "id": "iphy-biomedical-sciences-research-team",
+      "directoryId": "36304",
+      "name": "IPHY Biomedical Sciences Research Team",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=IPHY+Biomedical+Sciences+Research+Team"
+    },
+    {
+      "id": "iranian-students-at-cu-boulder",
+      "directoryId": "35759",
+      "name": "Iranian Students at CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Iranian+Students+at+CU+Boulder"
+    },
+    {
+      "id": "isss-students-organizing-for-arrival-and-resources",
+      "directoryId": "36316",
+      "name": "ISSS Students Organizing for Arrival and Resources",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=ISSS+Students+Organizing+for+Arrival+and+Resources"
+    },
+    {
+      "id": "jackie-chan-martial-arts-film-club",
+      "directoryId": "36332",
+      "name": "Jackie Chan & Martial Arts Film Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Jackie+Chan+%26+Martial+Arts+Film+Club"
+    },
+    {
+      "id": "japanese-students-association",
+      "directoryId": "35760",
+      "name": "Japanese Students Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Japanese+Students+Association"
+    },
+    {
+      "id": "jewish-student-association",
+      "directoryId": "35761",
+      "name": "Jewish Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Jewish+Student+Association"
+    },
+    {
+      "id": "kappa-alpha-pi-pre-law-and-government-fraternity",
+      "directoryId": "36325",
+      "name": "Kappa Alpha Pi Pre Law and Government Fraternity",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Kappa+Alpha+Pi+Pre+Law+and+Government+Fraternity"
+    },
+    {
+      "id": "kappa-alpha-theta",
+      "directoryId": "35762",
+      "name": "Kappa Alpha Theta",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Kappa+Alpha+Theta"
+    },
+    {
+      "id": "kappa-beta-gamma",
+      "directoryId": "36112",
+      "name": "Kappa Beta Gamma",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Kappa+Beta+Gamma"
+    },
+    {
+      "id": "kappa-delta-chi-sorority-inc",
+      "directoryId": "35700",
+      "name": "Kappa Delta Chi Sorority, Inc.",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Kappa+Delta+Chi+Sorority%2C+Inc."
+    },
+    {
+      "id": "kappa-kappa-gamma",
+      "directoryId": "35763",
+      "name": "Kappa Kappa Gamma",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Kappa+Kappa+Gamma"
+    },
+    {
+      "id": "kappa-theta-pi",
+      "directoryId": "35764",
+      "name": "Kappa Theta Pi",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Kappa+Theta+Pi"
+    },
+    {
+      "id": "kesem",
+      "directoryId": "35765",
+      "name": "Kesem",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Kesem"
+    },
+    {
+      "id": "kitt-central",
+      "directoryId": "35768",
+      "name": "Kitt Central",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Kitt+Central"
+    },
+    {
+      "id": "kitt-west",
+      "directoryId": "35769",
+      "name": "Kitt West",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Kitt+West"
+    },
+    {
+      "id": "korean-american-student-association",
+      "directoryId": "35770",
+      "name": "Korean American Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Korean+American+Student+Association"
+    },
+    {
+      "id": "korean-graduate-student-association",
+      "directoryId": "35771",
+      "name": "Korean Graduate Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Korean+Graduate+Student+Association"
+    },
+    {
+      "id": "kurinji-tamil-club",
+      "directoryId": "36209",
+      "name": "Kurinji Tamil Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Kurinji+Tamil+Club"
+    },
+    {
+      "id": "kvcu-radio-1190",
+      "directoryId": "36124",
+      "name": "KVCU Radio 1190",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=KVCU+Radio+1190"
+    },
+    {
+      "id": "ladies-golf-club",
+      "directoryId": "36072",
+      "name": "Ladies Golf Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Ladies+Golf+Club"
+    },
+    {
+      "id": "ladies-in-pre-law",
+      "directoryId": "36277",
+      "name": "Ladies in Pre-Law",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Ladies+in+Pre-Law"
+    },
+    {
+      "id": "lambda-chi-alpha",
+      "directoryId": "36196",
+      "name": "Lambda Chi Alpha",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Lambda+Chi+Alpha"
+    },
+    {
+      "id": "lambda-theta-alpha-latin-sorority-inc",
+      "directoryId": "36227",
+      "name": "Lambda Theta Alpha Latin Sorority, Inc.",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Lambda+Theta+Alpha+Latin+Sorority%2C+Inc."
+    },
+    {
+      "id": "laser-tag-pancakes",
+      "directoryId": "35775",
+      "name": "Laser Tag & Pancakes",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Laser+Tag+%26+Pancakes"
+    },
+    {
+      "id": "latine-student-alliance",
+      "directoryId": "36023",
+      "name": "Latine Student Alliance",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Latine+Student+Alliance"
+    },
+    {
+      "id": "latinos-for-democracy",
+      "directoryId": "36208",
+      "name": "Latinos for Democracy",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Latinos+for+Democracy"
+    },
+    {
+      "id": "latinx-law-student-association",
+      "directoryId": "35776",
+      "name": "Latinx Law Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Latinx+Law+Student+Association"
+    },
+    {
+      "id": "latter-day-saints-student-association",
+      "directoryId": "36017",
+      "name": "Latter Day Saints Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Latter+Day+Saints+Student+Association"
+    },
+    {
+      "id": "law-black-bear-class",
+      "directoryId": "35551",
+      "name": "Law - Black Bear Class",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Law+-+Black+Bear+Class"
+    },
+    {
+      "id": "law-prairie-dog-class",
+      "directoryId": "36140",
+      "name": "Law - Prairie Dog Class",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Law+-+Prairie+Dog+Class"
+    },
+    {
+      "id": "law-wolf-class",
+      "directoryId": "36139",
+      "name": "Law - Wolf Class",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Law+-+Wolf+Class"
+    },
+    {
+      "id": "leadership-at-cu-boulder",
+      "directoryId": "36386",
+      "name": "Leadership at CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Leadership+at+CU+Boulder"
+    },
+    {
+      "id": "leeds-association-for-information-systems",
+      "directoryId": "35778",
+      "name": "Leeds Association for Information Systems",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Leeds+Association+for+Information+Systems"
+    },
+    {
+      "id": "leeds-business-rap",
+      "directoryId": null,
+      "name": "LEEDS Business RAP",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=LEEDS+Business+RAP"
+    },
+    {
+      "id": "leeds-consulting-group",
+      "directoryId": "35779",
+      "name": "Leeds Consulting Group",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Leeds+Consulting+Group"
+    },
+    {
+      "id": "leeds-dean-s-student-cabinet",
+      "directoryId": "35987",
+      "name": "Leeds Dean's Student Cabinet",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Leeds+Dean%27s+Student+Cabinet"
+    },
+    {
+      "id": "leeds-honors-club",
+      "directoryId": "36324",
+      "name": "Leeds Honors Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Leeds+Honors+Club"
+    },
+    {
+      "id": "leeds-investment-and-trading-group",
+      "directoryId": "36004",
+      "name": "Leeds Investment and Trading Group",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Leeds+Investment+and+Trading+Group"
+    },
+    {
+      "id": "leeds-law-group",
+      "directoryId": "36344",
+      "name": "Leeds Law Group",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Leeds+Law+Group"
+    },
+    {
+      "id": "leeds-professional-sales-club",
+      "directoryId": "36268",
+      "name": "Leeds Professional Sales Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Leeds+Professional+Sales+Club"
+    },
+    {
+      "id": "leeds-school-of-business",
+      "directoryId": null,
+      "name": "Leeds School of Business",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Leeds+School+of+Business"
+    },
+    {
+      "id": "leeds-student-government",
+      "directoryId": "35988",
+      "name": "Leeds Student Government",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Leeds+Student+Government"
+    },
+    {
+      "id": "left-right-tim-improv-comedy",
+      "directoryId": "35784",
+      "name": "Left Right Tim Improv Comedy",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Left+Right+Tim+Improv+Comedy"
+    },
+    {
+      "id": "letters-of-love",
+      "directoryId": "35786",
+      "name": "Letters of Love",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Letters+of+Love"
+    },
+    {
+      "id": "libby-hall",
+      "directoryId": "35788",
+      "name": "Libby Hall",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Libby+Hall"
+    },
+    {
+      "id": "lory-ann-s-test-portal",
+      "directoryId": null,
+      "name": "Lory-Ann's Test Portal",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Lory-Ann%27s+Test+Portal"
+    },
+    {
+      "id": "magic-the-gathering-club",
+      "directoryId": "35791",
+      "name": "Magic: The Gathering Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Magic%3A+The+Gathering+Club"
+    },
+    {
+      "id": "malaysian-buffs",
+      "directoryId": "36357",
+      "name": "Malaysian Buffs",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Malaysian+Buffs"
+    },
+    {
+      "id": "mariachi-sol-dorado",
+      "directoryId": "36284",
+      "name": "Mariachi Sol Dorado",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Mariachi+Sol+Dorado"
+    },
+    {
+      "id": "marisha-s-test-portal",
+      "directoryId": null,
+      "name": "Marisha's Test Portal",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Marisha%27s+Test+Portal"
+    },
+    {
+      "id": "mba-association",
+      "directoryId": "35989",
+      "name": "MBA Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=MBA+Association"
+    },
+    {
+      "id": "mecha",
+      "directoryId": "35794",
+      "name": "MeCHA",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=MeCHA"
+    },
+    {
+      "id": "men-of-excellence",
+      "directoryId": "36257",
+      "name": "Men of Excellence",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Men+of+Excellence"
+    },
+    {
+      "id": "meridian-creative-arts-journal",
+      "directoryId": "35795",
+      "name": "Meridian Creative Arts Journal",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Meridian+Creative+Arts+Journal"
+    },
+    {
+      "id": "mile-21-a-cappella",
+      "directoryId": "35796",
+      "name": "Mile 21 A Cappella",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Mile+21+A+Cappella"
+    },
+    {
+      "id": "mountain-time-magazine",
+      "directoryId": "36267",
+      "name": "Mountain Time Magazine",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Mountain+Time+Magazine"
+    },
+    {
+      "id": "mousai-at-cu-boulder-creative-collaborative-coalition",
+      "directoryId": "36341",
+      "name": "Mousai at CU Boulder - Creative Collaborative Coalition",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Mousai+at+CU+Boulder+-+Creative+Collaborative+Coalition"
+    },
+    {
+      "id": "multicultural-business-student-association",
+      "directoryId": "36125",
+      "name": "Multicultural Business Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Multicultural+Business+Student+Association"
+    },
+    {
+      "id": "multicultural-greek-council",
+      "directoryId": "35990",
+      "name": "Multicultural Greek Council",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Multicultural+Greek+Council"
+    },
+    {
+      "id": "multicultural-leadership-scholars",
+      "directoryId": null,
+      "name": "Multicultural Leadership Scholars",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Multicultural+Leadership+Scholars"
+    },
+    {
+      "id": "multiethnic-intervarsity-christian-fellowship",
+      "directoryId": "35482",
+      "name": "Multiethnic InterVarsity Christian Fellowship",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Multiethnic+InterVarsity+Christian+Fellowship"
+    },
+    {
+      "id": "music-buffs",
+      "directoryId": null,
+      "name": "Music Buffs",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Music+Buffs"
+    },
+    {
+      "id": "music-industry-club",
+      "directoryId": "35798",
+      "name": "Music Industry Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Music+Industry+Club"
+    },
+    {
+      "id": "muslim-student-association",
+      "directoryId": "35800",
+      "name": "Muslim Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Muslim+Student+Association"
+    },
+    {
+      "id": "national-association-for-music-education",
+      "directoryId": "35803",
+      "name": "National Association for Music Education",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=National+Association+for+Music+Education"
+    },
+    {
+      "id": "national-residence-hall-honorary",
+      "directoryId": "35805",
+      "name": "National Residence Hall Honorary",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=National+Residence+Hall+Honorary"
+    },
+    {
+      "id": "national-society-of-black-engineers",
+      "directoryId": "35806",
+      "name": "National Society Of Black Engineers",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=National+Society+Of+Black+Engineers"
+    },
+    {
+      "id": "national-society-of-black-physicists",
+      "directoryId": "36271",
+      "name": "National Society of Black Physicists",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=National+Society+of+Black+Physicists"
+    },
+    {
+      "id": "national-society-of-leadership-and-success",
+      "directoryId": "35807",
+      "name": "National Society of Leadership and Success",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=National+Society+of+Leadership+and+Success"
+    },
+    {
+      "id": "national-student-speech-language-hearing-association",
+      "directoryId": "35809",
+      "name": "National Student Speech-Language Hearing Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=National+Student+Speech-Language+Hearing+Association"
+    },
+    {
+      "id": "native-american-law-students-association",
+      "directoryId": "35810",
+      "name": "Native American Law Students Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Native+American+Law+Students+Association"
+    },
+    {
+      "id": "native-graduate-student-group",
+      "directoryId": "35811",
+      "name": "Native Graduate Student Group",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Native+Graduate+Student+Group"
+    },
+    {
+      "id": "navigators",
+      "directoryId": "35812",
+      "name": "Navigators",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Navigators"
+    },
+    {
+      "id": "nepalese-student-association",
+      "directoryId": "35813",
+      "name": "Nepalese Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Nepalese+Student+Association"
+    },
+    {
+      "id": "new-era-colorado",
+      "directoryId": "35814",
+      "name": "New Era Colorado",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=New+Era+Colorado"
+    },
+    {
+      "id": "new-student-and-family-programs",
+      "directoryId": null,
+      "name": "New Student and Family Programs",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=New+Student+and+Family+Programs"
+    },
+    {
+      "id": "nightride",
+      "directoryId": null,
+      "name": "NightRide",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=NightRide"
+    },
+    {
+      "id": "nmdp-chapter",
+      "directoryId": "35496",
+      "name": "NMDP Chapter",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=NMDP+Chapter"
+    },
+    {
+      "id": "oaks-international",
+      "directoryId": "36334",
+      "name": "Oaks International",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Oaks+International"
+    },
+    {
+      "id": "off-campus-life",
+      "directoryId": null,
+      "name": "Off-Campus Life",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Off-Campus+Life"
+    },
+    {
+      "id": "off-campus-life-joint-board",
+      "directoryId": null,
+      "name": "Off-Campus Life Joint Board",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Off-Campus+Life+Joint+Board"
+    },
+    {
+      "id": "office-of-fraternity-sorority-life",
+      "directoryId": null,
+      "name": "Office of Fraternity & Sorority Life",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Office+of+Fraternity+%26+Sorority+Life"
+    },
+    {
+      "id": "office-of-institutional-equity-and-compliance",
+      "directoryId": null,
+      "name": "Office of Institutional Equity and Compliance",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Office+of+Institutional+Equity+and+Compliance"
+    },
+    {
+      "id": "omega-chi-epsilon-alpha-xi-chapter",
+      "directoryId": "35817",
+      "name": "Omega Chi Epsilon - Alpha Xi Chapter",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Omega+Chi+Epsilon+-+Alpha+Xi+Chapter"
+    },
+    {
+      "id": "on-that-note",
+      "directoryId": "35819",
+      "name": "On That Note",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=On+That+Note"
+    },
+    {
+      "id": "on-the-rocks-a-cappella",
+      "directoryId": "35641",
+      "name": "On The Rocks A Cappella",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=On+The+Rocks+A+Cappella"
+    },
+    {
+      "id": "one-note-stand-acappella",
+      "directoryId": "35821",
+      "name": "One Note Stand Acappella",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=One+Note+Stand+Acappella"
+    },
+    {
+      "id": "onizuka-hall",
+      "directoryId": "35957",
+      "name": "Onizuka Hall",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Onizuka+Hall"
+    },
+    {
+      "id": "options-risk-and-capital-association",
+      "directoryId": "36342",
+      "name": "Options, Risk, and Capital Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Options%2C+Risk%2C+and+Capital+Association"
+    },
+    {
+      "id": "ostem-at-cu-boulder",
+      "directoryId": "35823",
+      "name": "oSTEM at CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=oSTEM+at+CU+Boulder"
+    },
+    {
+      "id": "outlaw",
+      "directoryId": "35824",
+      "name": "OUTlaw",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=OUTlaw"
+    },
+    {
+      "id": "oyate-native-american-and-indigenous-student-organization",
+      "directoryId": "35825",
+      "name": "Oyate Native American and Indigenous Student Organization",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Oyate+Native+American+and+Indigenous+Student+Organization"
+    },
+    {
+      "id": "pagan-student-association",
+      "directoryId": "36323",
+      "name": "Pagan Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Pagan+Student+Association"
+    },
+    {
+      "id": "painting-pals",
+      "directoryId": "35826",
+      "name": "Painting Pals",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Painting+Pals"
+    },
+    {
+      "id": "panhellenic-council",
+      "directoryId": "35991",
+      "name": "Panhellenic Council",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Panhellenic+Council"
+    },
+    {
+      "id": "partners-in-health-engage",
+      "directoryId": "36027",
+      "name": "Partners in Health Engage",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Partners+in+Health+Engage"
+    },
+    {
+      "id": "people-who-puzzle",
+      "directoryId": "36263",
+      "name": "People Who Puzzle",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=People+Who+Puzzle"
+    },
+    {
+      "id": "pershing-rifles-company-b-9",
+      "directoryId": "36337",
+      "name": "Pershing Rifles Company B-9",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Pershing+Rifles+Company+B-9"
+    },
+    {
+      "id": "phi-alpha-delta",
+      "directoryId": "35828",
+      "name": "Phi Alpha Delta",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Phi+Alpha+Delta"
+    },
+    {
+      "id": "phi-delta-theta",
+      "directoryId": "35829",
+      "name": "Phi Delta Theta",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Phi+Delta+Theta"
+    },
+    {
+      "id": "phi-gamma-nu",
+      "directoryId": "36301",
+      "name": "Phi Gamma Nu",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Phi+Gamma+Nu"
+    },
+    {
+      "id": "phi-kappa-sigma",
+      "directoryId": "35830",
+      "name": "Phi Kappa Sigma",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Phi+Kappa+Sigma"
+    },
+    {
+      "id": "phi-sigma-pi-delta-sigma-chapter",
+      "directoryId": "35832",
+      "name": "Phi Sigma Pi - Delta Sigma Chapter",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Phi+Sigma+Pi+-+Delta+Sigma+Chapter"
+    },
+    {
+      "id": "phi-sigma-rho",
+      "directoryId": "36040",
+      "name": "Phi Sigma Rho",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Phi+Sigma+Rho"
+    },
+    {
+      "id": "philosophy-and-law-society",
+      "directoryId": "36356",
+      "name": "Philosophy and Law Society",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Philosophy+and+Law+Society"
+    },
+    {
+      "id": "photography-club",
+      "directoryId": "35833",
+      "name": "Photography Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Photography+Club"
+    },
+    {
+      "id": "pi-beta-phi",
+      "directoryId": "35834",
+      "name": "Pi Beta Phi",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Pi+Beta+Phi"
+    },
+    {
+      "id": "pi-lambda-chi-latina-sorority-inc",
+      "directoryId": "35836",
+      "name": "Pi Lambda Chi Latina Sorority, Inc.",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Pi+Lambda+Chi+Latina+Sorority%2C+Inc."
+    },
+    {
+      "id": "pickleball-club",
+      "directoryId": "36037",
+      "name": "Pickleball Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Pickleball+Club"
+    },
+    {
+      "id": "pickup-soccer-club",
+      "directoryId": "35838",
+      "name": "Pickup Soccer Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Pickup+Soccer+Club"
+    },
+    {
+      "id": "pokemon-tcg-at-boulder",
+      "directoryId": "35839",
+      "name": "Pokemon TCG at Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Pokemon+TCG+at+Boulder"
+    },
+    {
+      "id": "pokemon-vgc-club",
+      "directoryId": "35840",
+      "name": "Pokemon VGC Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Pokemon+VGC+Club"
+    },
+    {
+      "id": "polish-student-association",
+      "directoryId": "36186",
+      "name": "Polish Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Polish+Student+Association"
+    },
+    {
+      "id": "pre-anesthesiologist-assistant-club",
+      "directoryId": "36202",
+      "name": "Pre-Anesthesiologist Assistant Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Pre-Anesthesiologist+Assistant+Club"
+    },
+    {
+      "id": "pre-business-rap",
+      "directoryId": null,
+      "name": "Pre-Business RAP",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Pre-Business+RAP"
+    },
+    {
+      "id": "pre-vet-club",
+      "directoryId": "35842",
+      "name": "Pre-Vet Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Pre-Vet+Club"
+    },
+    {
+      "id": "program-in-exploratory-studies",
+      "directoryId": null,
+      "name": "Program in Exploratory Studies",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Program+in+Exploratory+Studies"
+    },
+    {
+      "id": "psi-chi-cu-boulder-chapter",
+      "directoryId": "35845",
+      "name": "Psi Chi - CU Boulder Chapter",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Psi+Chi+-+CU+Boulder+Chapter"
+    },
+    {
+      "id": "psychedelic-club",
+      "directoryId": "35846",
+      "name": "Psychedelic Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Psychedelic+Club"
+    },
+    {
+      "id": "pt-outreach",
+      "directoryId": "36294",
+      "name": "PT Outreach",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=PT+Outreach"
+    },
+    {
+      "id": "public-relations-student-society-of-america",
+      "directoryId": "35850",
+      "name": "Public Relations Student Society of America",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Public+Relations+Student+Society+of+America"
+    },
+    {
+      "id": "queer-book-club",
+      "directoryId": "36199",
+      "name": "Queer Book Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Queer+Book+Club"
+    },
+    {
+      "id": "queer-fitness-club",
+      "directoryId": "36327",
+      "name": "Queer Fitness Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Queer+Fitness+Club"
+    },
+    {
+      "id": "ralphie-s-closet",
+      "directoryId": "36226",
+      "name": "Ralphie's Closet",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Ralphie%27s+Closet"
+    },
+    {
+      "id": "renova-new-music-ensemble",
+      "directoryId": "36059",
+      "name": "Renova New Music Ensemble",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Renova+New+Music+Ensemble"
+    },
+    {
+      "id": "residence-hall-association",
+      "directoryId": "35993",
+      "name": "Residence Hall Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Residence+Hall+Association"
+    },
+    {
+      "id": "residence-life",
+      "directoryId": "35852",
+      "name": "Residence Life",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Residence+Life"
+    },
+    {
+      "id": "residential-quad-aden-brackett-cockrell-crosman-reed",
+      "directoryId": "35853",
+      "name": "Residential Quad (Aden, Brackett, Cockrell, Crosman, Reed)",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Residential+Quad+%28Aden%2C+Brackett%2C+Cockrell%2C+Crosman%2C+Reed%29"
+    },
+    {
+      "id": "ritmos-latinos",
+      "directoryId": "35854",
+      "name": "Ritmos Latinos",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Ritmos+Latinos"
+    },
+    {
+      "id": "roam-boulder",
+      "directoryId": "35855",
+      "name": "Roam Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Roam+Boulder"
+    },
+    {
+      "id": "rocky-mountain-interdisciplinary-history-conference",
+      "directoryId": "35856",
+      "name": "Rocky Mountain Interdisciplinary History Conference",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Rocky+Mountain+Interdisciplinary+History+Conference"
+    },
+    {
+      "id": "rooted-campus-ministries",
+      "directoryId": "36307",
+      "name": "Rooted Campus Ministries",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Rooted+Campus+Ministries"
+    },
+    {
+      "id": "saudi-student-association-at-the-university-of-colorado-at-boulder",
+      "directoryId": "35858",
+      "name": "Saudi Student Association at the University of Colorado at Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Saudi+Student+Association+at+the+University+of+Colorado+at+Boulder"
+    },
+    {
+      "id": "scholars-of-finance",
+      "directoryId": "35860",
+      "name": "Scholars of Finance",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Scholars+of+Finance"
+    },
+    {
+      "id": "school-of-education-student-government",
+      "directoryId": "35861",
+      "name": "School of Education Student Government",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=School+of+Education+Student+Government"
+    },
+    {
+      "id": "science-community-outreach-program-and-education",
+      "directoryId": "35862",
+      "name": "Science Community Outreach Program and Education",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Science+Community+Outreach+Program+and+Education"
+    },
+    {
+      "id": "science-under-the-dome",
+      "directoryId": "35863",
+      "name": "Science Under the Dome",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Science+Under+the+Dome"
+    },
+    {
+      "id": "sea-u",
+      "directoryId": "35864",
+      "name": "Sea U",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Sea+U"
+    },
+    {
+      "id": "service-and-social-action-llc",
+      "directoryId": null,
+      "name": "Service and Social Action LLC",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Service+and+Social+Action+LLC"
+    },
+    {
+      "id": "service-learning-impact-in-community-engagement",
+      "directoryId": null,
+      "name": "Service Learning & Impact in Community Engagement",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Service+Learning+%26+Impact+in+Community+Engagement"
+    },
+    {
+      "id": "sewall-hall",
+      "directoryId": "35868",
+      "name": "Sewall Hall",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Sewall+Hall"
+    },
+    {
+      "id": "sigma-alpha-epsilon-pi",
+      "directoryId": "35871",
+      "name": "Sigma Alpha Epsilon Pi",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Sigma+Alpha+Epsilon+Pi"
+    },
+    {
+      "id": "sigma-alpha-mu",
+      "directoryId": "35872",
+      "name": "Sigma Alpha Mu",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Sigma+Alpha+Mu"
+    },
+    {
+      "id": "sigma-chi",
+      "directoryId": "35873",
+      "name": "Sigma Chi",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Sigma+Chi"
+    },
+    {
+      "id": "sigma-gamma-tau",
+      "directoryId": "35874",
+      "name": "Sigma Gamma Tau",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Sigma+Gamma+Tau"
+    },
+    {
+      "id": "sigma-lambda-beta-intl-fraternity-inc",
+      "directoryId": "35875",
+      "name": "Sigma Lambda Beta Intl Fraternity, Inc.",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Sigma+Lambda+Beta+Intl+Fraternity%2C+Inc."
+    },
+    {
+      "id": "sigma-lambda-gamma-national-sorority-inc",
+      "directoryId": "35876",
+      "name": "Sigma Lambda Gamma National Sorority, Inc.",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Sigma+Lambda+Gamma+National+Sorority%2C+Inc."
+    },
+    {
+      "id": "sigma-phi-epsilon",
+      "directoryId": null,
+      "name": "Sigma Phi Epsilon",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Sigma+Phi+Epsilon"
+    },
+    {
+      "id": "sigma-pi",
+      "directoryId": null,
+      "name": "Sigma Pi",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Sigma+Pi"
+    },
+    {
+      "id": "sigma-psi-zeta-sorority-inc",
+      "directoryId": "35877",
+      "name": "Sigma Psi Zeta Sorority, Inc",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Sigma+Psi+Zeta+Sorority%2C+Inc"
+    },
+    {
+      "id": "sikh-student-association",
+      "directoryId": "36025",
+      "name": "Sikh Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Sikh+Student+Association"
+    },
+    {
+      "id": "silicon-flatirons-student-group",
+      "directoryId": "35879",
+      "name": "Silicon Flatirons Student Group",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Silicon+Flatirons+Student+Group"
+    },
+    {
+      "id": "silver-wings-bernadette-m-jarvis-chapter",
+      "directoryId": "36355",
+      "name": "Silver Wings - Bernadette M. Jarvis Chapter",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Silver+Wings+-+Bernadette+M.+Jarvis+Chapter"
+    },
+    {
+      "id": "sky-campus-happiness-cu-boulder",
+      "directoryId": "35882",
+      "name": "SKY Campus Happiness @ CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=SKY+Campus+Happiness+%40+CU+Boulder"
+    },
+    {
+      "id": "skyforge-engineering-club",
+      "directoryId": "36338",
+      "name": "SkyForge Engineering Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=SkyForge+Engineering+Club"
+    },
+    {
+      "id": "smile",
+      "directoryId": "36335",
+      "name": "SMILE",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=SMILE"
+    },
+    {
+      "id": "smith-hall",
+      "directoryId": null,
+      "name": "Smith Hall",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Smith+Hall"
+    },
+    {
+      "id": "society-for-human-resource-management-student-chapter-shrm",
+      "directoryId": "36321",
+      "name": "Society for Human Resource Management Student Chapter (SHRM)",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Society+for+Human+Resource+Management+Student+Chapter+%28SHRM%29"
+    },
+    {
+      "id": "society-for-industrial-and-applied-mathematics-graduate-chapter",
+      "directoryId": "35885",
+      "name": "Society for Industrial and Applied Mathematics Graduate Chapter",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Society+for+Industrial+and+Applied+Mathematics+Graduate+Chapter"
+    },
+    {
+      "id": "society-of-asian-scientists-and-engineers",
+      "directoryId": "35887",
+      "name": "Society of Asian Scientists and Engineers",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Society+of+Asian+Scientists+and+Engineers"
+    },
+    {
+      "id": "society-of-environmental-engineers",
+      "directoryId": "35888",
+      "name": "Society of Environmental Engineers",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Society+of+Environmental+Engineers"
+    },
+    {
+      "id": "society-of-ethical-engineers",
+      "directoryId": "36282",
+      "name": "Society of Ethical Engineers",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Society+of+Ethical+Engineers"
+    },
+    {
+      "id": "society-of-hispanic-professional-engineers",
+      "directoryId": "35889",
+      "name": "Society of Hispanic Professional Engineers",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Society+of+Hispanic+Professional+Engineers"
+    },
+    {
+      "id": "society-of-physics-students",
+      "directoryId": "35890",
+      "name": "Society of Physics Students",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Society+of+Physics+Students"
+    },
+    {
+      "id": "society-of-women-engineers-cu-boulder",
+      "directoryId": "35891",
+      "name": "Society Of Women Engineers CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Society+Of+Women+Engineers+CU+Boulder"
+    },
+    {
+      "id": "solar-car-club",
+      "directoryId": "35893",
+      "name": "Solar Car Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Solar+Car+Club"
+    },
+    {
+      "id": "south-asian-student-association",
+      "directoryId": "35895",
+      "name": "South Asian Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=South+Asian+Student+Association"
+    },
+    {
+      "id": "spacemed-engineering-alliance",
+      "directoryId": "36173",
+      "name": "SpaceMed Engineering Alliance",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=SpaceMed+Engineering+Alliance"
+    },
+    {
+      "id": "spaghetti-confession-improv",
+      "directoryId": "35897",
+      "name": "Spaghetti Confession Improv",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Spaghetti+Confession+Improv"
+    },
+    {
+      "id": "spanish-and-portuguese-graduate-association",
+      "directoryId": "35898",
+      "name": "Spanish and Portuguese Graduate Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Spanish+and+Portuguese+Graduate+Association"
+    },
+    {
+      "id": "stearns-east-west",
+      "directoryId": "35900",
+      "name": "Stearns East & West",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Stearns+East+%26+West"
+    },
+    {
+      "id": "stem-routes",
+      "directoryId": "35902",
+      "name": "STEM Routes",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=STEM+Routes"
+    },
+    {
+      "id": "stories-and-societies-rap",
+      "directoryId": null,
+      "name": "Stories and Societies RAP",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Stories+and+Societies+RAP"
+    },
+    {
+      "id": "strategies-for-ecology-education-diversity-and-sustainability",
+      "directoryId": "35904",
+      "name": "Strategies for Ecology, Education, Diversity and Sustainability",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Strategies+for+Ecology%2C+Education%2C+Diversity+and+Sustainability"
+    },
+    {
+      "id": "student-affiliate-chapter-of-the-american-society-of-landscape-architects-at-cu-boulder",
+      "directoryId": "35905",
+      "name": "Student Affiliate Chapter of the American Society of Landscape Architects at CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Student+Affiliate+Chapter+of+the+American+Society+of+Landscape+Architects+at+CU+Boulder"
+    },
+    {
+      "id": "student-bar-association",
+      "directoryId": "35995",
+      "name": "Student Bar Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Student+Bar+Association"
+    },
+    {
+      "id": "student-conduct-conflict-resolution",
+      "directoryId": null,
+      "name": "Student Conduct & Conflict Resolution",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Student+Conduct+%26+Conflict+Resolution"
+    },
+    {
+      "id": "student-legal-services",
+      "directoryId": null,
+      "name": "Student Legal Services",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Student+Legal+Services"
+    },
+    {
+      "id": "student-life-assessment",
+      "directoryId": null,
+      "name": "Student Life Assessment",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Student+Life+Assessment"
+    },
+    {
+      "id": "student-life-communication-marketing",
+      "directoryId": "36010",
+      "name": "Student Life Communication & Marketing",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Student+Life+Communication+%26+Marketing"
+    },
+    {
+      "id": "student-mobilization-at-cu-boulder",
+      "directoryId": "36291",
+      "name": "Student Mobilization at CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Student+Mobilization+at+CU+Boulder"
+    },
+    {
+      "id": "student-national-medical-association-maps",
+      "directoryId": "36201",
+      "name": "Student National Medical Association (MAPS)",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Student+National+Medical+Association+%28MAPS%29"
+    },
+    {
+      "id": "student-organ-donation-advocates-at-cu-boulder",
+      "directoryId": "35948",
+      "name": "Student Organ Donation Advocates at CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Student+Organ+Donation+Advocates+at+CU+Boulder"
+    },
+    {
+      "id": "student-organizations-allocation-committee",
+      "directoryId": "35996",
+      "name": "Student Organizations Allocation Committee",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Student+Organizations+Allocation+Committee"
+    },
+    {
+      "id": "student-outreach-advocacy-support",
+      "directoryId": null,
+      "name": "Student Outreach, Advocacy & Support",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Student+Outreach%2C+Advocacy+%26+Support"
+    },
+    {
+      "id": "student-veterans-association",
+      "directoryId": "35906",
+      "name": "Student Veterans Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Student+Veterans+Association"
+    },
+    {
+      "id": "students-against-campus-sexual-assault",
+      "directoryId": "35907",
+      "name": "Students Against Campus Sexual Assault",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Students+Against+Campus+Sexual+Assault"
+    },
+    {
+      "id": "students-against-unjust-imprisonment",
+      "directoryId": "35908",
+      "name": "Students Against Unjust Imprisonment",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Students+Against+Unjust+Imprisonment"
+    },
+    {
+      "id": "students-for-united-campus-workers-colorado",
+      "directoryId": "35909",
+      "name": "Students for United Campus Workers Colorado",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Students+for+United+Campus+Workers+Colorado"
+    },
+    {
+      "id": "students-supporting-israel",
+      "directoryId": "36088",
+      "name": "Students Supporting Israel",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Students+Supporting+Israel"
+    },
+    {
+      "id": "success-enabled-pilots",
+      "directoryId": "35910",
+      "name": "Success Enabled Pilots",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Success+Enabled+Pilots"
+    },
+    {
+      "id": "survivor-club",
+      "directoryId": "35913",
+      "name": "Survivor Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Survivor+Club"
+    },
+    {
+      "id": "sustainable-business-club",
+      "directoryId": "35537",
+      "name": "Sustainable Business Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Sustainable+Business+Club"
+    },
+    {
+      "id": "swap",
+      "directoryId": "35914",
+      "name": "SWAP",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=SWAP"
+    },
+    {
+      "id": "table-tennis-at-cu",
+      "directoryId": "35916",
+      "name": "Table Tennis at CU",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Table+Tennis+at+CU"
+    },
+    {
+      "id": "taiwanese-student-association-at-cu",
+      "directoryId": "35917",
+      "name": "Taiwanese Student Association at CU",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Taiwanese+Student+Association+at+CU"
+    },
+    {
+      "id": "tamid-group-at-university-of-colorado-boulder",
+      "directoryId": "36223",
+      "name": "TAMID Group at University of Colorado, Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=TAMID+Group+at+University+of+Colorado%2C+Boulder"
+    },
+    {
+      "id": "tarot-club",
+      "directoryId": "36345",
+      "name": "Tarot Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Tarot+Club"
+    },
+    {
+      "id": "tau-beta-pi",
+      "directoryId": "35918",
+      "name": "Tau Beta Pi",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Tau+Beta+Pi"
+    },
+    {
+      "id": "tau-psi-omega-fraternity-inc",
+      "directoryId": "35919",
+      "name": "Tau Psi Omega Fraternity, Inc.",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Tau+Psi+Omega+Fraternity%2C+Inc."
+    },
+    {
+      "id": "tau-sigma-national-honor-society-for-transfer-students",
+      "directoryId": "35920",
+      "name": "Tau Sigma National Honor Society for Transfer Students",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Tau+Sigma+National+Honor+Society+for+Transfer+Students"
+    },
+    {
+      "id": "tea-club",
+      "directoryId": "35921",
+      "name": "Tea Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Tea+Club"
+    },
+    {
+      "id": "team-enough-cu-boulder",
+      "directoryId": "36300",
+      "name": "Team ENOUGH CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Team+ENOUGH+CU+Boulder"
+    },
+    {
+      "id": "tedxcu",
+      "directoryId": "35922",
+      "name": "TEDxCU",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=TEDxCU"
+    },
+    {
+      "id": "thai-student-association",
+      "directoryId": "35923",
+      "name": "Thai Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Thai+Student+Association"
+    },
+    {
+      "id": "the-annex",
+      "directoryId": "35471",
+      "name": "The Annex",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=The+Annex"
+    },
+    {
+      "id": "the-bold-center",
+      "directoryId": "35925",
+      "name": "The Bold Center",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=The+Bold+Center"
+    },
+    {
+      "id": "the-charge",
+      "directoryId": "36222",
+      "name": "The Charge",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=The+Charge"
+    },
+    {
+      "id": "the-colorado-historian",
+      "directoryId": "35927",
+      "name": "The Colorado Historian",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=The+Colorado+Historian"
+    },
+    {
+      "id": "the-connection",
+      "directoryId": null,
+      "name": "The Connection",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=The+Connection"
+    },
+    {
+      "id": "the-cosplay-club",
+      "directoryId": "36348",
+      "name": "The Cosplay Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=The+Cosplay+Club"
+    },
+    {
+      "id": "the-diabetes-link-at-cu",
+      "directoryId": "35928",
+      "name": "The Diabetes Link at CU",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=The+Diabetes+Link+at+CU"
+    },
+    {
+      "id": "the-free-read-book-club",
+      "directoryId": "36347",
+      "name": "The Free-Read Book Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=The+Free-Read+Book+Club"
+    },
+    {
+      "id": "the-harvest-club",
+      "directoryId": "36328",
+      "name": "The Harvest Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=The+Harvest+Club"
+    },
+    {
+      "id": "the-herd-leadership-council",
+      "directoryId": "35997",
+      "name": "The Herd Leadership Council",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=The+Herd+Leadership+Council"
+    },
+    {
+      "id": "the-napoleon-club",
+      "directoryId": "36311",
+      "name": "The Napoleon Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=The+Napoleon+Club"
+    },
+    {
+      "id": "the-neurodiversity-alliance",
+      "directoryId": "36283",
+      "name": "The Neurodiversity Alliance",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=The+Neurodiversity+Alliance"
+    },
+    {
+      "id": "the-optomists-pre-optometry-club-at-cu",
+      "directoryId": "36108",
+      "name": "The Optomists: Pre-Optometry Club at CU",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=The+Optomists%3A+Pre-Optometry+Club+at+CU"
+    },
+    {
+      "id": "the-rocky-mountain-philosophy-conference",
+      "directoryId": "35933",
+      "name": "The Rocky Mountain Philosophy Conference",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=The+Rocky+Mountain+Philosophy+Conference"
+    },
+    {
+      "id": "the-tango-club",
+      "directoryId": "35934",
+      "name": "The Tango Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=The+Tango+Club"
+    },
+    {
+      "id": "the-women-s-network-cu-boulder",
+      "directoryId": "35935",
+      "name": "The Women's Network: CU Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=The+Women%27s+Network%3A+CU+Boulder"
+    },
+    {
+      "id": "theta-tau-eta-gamma-chapter",
+      "directoryId": "35936",
+      "name": "Theta Tau, Eta Gamma Chapter",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Theta+Tau%2C+Eta+Gamma+Chapter"
+    },
+    {
+      "id": "thomistic-institute-at-cu",
+      "directoryId": "36290",
+      "name": "Thomistic Institute at CU",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Thomistic+Institute+at+CU"
+    },
+    {
+      "id": "toki-pona-club",
+      "directoryId": "36175",
+      "name": "Toki Pona Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Toki+Pona+Club"
+    },
+    {
+      "id": "transfer-buffs",
+      "directoryId": null,
+      "name": "Transfer Buffs",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Transfer+Buffs"
+    },
+    {
+      "id": "triangle-fraternity",
+      "directoryId": "36084",
+      "name": "Triangle Fraternity",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Triangle+Fraternity"
+    },
+    {
+      "id": "tsa-telugu-student-association",
+      "directoryId": "36102",
+      "name": "TSA (Telugu Student Association)",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=TSA+%28Telugu+Student+Association%29"
+    },
+    {
+      "id": "turkish-student-association",
+      "directoryId": "36049",
+      "name": "Turkish Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Turkish+Student+Association"
+    },
+    {
+      "id": "turning-point-usa-at-the-university-of-colorado-boulder",
+      "directoryId": "35940",
+      "name": "Turning Point USA at the University of Colorado Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Turning+Point+USA+at+the+University+of+Colorado+Boulder"
+    },
+    {
+      "id": "u-s-peace-corps",
+      "directoryId": "36315",
+      "name": "U.S. Peace Corps",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=U.S.+Peace+Corps"
+    },
+    {
+      "id": "ucb-titan-productions",
+      "directoryId": "35941",
+      "name": "UCB Titan Productions",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=UCB+Titan+Productions"
+    },
+    {
+      "id": "ukrainian-cultural-club-at-cu",
+      "directoryId": "36091",
+      "name": "Ukrainian Cultural Club at CU",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Ukrainian+Cultural+Club+at+CU"
+    },
+    {
+      "id": "united-mexican-american-students",
+      "directoryId": "35942",
+      "name": "United Mexican American Students",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=United+Mexican+American+Students"
+    },
+    {
+      "id": "university-housing",
+      "directoryId": null,
+      "name": "University Housing",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=University+Housing"
+    },
+    {
+      "id": "university-lutheran-chapel",
+      "directoryId": "35943",
+      "name": "University Lutheran Chapel",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=University+Lutheran+Chapel"
+    },
+    {
+      "id": "university-memorial-center",
+      "directoryId": null,
+      "name": "University Memorial Center",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=University+Memorial+Center"
+    },
+    {
+      "id": "university-of-colorado-boulder-bengali-cultural-society",
+      "directoryId": "36069",
+      "name": "University of Colorado Boulder - Bengali Cultural Society",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=University+of+Colorado+Boulder+-+Bengali+Cultural+Society"
+    },
+    {
+      "id": "university-of-colorado-boulder-chapter-of-society-of-professional-journalists",
+      "directoryId": "36302",
+      "name": "University of Colorado Boulder Chapter of Society of Professional Journalists",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=University+of+Colorado+Boulder+Chapter+of+Society+of+Professional+Journalists"
+    },
+    {
+      "id": "university-of-colorado-boulder-engineering-council",
+      "directoryId": "35998",
+      "name": "University of Colorado Boulder Engineering Council",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=University+of+Colorado+Boulder+Engineering+Council"
+    },
+    {
+      "id": "university-of-colorado-boulder-international-tuba-euphonium-association",
+      "directoryId": "36156",
+      "name": "University of Colorado Boulder International Tuba - Euphonium Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=University+of+Colorado+Boulder+International+Tuba+-+Euphonium+Association"
+    },
+    {
+      "id": "university-of-colorado-boulder-running-club",
+      "directoryId": "35944",
+      "name": "University of Colorado Boulder Running Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=University+of+Colorado+Boulder+Running+Club"
+    },
+    {
+      "id": "university-of-colorado-cross-fitness-club",
+      "directoryId": "36053",
+      "name": "University of Colorado Cross Fitness Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=University+of+Colorado+Cross+Fitness+Club"
+    },
+    {
+      "id": "university-of-colorado-emergency-medical-services",
+      "directoryId": "35945",
+      "name": "University of Colorado Emergency Medical Services",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=University+of+Colorado+Emergency+Medical+Services"
+    },
+    {
+      "id": "university-of-colorado-eventing-team",
+      "directoryId": "35946",
+      "name": "University of Colorado Eventing Team",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=University+of+Colorado+Eventing+Team"
+    },
+    {
+      "id": "university-of-colorado-trampoline-club",
+      "directoryId": "36122",
+      "name": "University of Colorado Trampoline Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=University+of+Colorado+Trampoline+Club"
+    },
+    {
+      "id": "university-of-colorado-trumpet-alliance",
+      "directoryId": "35947",
+      "name": "University of Colorado Trumpet Alliance",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=University+of+Colorado+Trumpet+Alliance"
+    },
+    {
+      "id": "vaw-global-health-alliances-cu-boulder-chapter",
+      "directoryId": "35954",
+      "name": "VAW Global Health Alliances CU Boulder Chapter",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=VAW+Global+Health+Alliances+CU+Boulder+Chapter"
+    },
+    {
+      "id": "verve-collisionz",
+      "directoryId": "35951",
+      "name": "VeRVE Collisionz",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=VeRVE+Collisionz"
+    },
+    {
+      "id": "veteran-military-affairs",
+      "directoryId": null,
+      "name": "Veteran & Military Affairs",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Veteran+%26+Military+Affairs"
+    },
+    {
+      "id": "vietnamese-student-association",
+      "directoryId": "35953",
+      "name": "Vietnamese Student Association",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Vietnamese+Student+Association"
+    },
+    {
+      "id": "voices-of-equity-chapter-university-of-colorado-boulder",
+      "directoryId": "36297",
+      "name": "Voices of Equity Chapter University of Colorado Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Voices+of+Equity+Chapter+University+of+Colorado+Boulder"
+    },
+    {
+      "id": "weber-hall",
+      "directoryId": null,
+      "name": "Weber Hall",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Weber+Hall"
+    },
+    {
+      "id": "willard-hall",
+      "directoryId": "35956",
+      "name": "Willard Hall",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Willard+Hall"
+    },
+    {
+      "id": "williams-village-art-collective",
+      "directoryId": "36206",
+      "name": "Williams Village Art Collective",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Williams+Village+Art+Collective"
+    },
+    {
+      "id": "williams-village-north",
+      "directoryId": "35959",
+      "name": "Williams Village North",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Williams+Village+North"
+    },
+    {
+      "id": "women-and-gender-minorities-in-chemistry",
+      "directoryId": "36148",
+      "name": "Women and Gender Minorities in Chemistry",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Women+and+Gender+Minorities+in+Chemistry"
+    },
+    {
+      "id": "women-in-design-and-planning",
+      "directoryId": "36318",
+      "name": "Women in Design and Planning",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Women+in+Design+and+Planning"
+    },
+    {
+      "id": "women-in-economics",
+      "directoryId": "36155",
+      "name": "Women In Economics",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Women+In+Economics"
+    },
+    {
+      "id": "women-in-finance",
+      "directoryId": "35963",
+      "name": "Women in Finance",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Women+in+Finance"
+    },
+    {
+      "id": "women-in-philosophy",
+      "directoryId": "35964",
+      "name": "Women in Philosophy",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Women+in+Philosophy"
+    },
+    {
+      "id": "women-in-sports-at-the-university-of-colorado-boulder",
+      "directoryId": "36030",
+      "name": "Women in Sports at the University of Colorado Boulder",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Women+in+Sports+at+the+University+of+Colorado+Boulder"
+    },
+    {
+      "id": "women-of-aeronautics-and-astronautics",
+      "directoryId": "35965",
+      "name": "Women of Aeronautics and Astronautics",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Women+of+Aeronautics+and+Astronautics"
+    },
+    {
+      "id": "women-of-color-in-stem",
+      "directoryId": "35967",
+      "name": "Women of Color in STEM",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Women+of+Color+in+STEM"
+    },
+    {
+      "id": "young-democratic-socialists-of-america",
+      "directoryId": "35970",
+      "name": "Young Democratic Socialists of America",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Young+Democratic+Socialists+of+America"
+    },
+    {
+      "id": "young-life-college",
+      "directoryId": "35971",
+      "name": "Young Life College",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Young+Life+College"
+    },
+    {
+      "id": "youth-protection",
+      "directoryId": null,
+      "name": "Youth Protection",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Youth+Protection"
+    },
+    {
+      "id": "yu-gi-oh-club",
+      "directoryId": "35972",
+      "name": "Yu-Gi-Oh Club",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Yu-Gi-Oh+Club"
+    },
+    {
+      "id": "zeta-psi",
+      "directoryId": null,
+      "name": "Zeta Psi",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=Zeta+Psi"
+    },
+    {
+      "id": "biology-honors-society",
+      "directoryId": "36204",
+      "name": "βΙθ: Biology Honors Society",
+      "sourceUrl": "https://buffconnect.colorado.edu/club_signup?search=%CE%B2%CE%99%CE%B8%3A+Biology+Honors+Society"
+    }
+  ],
+  "issues": [
+    {
+      "url": "https://www.colorado.edu/music/acdemics/non-major-studies",
+      "status": 404,
+      "replacement": "https://www.colorado.edu/music/academics/non-major-studies",
+      "note": "Supplied URL misspells academics."
+    },
+    {
+      "url": "https://www.colorado.edu/business-students/current-students/additional-resources/student-organizations",
+      "note": "Music Industry Club appears twice with musicindustryclub@colorado.edu and orca@colorado.edu. The second address was not assigned because the source label is ambiguous."
+    }
+  ],
+  "directoryDestinationIssues": [
+    {
+      "url": "https://boulderlaunchpad.com/",
+      "status": 0,
+      "resolvedUrl": "https://boulderlaunchpad.com/",
+      "error": "curl: (6) Could not resolve host: boulderlaunchpad.com"
+    },
+    {
+      "url": "https://cu3d.net",
+      "status": 0,
+      "resolvedUrl": "https://cu3d.net/",
+      "error": "curl: (6) Could not resolve host: cu3d.net"
+    },
+    {
+      "url": "https://join.slack.com/t/spacemedengineering/shared_invite/zt-38c3r6s5y-e4V9Q1u4jPxBS2t3uiVAyA",
+      "status": 403,
+      "resolvedUrl": "https://spacemedengineering.slack.com/join/shared_invite/zt-38c3r6s5y-e4V9Q1u4jPxBS2t3uiVAyA",
+      "error": null
+    },
+    {
+      "url": "https://www.apoboulder.com/",
+      "status": 0,
+      "resolvedUrl": "https://www.apoboulder.com/",
+      "error": "curl: (6) Could not resolve host: www.apoboulder.com"
+    }
+  ],
+  "secondaryLinkIssues": [],
+  "summaryCorrectionsProposed": 172,
+  "summaryReviewBatchesCompleted": 56,
+  "additionalChecks": {
+    "exactRenderedDetailHeadingsPassed": 744,
+    "method": "Separate HTTP check compares the selected rendered h1 exactly, excluding names elsewhere in bundled JSON."
+  }
+}

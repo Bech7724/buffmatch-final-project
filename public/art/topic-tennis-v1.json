@@ -1,0 +1,9 @@
+{
+  "topicId": "tennis",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a tennis racket and tennis balls resting beside a tennis court net. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:57:16.176Z",
+  "sha256": "7bf4dde6ed6775fa3b2c88ffff2e817b4c4d5a25c8010846ad444b715d473d8a"
+}

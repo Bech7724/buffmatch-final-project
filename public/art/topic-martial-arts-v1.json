@@ -1,0 +1,9 @@
+{
+  "topicId": "martial-arts",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a folded plain martial arts uniform and belt resting on a training mat. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:57:15.327Z",
+  "sha256": "9b9048250a1534495bbb00d41c39a4749e53e42fb505c7c79c2a6c81f7d3ee55"
+}

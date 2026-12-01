@@ -14,6 +14,7 @@ export default function ChoiceGroup({
   searchable?: boolean;
 }) {
   const [query, setQuery] = useState("");
+  const [limit, setLimit] = useState(48);
   const id = useId();
   const visible = options.filter((value) =>
     value.toLowerCase().includes(query.trim().toLowerCase()),
@@ -30,7 +31,10 @@ export default function ChoiceGroup({
             id={id}
             type="search"
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              setLimit(48);
+            }}
             placeholder={`Search ${label.toLowerCase()}…`}
           />
         </label>
@@ -39,7 +43,9 @@ export default function ChoiceGroup({
         <p className="selected-summary">Selected: {selected.join(" · ")}</p>
       )}
       <div className="chip-grid">
-        {visible.map((value) => (
+        {[
+          ...new Set([...visible.slice(0, limit), ...(!query ? selected : [])]),
+        ].map((value) => (
           <button
             key={value}
             className={`choice-chip ${selected.includes(value) ? "selected" : ""}`}
@@ -54,6 +60,21 @@ export default function ChoiceGroup({
           </button>
         ))}
       </div>
+      {visible.length > limit && (
+        <button
+          className="text-link"
+          type="button"
+          onClick={() => setLimit((old) => old + 48)}
+        >
+          Show more options ({visible.length - limit} remaining)
+        </button>
+      )}
+      {searchable && options.length > 48 && (
+        <p className="selection-count">
+          {options.length} options available. Search to find a topic, or show
+          more.
+        </p>
+      )}
       {!visible.length && (
         <p role="status">
           No options match this search. Your selections are kept.

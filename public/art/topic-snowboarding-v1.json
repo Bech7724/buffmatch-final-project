@@ -1,0 +1,9 @@
+{
+  "topicId": "snowboarding",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a snowboard resting securely against a wooden rack with snowy mountains beyond. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:57:13.642Z",
+  "sha256": "ca3d5e4d032fc63a126caa9a44cfa08f330551dc6da8ae9193b70494cced3e91"
+}

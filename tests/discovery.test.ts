@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { filterClubs } from "../lib/discovery";
+import { filterClubs, discoveryPage, PAGE_SIZE } from "../lib/discovery";
 import type { Club } from "../lib/ranking";
 const c = (name: string, category: string): Club => ({
   id: name,
@@ -17,6 +17,30 @@ const c = (name: string, category: string): Club => ({
   isVerified: true,
   contactEmail: null,
   meetingDetails: null,
+});
+
+test("listing types stay distinct and pagination never drops or repeats a record", () => {
+  const clubs = Array.from({ length: PAGE_SIZE * 2 + 3 }, (_, i) => ({
+    ...c(`item-${i}`, "Sports"),
+    entryType: i % 2 ? "Program" : "Sport club",
+  }));
+  assert.ok(
+    filterClubs(clubs, "", "All", "All", "Sport club").every(
+      (club) => club.entryType === "Sport club",
+    ),
+  );
+  assert.equal(
+    filterClubs(clubs, "", "All", "All", "Student organization").length,
+    0,
+  );
+  const pages = [1, 2, 3].flatMap((page) => discoveryPage(clubs, page).records);
+  assert.deepEqual(
+    pages.map((club) => club.id),
+    clubs.map((club) => club.id),
+  );
+  assert.equal(discoveryPage(clubs, 999).records.length, 3);
+  assert.equal(discoveryPage(clubs, -1).page, 1);
+  assert.deepEqual(discoveryPage([], 999), { page: 1, pages: 1, records: [] });
 });
 test("browse search matches name or description case-insensitively and combines category", () => {
   const clubs = [

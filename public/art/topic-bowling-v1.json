@@ -1,0 +1,9 @@
+{
+  "topicId": "bowling",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a bowling ball and three bowling pins on a polished bowling lane. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:57:01.261Z",
+  "sha256": "3f05a874eeabe6184f26b5ce2106ab30084087ba41e55d235ed2f202828f0eac"
+}
