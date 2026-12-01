@@ -1,0 +1,9 @@
+{
+  "topicId": "campus",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: sandstone campus buildings and mountain silhouettes with a quiet pathway and a bicycle. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:56:55.179Z",
+  "sha256": "a5f8b792ca0ef5fd6eef78e695300a6f9b97586ce8bed1db696e3ef1eb605d78"
+}

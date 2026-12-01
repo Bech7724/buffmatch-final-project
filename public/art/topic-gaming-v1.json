@@ -1,0 +1,9 @@
+{
+  "topicId": "gaming",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a video game controller beside dice, wooden game tokens and blank playing cards on a table. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:56:47.730Z",
+  "sha256": "b0095ee044b0101d2fec41a84e2e6fec395133dcfdddffeae35cf637c9392147"
+}

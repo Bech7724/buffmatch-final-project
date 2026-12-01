@@ -1,0 +1,9 @@
+{
+  "topicId": "residence",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a campus residence courtyard with comfortable outdoor seats and warm window light, no signs. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:56:54.345Z",
+  "sha256": "42ac40c8ee0a4512f6928ababb9f7994b7ce3ff93a76b7f4105c45d1db218e8d"
+}

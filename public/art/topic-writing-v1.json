@@ -1,0 +1,9 @@
+{
+  "topicId": "writing",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a fountain pen beside a closed plain notebook and a steaming mug on a writing desk. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:56:51.008Z",
+  "sha256": "a7501e9a7c3d126167f84baf2485c74e742d66a200822ca4afc99d92a2bf0d57"
+}

@@ -1,0 +1,9 @@
+{
+  "topicId": "advocacy",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a megaphone, overlapping protective circles and blank placards leaning against a community meeting table. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:56:48.505Z",
+  "sha256": "2ed5784649af75ff093a6fc5c5fd4b8e9eefbe4730815bbfdf2c4dcdb48dede2"
+}

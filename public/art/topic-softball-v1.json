@@ -1,0 +1,9 @@
+{
+  "topicId": "softball",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a softball and glove resting beside a bat on a softball diamond. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:57:08.355Z",
+  "sha256": "cf9bb455a5fd79a22b4ba716acf19947f8c0d23f0686942d01ee94935a803ea6"
+}

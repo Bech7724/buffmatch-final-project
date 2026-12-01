@@ -1,0 +1,9 @@
+{
+  "topicId": "basketball",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a basketball resting on a basketball court beneath a hoop. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T21:14:18.292Z",
+  "sha256": "8e4e2f5635417d24afea0075b83946aa7237654135947119ac3d0d32c296d8e3"
+}

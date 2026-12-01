@@ -1,0 +1,9 @@
+{
+  "topicId": "gymnastics",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a balance beam, folded gymnastics mat and chalk bowl in a gymnastics studio. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T21:14:24.380Z",
+  "sha256": "4dfe9e4c587645b2c9844af619fa80649479b3a1eba88c55a94c9cd3a2ba09ed"
+}

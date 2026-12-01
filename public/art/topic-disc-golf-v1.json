@@ -1,0 +1,9 @@
+{
+  "topicId": "disc-golf",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a regulation disc-golf target basket on a metal pole with hanging vertical chains and an open round wire basket, three clearly FLAT wide frisbee discs lying horizontally on the grass at its base, side view of the thin frisbee discs, no balls, no spheres. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T21:17:56.920Z",
+  "sha256": "6aa156de26dbd58b2801ac19cb0773da0e4aef969e1adcd45160e5f0a7a7f550"
+}

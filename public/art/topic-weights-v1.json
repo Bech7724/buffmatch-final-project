@@ -1,0 +1,9 @@
+{
+  "topicId": "weights",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a barbell with weight plates resting on a gym floor beside a water bottle. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T21:14:25.626Z",
+  "sha256": "388dae1b3d550f85b41f376a26628a9754c409bb0706c28e76799950345d0c5a"
+}

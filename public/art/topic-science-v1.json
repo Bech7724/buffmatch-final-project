@@ -1,0 +1,9 @@
+{
+  "topicId": "science",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a microscope, glass laboratory flasks and a molecular model arranged on a workbench. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:56:39.361Z",
+  "sha256": "636e96845bdb3b4364f44fbf78be32bddb27c394affd298b1ef0d15136a95f81"
+}

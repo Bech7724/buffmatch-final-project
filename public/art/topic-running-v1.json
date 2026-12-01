@@ -1,0 +1,9 @@
+{
+  "topicId": "running",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a pair of running shoes resting beside a running track with mountain silhouettes beyond. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T21:14:23.062Z",
+  "sha256": "aeea044a4d81cff81eaefc479ba0ca86fa1c6774e0330807e79288856a304275"
+}

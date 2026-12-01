@@ -1,0 +1,9 @@
+{
+  "topicId": "table-tennis",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: two table-tennis paddles and a small white ball resting on a table-tennis table beside the net. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T21:14:28.872Z",
+  "sha256": "315854536ee10d1f68a7f8b4bd56212e394cf2d51d37fca15bffea876b776c33"
+}

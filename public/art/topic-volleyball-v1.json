@@ -1,0 +1,9 @@
+{
+  "topicId": "volleyball",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a volleyball resting on a court floor with a volleyball net in the background. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:57:03.777Z",
+  "sha256": "738bd2cd920cf774e9bd92bcc7b70aecb74cbae7cda9b8f78f69171ce42eb5ad"
+}

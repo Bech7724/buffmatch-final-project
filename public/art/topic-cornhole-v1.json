@@ -1,0 +1,9 @@
+{
+  "topicId": "cornhole",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: one large wooden cornhole game board, a long broad rectangular plywood ramp with its far end raised on legs and one circular hole cut near the raised end, resting on a lawn, several small flat square cloth beanbags on the grass beside the ramp; the board is much larger than the beanbags, not a box, no tissue box. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T21:17:55.448Z",
+  "sha256": "c277b313a9a66893dbe26a8dcfb34db7d9f4e9aba714fdd32920af76ecd2a1d5"
+}

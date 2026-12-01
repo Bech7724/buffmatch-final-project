@@ -1,0 +1,9 @@
+{
+  "topicId": "cycling",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: a road bicycle leaning securely beside a mountain road. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:57:10.099Z",
+  "sha256": "d523fb478cea1ff26c5dc6689f42071953e1657eb4501c0dc7ce93ed037e5856"
+}

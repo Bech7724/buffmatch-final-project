@@ -1,0 +1,9 @@
+{
+  "topicId": "swimming",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: swimming goggles and a plain swim cap resting on the edge of a swimming pool. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T20:57:14.573Z",
+  "sha256": "fc4109ec4b868123011c53ea76bc20c7a71cef9fb35a6db39e9ef18c57f3f774"
+}

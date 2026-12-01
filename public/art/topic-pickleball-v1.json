@@ -1,0 +1,9 @@
+{
+  "topicId": "pickleball",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: two pickleball paddles and a perforated ball resting on a pickleball court. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T21:14:29.889Z",
+  "sha256": "8cd52230a004a9f0cc6fb0d1c23456984001c6824e8fa0024f9379f26c27d635"
+}

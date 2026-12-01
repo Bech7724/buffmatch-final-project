@@ -1,0 +1,9 @@
+{
+  "topicId": "football",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "prompt": "Minimal flat editorial illustration, wide horizontal 3:2 composition. CU Colorado palette of warm cream, muted translucent gold, charcoal and soft silver gray, subtle paper texture. Objects rest naturally on surfaces. Subject: an oval football and a folded flag-football belt resting on a grassy sports field. Entirely wordless: no text, no letters, no numbers, no logos, no watermark, no people. The illustration represents a topic, not a specific organization.",
+  "size": "768x512",
+  "generatedAt": "2026-12-01T21:14:19.585Z",
+  "sha256": "960d3680597ff199049d1ada4276e920b51e46acd0892c9b16b03d76b16c1ef7"
+}
