@@ -26,6 +26,10 @@ npm run evaluate:live
 - Manual review of returned direct explanations found no unsupported claims after the guard update; the prior environmental-initiative speculation is documented in the artifact review notes. This limited review cannot establish general factual accuracy.
 - The optional four-case smoke script separately checks quiz written answers, mixed interests, a follow-up and an unavailable interest. See `live-smoke-results.json`. A live service response may safely fall back; the artifact reports actual mode rather than claiming all requests were live.
 
+## Clean export verification
+
+A source-only ZIP of commit `2a4ff25` was extracted into a fresh directory with no `.env.local`, `node_modules` or build output. `npm ci`, all 49 tests, typecheck, production build, the 12-profile baseline evaluation and the high-severity dependency audit passed there. Later documentation-only handoff notes do not change the tested runtime code. The final archive excludes credentials, build output, superseded PNGs and the duplicate art component.
+
 ## Production browser checks
 
 - Quiz: starts blank, supports multiple interests/goals/activities/time choices, searches long lists without dropping selected choices, preserves written answers and choices across quiz Back/Forward. Completion shows five loaded illustrations and labeled alternatives. Explicit written exclusions remove badminton/religious clubs.
@@ -34,7 +38,7 @@ npm run evaluate:live
 - Discovery: interest filter returned one exact Astronomy club plus four separate alternatives; URL and filter survived reload. Hidden clubs disappeared, remained hidden after reload and could be restored. All 35 illustrations loaded in the catalog.
 - Comparison: three clubs displayed side by side; a fourth was rejected with a status message; removal updated the columns and moved focus to the heading. Selection persisted through navigation/refresh.
 - Saved: removing the final card showed an empty state and kept focus on the page heading instead of BODY. Navigation focuses the main heading; quiz steps focus the question. Loading/status, current-page/current-step and pressed states are exposed. Secondary count/disclaimer text was darkened.
-- Phone (390 px), tablet (768 px) and desktop (1280 px) checks found no document overflow. The comparison table scrolls within its region on a phone. The Finder returns keyboard focus to its input when a response completes. Full assistive-technology certification and genuine teammate usability testing remain outside these checks.
+- Phone (390 px), tablet (768 px) and desktop (1280 px) checks found no document overflow. The comparison table scrolls within its region on a phone. The Finder returns keyboard focus to its input when a response completes. All 35 final v4 images loaded, no browser console errors were observed, the skip link focused main, and an unknown club ID showed the 404 page. Full assistive-technology certification and genuine teammate usability testing remain outside these checks.
 
 ## Significant bugs and fixes
 

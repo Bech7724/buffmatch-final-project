@@ -60,7 +60,7 @@ npm run generate:art -- --all
 npm run generate:art -- --club=alpine-club-at-cu
 ```
 
-The generator uses class 9006 sequentially. `--all` reuses cached files and fills missing assets; `--club=<id>` explicitly regenerates one image. The current reviewed set is `public/art/*-v4.webp`, incorporating the newer main-branch artwork. All 35 images total about 0.57 MB instead of retaining duplicate PNG versions. `scripts/art-prompts.ts` holds wordless pictorial subjects. Adjacent JSON files preserve the exact prompt, model, endpoint, asset hash and provenance. Imported assets identify their source commit and reported generation date; exact original generation times are not invented. New generation records its actual timestamp.
+The generator uses class 9006 sequentially. `--all` reuses cached files and fills missing assets; `--club=<id>` explicitly regenerates one image. The current reviewed set is `public/art/*-v4.webp`, incorporating the newer main-branch artwork. All 35 images total about 0.56 MB instead of retaining duplicate PNG versions. `scripts/art-prompts.ts` holds wordless pictorial subjects. Adjacent JSON files preserve the exact prompt, model, endpoint, asset hash and provenance. Imported assets identify their source commit and reported generation date; exact original generation times are not invented. New generation records its actual timestamp.
 
 Images illustrate activities and are not photographs or official club artwork. They contain no lettering or logos. The UI labels generated art and falls back gracefully if an asset fails to load. No student text is used in image prompts.
 
