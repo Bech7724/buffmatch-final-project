@@ -1,21 +1,39 @@
-# Architecture and scope
+# Architecture and behavior
 
-**Surface:** landing (explain), quiz (configure), board (compare), discovery (explore), Finder (command), detail (inspect). The mobile-first interface uses original styling inspired by the submitted proposal, not copied screenshots.
+Next.js 16 / React 19 / TypeScript provide the client interface and server routes. The validated, read-only JSON catalog contains 35 public university directory listings. No account or database service is required.
 
-```
-Browser (React) ── quiz/favorites in localStorage ──> Next.js page
-       │                                         └── validated data/clubs.json
-       └── /api/finder POST ──> lexical shortlist ────┐
-                    │                                  ├── rank fusion, max 8 records
-                    ├── optional 9002 text embeddings ┘
-                    └── optional 9001 chat → validate exact IDs/shape → catalog facts
-                         failures → baseline shortlist, clearly labeled
-```
+## State and reset
 
-The quiz baseline uses `lib/ranking.ts`; browsing uses `lib/discovery.ts`. The Finder uses `lib/finder.ts` and `app/api/finder/route.ts`. The application does not connect to port 9000. The 9002 adapter uses the documented `/v2/embed` query/document inputs, but its live compatibility is unverified. The 9001 adapter expects a JSON object with `matches` (0–3 exact catalog IDs and short reasons) and `follow_up` (question or null). A malformed or empty response gets one retry, then baseline fallback. Chat history is kept in page state only and bounded to recent messages. Favorites/preferences persist on this browser via localStorage. There are no accounts and no hosted database.
+Browser localStorage holds favorites, comparison selections (up to three clubs), and quiz preferences including hidden club IDs. Opened recommendation explanations use sessionStorage, so a detail-page refresh preserves its reason. Conversation turns remain in memory. Current preferences use arrays for interests, goals, activities and acceptable commitments. Legacy single-activity/single-commitment values migrate when loaded. The optional written answer is bounded to 500 characters.
 
-**Artwork:** current club art is CSS/typography placeholders, explicitly labeled. `scripts/generate-art.ts` can request and cache one verified club illustration using 9006 (`npm run generate:art -- --club=<id>` after configuring `.env.local`), but the endpoint path is untested and the script has not been executed against the service. Review generated art before committing it. Music (9007) is optional and not in the critical path.
+Retaking the quiz clears all preferences. Starting a new Finder conversation clears chat and shared preferences. Both abort pending fetches and invalidate stale responses. Saved clubs remain intact. My interests edits existing choices and the written answer, while a retake starts fresh.
 
-**Data boundary:** 20 exact-named RSO listings read from public BuffConnect filtered searches on 2026-11-29; profile pages require sign-in. Directory listing != club currently meeting. Editorial interest/goal/activity tags are not official facts. Missing schedules and commitments stay blank. Please verify club sources independently before live campus use.
+## Retrieval and generation
 
-**Security boundary:** the shared course key lives only in gitignored `.env.local` when configured. App requests are server-side; the browser never receives the key. Upstream handout uses HTTP (not HTTPS), so private/sensitive student text should not be transmitted. No user account or server conversation database. If deployed, add authentication or a per-client rate limit to costly AI routes and confirm transport security; this local demo is not production-ready.
+The quiz and conversational Finder share `/api/finder`. The server validates choices against the catalog and uses structured choices and written answers for quiz retrieval. Finder prioritizes the current message and the last three user turns; saved quiz choices are system background for tie-breaking, never claimed as text typed into chat. Short AI/ML/VR/AR terms and pottery synonyms are supported. A lexical shortlist runs without services. With credentials, 9002 query/document embeddings are fused with lexical ranks using reciprocal rank fusion (k=60); no more than eight candidates go to 9001 chat.
+
+Explicit negative clauses and hidden club IDs are filtered before retrieval and all filler selection. The model may accept zero to five candidates. The server validates JSON shape, explanation length, known IDs and duplicates; accepted matches preserve retrieval order. A factual-risk guard replaces unsupported numeric, schedule, fee, membership or commitment claims with catalog-backed explanations. This is a guardrail, not a complete semantic proof; manual grounding review remains necessary. Zero accepted matches require a nonempty clarification. Valid matches may also include one bounded refinement question; this does not invalidate useful results. Malformed/empty output gets one corrective request, followed by a labeled baseline fallback. Provider details and credentials are not exposed to the client.
+
+## Five suggestions without fabricated fit
+
+The result composer preserves potential matches first and fills to five distinct records when at least five eligible records remain. Exclusions take precedence when fewer are available. Alternatives use shared categories, tags, activities and editorial topics: outdoor exploration, movement/recreation, creativity, technology/engineering, service/advocacy and professional learning. Equal-scoring alternatives preserve catalog order. If nothing is related, the remaining records are explicitly marked as another interest to explore. These topic associations are discovery heuristics, not club eligibility or verified participation facts.
+
+Browse retains keyword/category/interest results and presents additional suggestions separately when fewer than five records match. A smaller or empty catalog never generates fictional clubs. Baseline evaluation still reports top-three hit rates independently of this display policy.
+
+## Data and artwork
+
+Expanded descriptions/highlights are public-mission paraphrases reviewed for unsupported claims. Named contacts, emails and listing caveats come directly from public BuffConnect rows. Missing member counts and meeting details stay unknown. A directory listing is not proof of current registration, meetings or eligibility.
+
+All illustrations are cached `public/art/*-v4.webp` files generated through class 9006 from reviewed pictorial subjects in `scripts/art-prompts.ts`. Metadata includes prompt, model, endpoint, hash and provenance. Imported artwork references its original source commit rather than inventing exact generation timestamps. The generator converts returned PNGs to compact WebP. Illustrations are text-free and explicitly labeled as generated rather than real event photos. The stable ClubArtwork component handles image load failures.
+
+## Service and security boundary
+
+Separate chat, embedding and image credentials are supported in gitignored `.env.local`, with a shared-key fallback. No secret uses `NEXT_PUBLIC_*`. Port 9000 is reserved for Hermes and unused. The course handout specifies HTTP endpoints; use its intended network and avoid sensitive personal data. A public deployment would need authentication/rate limits and transport review; local course operation does not require hosting.
+
+November 30 live evidence is in `live-smoke-results.json` and `embedding-smoke-results.json`. These are fictional-input smoke checks, not a broad user study or guarantee of provider availability.
+
+## Navigation and accessibility
+
+Native history URLs represent home, quiz steps, results, filters, Finder, favorites, preferences and comparison. `/clubs/[id]` is a real server route that validates the ID and returns a 404 for unknown records. Detail return paths are restricted to local root query routes. Shared links contain only a club ID, never private quiz text.
+
+View changes and quiz steps focus the main heading; removing a saved/comparison card moves focus to a stable heading. A skip link, pressed states, current navigation/steps, progress and live status/loading messages support keyboard use. Long choice lists have search and selected summaries. Comparison is an accessible, horizontally scrollable table at phone widths.

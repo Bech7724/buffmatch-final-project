@@ -19,11 +19,21 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Ceramics%20Club",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Ceramics%20Club",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/cu-ceramics-club-v4.webp"
+    "imagePath": "/art/cu-ceramics-club-v4.webp",
+    "contactNames": [],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Ceramics%20Club",
+    "memberCount": null,
+    "listingStatus": "Registration not confirmed by directory",
+    "detailedDescription": "The club aims to facilitate ceramic-related programming and community-building for students at CU Boulder.",
+    "highlights": [
+      "Facilitate ceramic-related programming",
+      "Build community for students"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "boulder-venture-club",
@@ -45,11 +55,26 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Boulder%20Venture%20Club",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Boulder%20Venture%20Club",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/boulder-venture-club-v4.webp"
+    "imagePath": "/art/boulder-venture-club-v4.webp",
+    "contactNames": [
+      "Maria Goergen",
+      "Fletcher Boyd"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Boulder%20Venture%20Club",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "Boulder Venture Club connects students with startup founders and venture capital professionals. Its public mission describes guest speakers, venture capital investment competitions, club meetings, and a student-run venture fund. The focus is learning about the startup ecosystem and investment work.",
+    "highlights": [
+      "Startup and venture capital speakers",
+      "Investment competitions",
+      "Student-run venture fund",
+      "Club discussions"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "circle-k-international",
@@ -71,11 +96,25 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Circle%20K%20International",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Circle%20K%20International",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/circle-k-international-v4.webp"
+    "imagePath": "/art/circle-k-international-v4.webp",
+    "contactNames": [
+      "Sierra Dunlap"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Circle%20K%20International",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "Circle K International is a collegiate service organization dedicated to community service, leadership development, and volunteerism. It serves as the university-level counterpart to Key Club and collaborates with local organizations like Foothills Kiwanis to create networking and service opportunities.",
+    "highlights": [
+      "Community service projects",
+      "Leadership development",
+      "Collaboration with Foothills Kiwanis",
+      "Social action and outreach"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "african-student-association",
@@ -96,11 +135,24 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=African%20Student%20Association",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=African%20Student%20Association",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/african-student-association-v4.webp"
+    "imagePath": "/art/african-student-association-v4.webp",
+    "contactNames": [
+      "Otim Fauchon"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=African%20Student%20Association",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "The organization promotes Pan-Africanism and fosters unity among African and Black-identifying students at CU Boulder. It works to create a strong sense of community on campus where these students are underrepresented.",
+    "highlights": [
+      "Promote Pan-Africanism",
+      "Foster unity among African and Black-identifying students",
+      "Create a strong sense of community"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "cu-boulder-swing-dance",
@@ -122,11 +174,23 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Boulder%20Swing%20Dance",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Boulder%20Swing%20Dance",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/cu-boulder-swing-dance-v4.webp"
+    "imagePath": "/art/cu-boulder-swing-dance-v4.webp",
+    "contactNames": [],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Boulder%20Swing%20Dance",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "CU Boulder Swing Dance fosters a group of students committed to sharing enthusiasm for swing dance with the campus and Denver-metro community. The club provides lessons, practice sessions, and open dances in a friendly environment, offering cultural education and recreation.",
+    "highlights": [
+      "Teaching basic and intermediate swing dance lessons",
+      "Holding practice sessions for advanced dancers",
+      "Organizing open swing dances",
+      "Cultural education and community involvement"
+    ],
+    "joiningInfo": "Join the email list at http://eepurl.com/gB27qT or Discord at https://discord.gg/XPq9zxcksx."
   },
   {
     "id": "ai-development-club",
@@ -148,11 +212,22 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=AI%20Development%20Club",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=AI%20Development%20Club",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/ai-development-club-v4.webp"
+    "imagePath": "/art/ai-development-club-v4.webp",
+    "contactNames": [],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=AI%20Development%20Club",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "The AI Development Club trains students to build artificial intelligence models for applications like art generation and chatbots. Members participate in various AI competitions to develop technical skills. The organization aims to foster curiosity about advancing technology on campus.",
+    "highlights": [
+      "Training members to build AI models",
+      "Creating models for art and communication",
+      "Enrolling in AI competitions"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "cu-farm-garden-club",
@@ -174,11 +249,22 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Farm%20%26%20Garden%20Club",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Farm%20%26%20Garden%20Club",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": "farmclub@colorado.edu",
-    "imagePath": "/art/cu-farm-garden-club-v4.webp"
+    "imagePath": "/art/cu-farm-garden-club-v4.webp",
+    "contactNames": [],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Farm%20%26%20Garden%20Club",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "This club manages community garden spaces to provide permaculture education and opportunities for growing organic produce. It hosts special events and group volunteering at local farms to support regenerative agriculture initiatives. Harvested food is donated to students and community members.",
+    "highlights": [
+      "Managing community garden spaces",
+      "Hosting group volunteering at local farms",
+      "Donating grown food to the community"
+    ],
+    "joiningInfo": "Email farmclub@colorado.edu for more information or to join the newsletter."
   },
   {
     "id": "cu-board-game-club",
@@ -200,11 +286,24 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Board%20Game%20Club",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Board%20Game%20Club",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/cu-board-game-club-v4.webp"
+    "imagePath": "/art/cu-board-game-club-v4.webp",
+    "contactNames": [
+      "Douglas Treat"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Board%20Game%20Club",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "The Board Game Club offers students a chance to relax using an expansive list of games from club and member collections. Activities range from hard strategy to lighthearted party games, accommodating various interests and schedules. The group facilitates social interaction through gaming.",
+    "highlights": [
+      "Playing diverse board games including strategy and party types",
+      "Utilizing member personal game collections",
+      "Facilitating social relaxation for students"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "cu-model-united-nations",
@@ -226,11 +325,25 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Model%20United%20Nations",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Model%20United%20Nations",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": "modelun@colorado.edu",
-    "imagePath": "/art/cu-model-united-nations-v4.webp"
+    "imagePath": "/art/cu-model-united-nations-v4.webp",
+    "contactNames": [
+      "Abby Vsetecka",
+      "Niyati Kuntumalla"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Model%20United%20Nations",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "Model United Nations provides a forum for debating world issues and promoting peace among nations. Students attend conferences in cities like New York and Washington DC to discuss international politics. The group focuses on developing creative solutions to pressing foreign issues.",
+    "highlights": [
+      "Debating current international politics",
+      "Attending conferences in major US cities",
+      "Promoting peace and security among nations"
+    ],
+    "joiningInfo": "Send an email to modelun@colorado.edu or visit www.cumodelunitednations.com."
   },
   {
     "id": "aerospace-graduate-student-organization",
@@ -252,11 +365,26 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Aerospace%20Graduate%20Student%20Organization",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Aerospace%20Graduate%20Student%20Organization",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/aerospace-graduate-student-organization-v4.webp"
+    "imagePath": "/art/aerospace-graduate-student-organization-v4.webp",
+    "contactNames": [
+      "Eva Evans",
+      "Jonathan Williams",
+      "Sarah Kinney"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Aerospace%20Graduate%20Student%20Organization",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "The Aerospace Graduate Student Organization strengthens relations between graduate students, faculty, industry, and the local community. It promotes interaction among students to enhance the department's stature and improve graduate student quality of life. AGSO coordinates social and professional development activities.",
+    "highlights": [
+      "Strengthening relations with industry and faculty",
+      "Coordinating professional development and mentoring",
+      "Ensuring access to opportunities for all students"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "amuse-creative-writing-club",
@@ -278,11 +406,25 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Amuse%20Creative%20Writing%20Club",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Amuse%20Creative%20Writing%20Club",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": "amuse@colorado.edu",
-    "imagePath": "/art/amuse-creative-writing-club-v4.webp"
+    "imagePath": "/art/amuse-creative-writing-club-v4.webp",
+    "contactNames": [
+      "David Lotoaniu",
+      "Naman Talwar"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Amuse%20Creative%20Writing%20Club",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "The Amuse Creative Writing Club provides a supportive environment for CU students to express themselves through creative writing, poetry, songwriting, and screenplays. Meetings typically involve workshopping shared pieces and engaging in writing prompts or games. The club aims to foster friendship and fun while allowing members to develop their craft.",
+    "highlights": [
+      "Workshopping member-submitted creative works",
+      "Engaging in shared writing prompts and games",
+      "Exploring diverse formats like poetry and screenplays"
+    ],
+    "joiningInfo": "Join the Discord server or email amuse@colorado.edu for information."
   },
   {
     "id": "cu-mock-trial",
@@ -304,11 +446,24 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Mock%20Trial",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Mock%20Trial",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": "cumocktrial@colorado.edu",
-    "imagePath": "/art/cu-mock-trial-v4.webp"
+    "imagePath": "/art/cu-mock-trial-v4.webp",
+    "contactNames": [
+      "Sienna Fischer"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Mock%20Trial",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "Undergraduates take lawyer and witness roles in simulated criminal or civil cases. The public mission describes coaching from attorneys, public-speaking practice, and opportunities to compete. Ask the club for current audition, participation, and competition arrangements.",
+    "highlights": [
+      "Assuming lawyer or witness roles in case simulations",
+      "Receiving guidance from real attorneys",
+      "Competing in regional and national tournaments"
+    ],
+    "joiningInfo": "Email cumocktrial@colorado.edu for current joining and audition information."
   },
   {
     "id": "alpine-club-at-cu",
@@ -330,11 +485,25 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alpine%20Club%20at%20CU",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alpine%20Club%20at%20CU",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/alpine-club-at-cu-v4.webp"
+    "imagePath": "/art/alpine-club-at-cu-v4.webp",
+    "contactNames": [
+      "Mark Lyons",
+      "Francis Shea"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alpine%20Club%20at%20CU",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "The Alpine Club brings together climbers of all levels to form a supportive community of outdoor athletes. The organization facilitates group trips, clinics, and speakers to help members explore climbing areas near Boulder and beyond. Activities focus on accessible exploration of world-class destinations and local crags.",
+    "highlights": [
+      "Organizing group trips to climbing destinations",
+      "Hosting clinics and speaker events",
+      "Facilitating community outreach and interaction"
+    ],
+    "joiningInfo": "Visit cualpine.squarespace.com for scheduling, information, and memberships."
   },
   {
     "id": "cu-boulder-hillel",
@@ -356,11 +525,22 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Boulder%20Hillel",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Boulder%20Hillel",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/cu-boulder-hillel-v4.webp"
+    "imagePath": "/art/cu-boulder-hillel-v4.webp",
+    "contactNames": [],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Boulder%20Hillel",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "CU Boulder Hillel is a pluralistic center for Jewish student life. Its mission describes Jewish learning, community service, Israel engagement, cohorts, and immersive experiences. The listing welcomes students at different stages of their relationship with Jewish life; its campus-community population figure is not a club membership count.",
+    "highlights": [
+      "Offering Jewish learning and community service opportunities",
+      "Providing Israel engagement programs",
+      "Hosting immersive experiences and cohorts"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "cu-astronomy-club",
@@ -382,11 +562,24 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Astronomy%20Club",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Astronomy%20Club",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/cu-astronomy-club-v4.webp"
+    "imagePath": "/art/cu-astronomy-club-v4.webp",
+    "contactNames": [
+      "Michaela Martinez"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=CU%20Astronomy%20Club",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "The CU Astronomy Club brings together students interested in astronomy and space sciences. Its mission describes faculty seminars, guest speakers, and stargazing trips. It also mentions past research projects and planetarium activities; contact the club to learn which activities are currently offered.",
+    "highlights": [
+      "Astronomy events and guest speakers",
+      "Stargazing field trips",
+      "Graduate and undergraduate connections"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "best-buddies",
@@ -408,11 +601,22 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Best%20Buddies",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Best%20Buddies",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/best-buddies-v4.webp"
+    "imagePath": "/art/best-buddies-v4.webp",
+    "contactNames": [],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Best%20Buddies",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "This campus chapter of Best Buddies focuses on one-to-one friendships with people with intellectual or developmental disabilities. The public mission describes buddy pairs and chapter social events. Contact the officers to learn about current pairing arrangements and activities.",
+    "highlights": [
+      "One-to-one friendships",
+      "Buddy pairs",
+      "Chapter social events"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "buffs-for-reproductive-rights",
@@ -434,11 +638,22 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Buffs%20for%20Reproductive%20Rights",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Buffs%20for%20Reproductive%20Rights",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/buffs-for-reproductive-rights-v4.webp"
+    "imagePath": "/art/buffs-for-reproductive-rights-v4.webp",
+    "contactNames": [],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Buffs%20for%20Reproductive%20Rights",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "Buffs for Reproductive Rights is a Planned Parenthood Generation Action member at the University of Colorado Boulder focused on educating the community about reproductive health and rights. The organization translates awareness into pro-choice activism on campus while serving as a coalition partner for broader reproductive efforts. It advocates for full access to comprehensive healthcare services and medically accurate educational programs.",
+    "highlights": [
+      "Educating the university community",
+      "Pro-choice activism on campus",
+      "Coalition partnership for reproductive rights"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "crochet-and-conversation",
@@ -460,11 +675,22 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Crochet%20and%20Conversation",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Crochet%20and%20Conversation",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/crochet-and-conversation-v4.webp"
+    "imagePath": "/art/crochet-and-conversation-v4.webp",
+    "contactNames": [],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Crochet%20and%20Conversation",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "Crocheters, knitters, and beginners meet to socialize while working on craft projects. Members can bring personal work or take part in club projects. The listing shares a GroupMe invitation and asks students to identify their CU Boulder affiliation when joining that chat.",
+    "highlights": [
+      "Socializing while crafting",
+      "Personal project work",
+      "Club-wide collaborative projects"
+    ],
+    "joiningInfo": "Join the club's GroupMe group using the provided link and ensure your profile sub-caption identifies you as a CU Boulder student."
   },
   {
     "id": "american-sign-language-club",
@@ -486,11 +712,25 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Sign%20Language%20Club",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Sign%20Language%20Club",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/american-sign-language-club-v4.webp"
+    "imagePath": "/art/american-sign-language-club-v4.webp",
+    "contactNames": [
+      "Zach Rub"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Sign%20Language%20Club",
+    "memberCount": null,
+    "listingStatus": "Registration not confirmed by directory",
+    "detailedDescription": "The American Sign Language Club brings students together to learn ASL and Deaf culture through signs, games, and conversations. Its mission welcomes learners at different skill levels and describes involvement with the Boulder Deaf community. Confirm current meetings and participation with the listed contact.",
+    "highlights": [
+      "ASL learning and practice",
+      "Deaf culture",
+      "Games and conversations",
+      "Community involvement"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "badminton-club",
@@ -512,11 +752,22 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Badminton%20Club",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Badminton%20Club",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/badminton-club-v4.webp"
+    "imagePath": "/art/badminton-club-v4.webp",
+    "contactNames": [],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Badminton%20Club",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "The Badminton Club fosters a welcoming community for students passionate about the sport by promoting both recreational and competitive play. It aims to encourage physical activity and build camaraderie among players regardless of skill level. The club focuses on creating an inclusive environment for badminton enthusiasts.",
+    "highlights": [
+      "Recreational and competitive play",
+      "Physical activity promotion",
+      "Camaraderie among all skill levels"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "adobe-creative-club",
@@ -538,11 +789,24 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Adobe%20Creative%20Club",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Adobe%20Creative%20Club",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/adobe-creative-club-v4.webp"
+    "imagePath": "/art/adobe-creative-club-v4.webp",
+    "contactNames": [
+      "Lucy Suja"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Adobe%20Creative%20Club",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "The club focuses on design and learning Adobe software skills. It facilitates knowledge sharing and experience exchange among students across campus. The group aims to connect individuals to improve their technical abilities.",
+    "highlights": [
+      "Learning Adobe software",
+      "Sharing design knowledge",
+      "Connecting with students"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "advancing-indigenous-people-in-stem",
@@ -564,11 +828,25 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Advancing%20Indigenous%20People%20in%20STEM",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Advancing%20Indigenous%20People%20in%20STEM",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/advancing-indigenous-people-in-stem-v4.webp"
+    "imagePath": "/art/advancing-indigenous-people-in-stem-v4.webp",
+    "contactNames": [
+      "Emily Weaver",
+      "Mariah Brown"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Advancing%20Indigenous%20People%20in%20STEM",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "AISES is a national nonprofit that bridges science, technology, and traditional Native values. It provides educational programs for Indigenous people pursuing studies in STEM fields. Membership is open to anyone interested in STEM regardless of tribal affiliation.",
+    "highlights": [
+      "Nurturing community through science and technology",
+      "Providing opportunities for Indigenous STEM studies",
+      "Bridging traditional values with education"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "african-graduate-students-association",
@@ -590,11 +868,24 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=African%20Graduate%20Students%20Association",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=African%20Graduate%20Students%20Association",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/african-graduate-students-association-v4.webp"
+    "imagePath": "/art/african-graduate-students-association-v4.webp",
+    "contactNames": [
+      "Joseph Ikerodah"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=African%20Graduate%20Students%20Association",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "This association creates a support system and community for African graduate students. It offers material and moral assistance to help members pursue their educational goals. The group fosters an environment conducive to academic success.",
+    "highlights": [
+      "Creating a support system for African graduate students",
+      "Providing material support",
+      "Offering moral support for educational goals"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "alliteration-club-creating-connection",
@@ -616,11 +907,22 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alliteration%20Club%20-%20Creating%20Connection",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alliteration%20Club%20-%20Creating%20Connection",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/alliteration-club-creating-connection-v4.webp"
+    "imagePath": "/art/alliteration-club-creating-connection-v4.webp",
+    "contactNames": [],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alliteration%20Club%20-%20Creating%20Connection",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "Alliteration Club serves the University of Colorado Boulder and wider Boulder communities by building connections. It cultivates an environment focused on empathy, leadership, and friendship. Members participate in community service objectives and try new activities together.",
+    "highlights": [
+      "Building connection in local communities",
+      "Cultivating empathy and leadership",
+      "Participating in community service objectives"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "alpha-epsilon-delta",
@@ -642,11 +944,24 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alpha%20Epsilon%20Delta",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alpha%20Epsilon%20Delta",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": "aed@colorado.edu",
-    "imagePath": "/art/alpha-epsilon-delta-v4.webp"
+    "imagePath": "/art/alpha-epsilon-delta-v4.webp",
+    "contactNames": [
+      "Maddie Schmitzer"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alpha%20Epsilon%20Delta",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "Alpha Epsilon Delta is the National Pre-Medical Honor Society dedicated to pre-medical education. It encourages excellence in scholarship and promotes communication between medical and premedical students. The society also benefits health organizations and charities through its resources.",
+    "highlights": [
+      "Encouraging excellence in premedical scholarship",
+      "Promoting communication between students and educators",
+      "Benefiting health organizations and charities"
+    ],
+    "joiningInfo": "Email aed@colorado.edu to sign up as a member and access speaker series and volunteering opportunities."
   },
   {
     "id": "alternative-asset-club",
@@ -668,11 +983,22 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alternative%20Asset%20Club",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alternative%20Asset%20Club",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/alternative-asset-club-v4.webp"
+    "imagePath": "/art/alternative-asset-club-v4.webp",
+    "contactNames": [],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Alternative%20Asset%20Club",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "The Alternative Asset Club educates University of Colorado Boulder students on the value, utility, and careers related to alternative assets. It fosters community by providing access to club events and meetings.",
+    "highlights": [
+      "Educating students on alternative asset careers",
+      "Fostering student community",
+      "Providing access to club events and meetings"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "american-cancer-society",
@@ -694,11 +1020,22 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Cancer%20Society",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Cancer%20Society",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/american-cancer-society-v4.webp"
+    "imagePath": "/art/american-cancer-society-v4.webp",
+    "contactNames": [],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Cancer%20Society",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "This organization empowers students and the community through cancer education, early-detection awareness, and support for patients and families. It combines evidence-based science with service to reduce stigma, promote prevention, and foster healthcare leaders.",
+    "highlights": [
+      "Cancer education and early-detection awareness",
+      "Support for patients and families",
+      "Reducing stigma and promoting prevention"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "american-choral-directors-association-cu-boulder-student-chapter",
@@ -720,11 +1057,22 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Choral%20Directors%20Association%20CU%20Boulder%20Student%20Chapter",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Choral%20Directors%20Association%20CU%20Boulder%20Student%20Chapter",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/american-choral-directors-association-cu-boulder-student-chapter-v4.webp"
+    "imagePath": "/art/american-choral-directors-association-cu-boulder-student-chapter-v4.webp",
+    "contactNames": [],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Choral%20Directors%20Association%20CU%20Boulder%20Student%20Chapter",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "The American Choral Directors Association connects collegiate students with resources to explore choral directing and build professional relationships. Through education, performance, composition, and advocacy, it promotes excellence and lifelong involvement in choral music.",
+    "highlights": [
+      "Exploring choral directing opportunities",
+      "Building professional relationships",
+      "Participating in performance and composition"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "american-institute-of-architecture-students-cu-boulder-chapter",
@@ -746,11 +1094,24 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Institute%20of%20Architecture%20Students%20CU%20Boulder%20Chapter",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Institute%20of%20Architecture%20Students%20CU%20Boulder%20Chapter",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/american-institute-of-architecture-students-cu-boulder-chapter-v4.webp"
+    "imagePath": "/art/american-institute-of-architecture-students-cu-boulder-chapter-v4.webp",
+    "contactNames": [
+      "Miranda Bagnulo"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Institute%20of%20Architecture%20Students%20CU%20Boulder%20Chapter",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "AIAS provides architecture students with resources, activities, and professional development not available through their program. It organizes general meetings, site and firm tours, volunteer opportunities, and fun activities while connecting CU Boulder students with a national base.",
+    "highlights": [
+      "Organizing site and firm tours",
+      "Facilitating volunteer opportunities",
+      "Connecting with national architecture students"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "american-medical-student-association",
@@ -772,11 +1133,25 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Medical%20Student%20Association",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Medical%20Student%20Association",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/american-medical-student-association-v4.webp"
+    "imagePath": "/art/american-medical-student-association-v4.webp",
+    "contactNames": [
+      "Nate Mullenix",
+      "Hutton Smith"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Medical%20Student%20Association",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "This pre-health club invites medical professionals to teach members about various healthcare careers. It breaks down med school applications, tests, classes, and research opportunities to support students interested in healthcare careers.",
+    "highlights": [
+      "Learning from physicians and medical professionals",
+      "Breaking down med school applications",
+      "Discussing recommended classes and research"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "american-planning-association-for-students",
@@ -798,11 +1173,25 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Planning%20Association%20for%20Students",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Planning%20Association%20for%20Students",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/american-planning-association-for-students-v4.webp"
+    "imagePath": "/art/american-planning-association-for-students-v4.webp",
+    "contactNames": [
+      "Tyler Tigerino"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Planning%20Association%20for%20Students",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "The APAS connects CU Boulder students with the planning profession through networking, mentorship, and professional development. As an APA-affiliated chapter, it provides career resources and guidance from faculty and senior students. The club facilitates engagement with community-relevant issues.",
+    "highlights": [
+      "Networking opportunities",
+      "Mentorship programs",
+      "Career resources",
+      "Community issue engagement"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "anthropology-club",
@@ -824,11 +1213,26 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Anthropology%20Club",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Anthropology%20Club",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/anthropology-club-v4.webp"
+    "imagePath": "/art/anthropology-club-v4.webp",
+    "contactNames": [
+      "Maggie Watson",
+      "Adia Malekzadeh"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=Anthropology%20Club",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "The Anthropology Club builds a community for students to explore anthropology outside the classroom. The listing describes guest speakers, social gatherings, and discussion, with email and GroupMe updates. Contact the officers to confirm the current meeting schedule.",
+    "highlights": [
+      "Anthropology discussions",
+      "Guest speakers",
+      "Social gatherings",
+      "Email and GroupMe updates"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "4-13-club",
@@ -850,11 +1254,23 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=4%3A13%20Club",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=4%3A13%20Club",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/4-13-club-v4.webp"
+    "imagePath": "/art/4-13-club-v4.webp",
+    "contactNames": [],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=4%3A13%20Club",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "The 4:13 Club describes itself as a Christian fellowship for students seeking community and personal growth. Its public mission emphasizes open religious exploration and welcoming people across races, genders, nationalities, and religious backgrounds. Contact the officers for current activities and joining details.",
+    "highlights": [
+      "Fellowship activities",
+      "Honest spiritual growth",
+      "Inclusive community",
+      "Open exploration of religion"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   },
   {
     "id": "american-society-of-civil-engineers",
@@ -876,11 +1292,25 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Society%20of%20Civil%20Engineers",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Society%20of%20Civil%20Engineers",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": "asce@colorado.edu",
-    "imagePath": "/art/american-society-of-civil-engineers-v4.webp"
+    "imagePath": "/art/american-society-of-civil-engineers-v4.webp",
+    "contactNames": [
+      "Graeme Schnarre"
+    ],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Society%20of%20Civil%20Engineers",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "ASCE supports civil engineering students and related majors through professional development. The society hosts competition teams including concrete canoe, sustainable solutions, timber strong, Construction Institute, and surveying. All majors are eligible to participate.",
+    "highlights": [
+      "Concrete canoe team",
+      "Sustainable solutions team",
+      "Timber strong team",
+      "Surveying competition team"
+    ],
+    "joiningInfo": "Contact asce@colorado.edu for information relayed over email."
   },
   {
     "id": "american-society-of-mechanical-engineers",
@@ -902,10 +1332,22 @@
     "commitmentLevel": null,
     "officialUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Society%20of%20Mechanical%20Engineers",
     "sourceUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Society%20of%20Mechanical%20Engineers",
-    "lastVerifiedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-30",
     "isVerified": true,
     "meetingDetails": null,
     "contactEmail": null,
-    "imagePath": "/art/american-society-of-mechanical-engineers-v4.webp"
+    "imagePath": "/art/american-society-of-mechanical-engineers-v4.webp",
+    "contactNames": [],
+    "contactUrl": "https://buffconnect.colorado.edu/club_signup?group_type=25437&search=American%20Society%20of%20Mechanical%20Engineers",
+    "memberCount": null,
+    "listingStatus": "Public directory listing",
+    "detailedDescription": "The ASME fosters engagement and connection among mechanical engineering students, professors, and industry members. It serves as a professional network for those interested in the field.",
+    "highlights": [
+      "Student engagement",
+      "Professor connections",
+      "Industry networking",
+      "Mechanical engineering focus"
+    ],
+    "joiningInfo": "Open the official listing and use “Email group officers” to ask about joining and current activities. BuffConnect may require sign-in."
   }
 ]

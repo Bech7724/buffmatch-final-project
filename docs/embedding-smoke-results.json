@@ -1,0 +1,17 @@
+{
+  "syntheticInputs": true,
+  "endpoint": "9002 /v2/embed",
+  "observedDate": "2026-11-30",
+  "results": [
+    {
+      "inputType": "document",
+      "status": 200,
+      "dimensions": 2048
+    },
+    {
+      "inputType": "query",
+      "status": 200,
+      "dimensions": 2048
+    }
+  ]
+}

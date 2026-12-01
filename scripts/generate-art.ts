@@ -1,58 +1,108 @@
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import sharp from 'sharp';
-import path from 'node:path';
-import { validateCatalog } from '../lib/catalog';
-import { decodeGeneratedPng } from '../lib/image';
-import type { Club } from '../lib/ranking';
-import { artPrompt, IMAGE_SIZE, PROMPT_VERSION } from './art-prompts';
+import { access, mkdir, readFile, writeFile } from "node:fs/promises";
+import path from "node:path";
+import sharp from "sharp";
+import { createHash } from "node:crypto";
+import { validateCatalog } from "../lib/catalog";
+import { decodeGeneratedPng } from "../lib/image";
+import { artPrompt, IMAGE_SIZE, PROMPT_VERSION } from "./art-prompts";
 
-// Run manually: one club (--club=<id>) or every club still missing art (--all), one request at a time.
-// Never put student text in art prompts. Existing files are never overwritten.
-async function generate(club: Club, key: string, overwrite: boolean): Promise<string> {
-  const prompt = artPrompt(club);
-  const base = process.env.CLASS_IMAGE_BASE_URL || 'http://dobolyi.com:9006/v1';
-  const response = await fetch(`${base.replace(/\/$/, '')}/images/generations`, {
-    method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${key}` },
-    body: JSON.stringify({ model: 'black-forest-labs/FLUX.2-klein-4B', prompt, n: 1, size: IMAGE_SIZE, response_format: 'b64_json' }), signal: AbortSignal.timeout(90000)
-  });
-  if (!response.ok) throw new Error(`Image provider returned HTTP ${response.status}`);
-  const png = decodeGeneratedPng(await response.json());
-  const outDir = path.join(process.cwd(), 'public', 'art');
-  await mkdir(outDir, { recursive: true });
-  // The server returns uncompressed PNGs (~1.2 MB). WebP at quality 85 is ~20 KB with no visible difference.
-  const webp = await sharp(png).webp({ quality: 85 }).toBuffer();
-  const file = `${club.id}-${PROMPT_VERSION}.webp`;
-  // --all never overwrites; --club=<id> is an explicit redo of one image, so it may replace that file.
-  await writeFile(path.join(outDir, file), webp, { flag: overwrite ? 'w' : 'wx' });
-  return `/art/${file}`;
-}
-
+// Course 9006 only; public subjects, never student text. --all resumes; --club explicitly regenerates one.
 async function main() {
-  const all = process.argv.includes('--all');
-  const id = process.argv.find(arg => arg.startsWith('--club='))?.slice('--club='.length);
-  if (!all && (!id || !/^[a-z0-9-]+$/.test(id))) throw new Error('Usage: npm run generate:art -- --club=verified-club-id   or   npm run generate:art -- --all');
-  const key = process.env.CLASS_API_KEY;
-  if (!key) throw new Error('CLASS_API_KEY is missing; configure gitignored .env.local');
-  const catalogPath = path.join(process.cwd(), 'data', 'clubs.json');
-  const clubs = validateCatalog(JSON.parse(await readFile(catalogPath, 'utf8')));
-  const current = (club: Club) => club.imagePath === `/art/${club.id}-${PROMPT_VERSION}.webp`;
-  const targets = all ? clubs.filter(club => !current(club)) : clubs.filter(club => club.id === id);
-  if (!targets.length) { console.log(all ? `Every club already has a ${PROMPT_VERSION} illustration.` : 'Unknown verified club ID'); if (!all) process.exitCode = 1; return; }
-  let saved = 0; const failed: string[] = [];
-  for (const [i, club] of targets.entries()) {
-    const started = Date.now();
+  const all = process.argv.includes("--all");
+  const id = process.argv.find((arg) => arg.startsWith("--club="))?.slice(7);
+  if (!all && (!id || !/^[a-z0-9-]+$/.test(id)))
+    throw new Error(
+      "Usage: npm run generate:art -- --all OR --club=verified-club-id",
+    );
+  const catalogPath = path.join(process.cwd(), "data", "clubs.json");
+  const load = async () =>
+    validateCatalog(JSON.parse(await readFile(catalogPath, "utf8")));
+  const clubs = (await load()).filter((club) => all || club.id === id);
+  if (!clubs.length) throw new Error("Unknown verified club ID");
+  const key = process.env.CLASS_IMAGE_API_KEY || process.env.CLASS_API_KEY;
+  const base = process.env.CLASS_IMAGE_BASE_URL || "http://dobolyi.com:9006/v1";
+  const model = "black-forest-labs/FLUX.2-klein-4B";
+  const outDir = path.join(process.cwd(), "public", "art");
+  await mkdir(outDir, { recursive: true });
+  let failures = 0;
+  for (const club of clubs) {
+    const filename = `${club.id}-${PROMPT_VERSION}.webp`,
+      file = path.join(outDir, filename);
+    let cached = false;
     try {
-      club.imagePath = await generate(club, key, !all);
-      // Save after each image so an interrupted run keeps its progress.
-      await writeFile(catalogPath, JSON.stringify(clubs, null, 2) + '\n', 'utf8');
-      saved++;
-      console.log(`[${i + 1}/${targets.length}] saved ${club.id} (${((Date.now() - started) / 1000).toFixed(1)}s)`);
+      await access(file);
+      cached = true;
+    } catch {
+      /* Generate missing art. */
+    }
+    try {
+      if (!all || !cached) {
+        if (!key)
+          throw new Error(
+            "Configure CLASS_IMAGE_API_KEY in gitignored .env.local",
+          );
+        const prompt = artPrompt(club);
+        const response = await fetch(
+          `${base.replace(/\/$/, "")}/images/generations`,
+          {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Authorization: `Bearer ${key}`,
+            },
+            body: JSON.stringify({
+              model,
+              prompt,
+              n: 1,
+              size: IMAGE_SIZE,
+              response_format: "b64_json",
+            }),
+            signal: AbortSignal.timeout(120000),
+          },
+        );
+        if (!response.ok)
+          throw new Error(`Image provider HTTP ${response.status}`);
+        const bytes = await sharp(decodeGeneratedPng(await response.json()))
+          .webp({ quality: 85 })
+          .toBuffer();
+        await writeFile(file, bytes);
+        await writeFile(
+          path.join(outDir, `${club.id}-${PROMPT_VERSION}.json`),
+          JSON.stringify(
+            {
+              clubId: club.id,
+              model,
+              endpoint: `${base.replace(/\/$/, "")}/images/generations`,
+              promptVersion: PROMPT_VERSION,
+              prompt,
+              generatedAt: new Date().toISOString(),
+              sha256: createHash("sha256").update(bytes).digest("hex"),
+            },
+            null,
+            2,
+          ) + "\n",
+        );
+        console.log(`Generated ${club.id}`);
+      } else console.log(`Cached ${club.id}`);
+      // Re-read so an art operation does not overwrite concurrent source enrichment.
+      const current = await load();
+      current.find((c) => c.id === club.id)!.imagePath = `/art/${filename}`;
+      await writeFile(catalogPath, JSON.stringify(current, null, 2) + "\n");
     } catch (error) {
-      failed.push(club.id);
-      console.log(`[${i + 1}/${targets.length}] FAILED ${club.id}: ${error instanceof Error ? error.message : 'unknown error'}`);
+      failures++;
+      console.error(
+        `${club.id}: ${error instanceof Error ? error.message : "image generation failed"}`,
+      );
     }
   }
-  console.log(`Done: ${saved} saved, ${failed.length} failed${failed.length ? ` (${failed.join(', ')})` : ''}. Review the images in public/art before committing.`);
-  if (failed.length) process.exitCode = 1;
+  if (failures) process.exitCode = 1;
+  console.log(
+    `${clubs.length - failures}/${clubs.length} illustrations ready. Review before release.`,
+  );
 }
-main().catch(error => { console.error(error instanceof Error ? error.message : 'Image generation failed'); process.exitCode = 1; });
+main().catch((error) => {
+  console.error(
+    error instanceof Error ? error.message : "Image generation failed",
+  );
+  process.exitCode = 1;
+});

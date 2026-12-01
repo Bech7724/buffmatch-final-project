@@ -1,0 +1,11 @@
+{
+  "clubId": "buffs-for-reproductive-rights",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "endpoint": "http://dobolyi.com:9006/v1/images/generations",
+  "promptVersion": "v4",
+  "prompt": "Minimal flat illustration made of simple geometric shapes, limited palette of warm cream, deep forest green, mustard gold and soft terracotta, subtle paper grain texture, wide horizontal composition, the subject large and centered in the middle and lower part of the frame, every object resting naturally on a surface with realistic gravity and physical placement, nothing floating or hanging in mid-air, clean confident edges, calm and modern. Purely pictorial and completely wordless, no lettering anywhere, no people. Subject: an abstract composition of overlapping protective circles and a single raised megaphone, calm and dignified.",
+  "sourceCommit": "2d68dd05ae44a2ea5eb6053f57985231763d6bba",
+  "generationDateReported": "2026-11-30",
+  "provenance": "Imported existing course-generated artwork; original exact generation timestamp not recorded.",
+  "sha256": "9c27a61f789ea7e7ca1e70af4e88db1b2d5ed8cc9b91e70a9ef922d9a77c8b9e"
+}

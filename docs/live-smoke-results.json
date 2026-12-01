@@ -1,0 +1,145 @@
+{
+  "observedAt": "2026-11-30T23:50:45.686Z",
+  "syntheticInputs": true,
+  "results": [
+    {
+      "case": "quiz-written-climbing",
+      "status": 200,
+      "elapsedMs": 1970,
+      "mode": "live",
+      "message": "Potential matches first, followed by permissible alternatives.",
+      "matches": [
+        {
+          "id": "alpine-club-at-cu",
+          "whyItFits": "Matches interests in Outdoors and Climbing. Offers Outdoor Trips and Clinics, aligning with your goal to Explore and try rock climbing.",
+          "kind": "match"
+        },
+        {
+          "id": "badminton-club",
+          "whyItFits": "Similar option: shares the Recreation, Fitness, & Wellness category with a result above. Builds a welcoming badminton community through recreational and competitive play for students of different skill levels.",
+          "kind": "similar"
+        },
+        {
+          "id": "cu-farm-garden-club",
+          "whyItFits": "Similar option: has a related outdoor exploration / service and advocacy theme with a result above. Manages community gardens, teaches permaculture and organic growing, and organizes local farm volunteering; produce is donated to students and community members.",
+          "kind": "similar"
+        },
+        {
+          "id": "circle-k-international",
+          "whyItFits": "Similar option: has a related service and advocacy theme with a result above. A collegiate service organization that supports community service, leadership development, and volunteer projects with local and student organizations.",
+          "kind": "similar"
+        },
+        {
+          "id": "cu-boulder-swing-dance",
+          "whyItFits": "Similar option: has a related movement and recreation theme with a result above. Brings students together around swing dancing through lessons, practice sessions, and open dances.",
+          "kind": "similar"
+        }
+      ],
+      "followUp": "Are you looking for indoor climbing gyms or outdoor bouldering/wall climbing specifically?"
+    },
+    {
+      "case": "finder-two-interests",
+      "status": 200,
+      "elapsedMs": 897,
+      "mode": "live",
+      "message": "Potential matches first, followed by permissible alternatives.",
+      "matches": [
+        {
+          "id": "ai-development-club",
+          "whyItFits": "Focuses on AI development and competitions, directly aligning with your interest in technology.",
+          "kind": "match"
+        },
+        {
+          "id": "american-choral-directors-association-cu-boulder-student-chapter",
+          "whyItFits": "Centers on choral music and conducting, matching your interest in music through performance and professional opportunities.",
+          "kind": "match"
+        },
+        {
+          "id": "american-society-of-civil-engineers",
+          "whyItFits": "Similar option: shares the Engineering & Technology category with a result above. Offers civil engineering professional development and competition teams in concrete canoe, sustainable solutions, timber, construction, and surveying.",
+          "kind": "similar"
+        },
+        {
+          "id": "adobe-creative-club",
+          "whyItFits": "Similar option: shares the Art, Music & Production category with a result above. Brings students together to learn Adobe design software and share creative skills.",
+          "kind": "similar"
+        },
+        {
+          "id": "cu-ceramics-club",
+          "whyItFits": "Similar option: shares the Art, Music & Production category with a result above. Facilitates ceramics-related programming and community-building for CU Boulder students.",
+          "kind": "similar"
+        }
+      ],
+      "followUp": "Are you more interested in the technical side of music (like audio engineering) or traditional musical performance?"
+    },
+    {
+      "case": "finder-follow-up",
+      "status": 200,
+      "elapsedMs": 840,
+      "mode": "live",
+      "message": "Potential matches first, followed by permissible alternatives.",
+      "matches": [
+        {
+          "id": "circle-k-international",
+          "whyItFits": "A collegiate service organization focused on community service, leadership development, and volunteer projects.",
+          "kind": "match"
+        },
+        {
+          "id": "alliteration-club-creating-connection",
+          "whyItFits": "Fosters friendship and leadership through community connections and service activities.",
+          "kind": "match"
+        },
+        {
+          "id": "cu-boulder-hillel",
+          "whyItFits": "Offers Jewish community engagement including learning and service opportunities for students.",
+          "kind": "match"
+        },
+        {
+          "id": "american-cancer-society",
+          "whyItFits": "Similar option: shares the Community Service & Engagement category with a result above. Engages students in cancer education, early-detection awareness, and compassionate support for patients and families.",
+          "kind": "similar"
+        },
+        {
+          "id": "best-buddies",
+          "whyItFits": "Similar option: shares the Social Community category with a result above. Builds one-on-one friendships with people with intellectual or developmental disabilities and holds chapter events.",
+          "kind": "similar"
+        }
+      ],
+      "followUp": null
+    },
+    {
+      "case": "unavailable-interest",
+      "status": 200,
+      "elapsedMs": 216,
+      "mode": "baseline",
+      "message": "No direct matches in the current suggestions. Here are other clubs to explore; these are not exact fits.",
+      "matches": [
+        {
+          "id": "cu-ceramics-club",
+          "whyItFits": "Explore another interest: this is not a direct match to your request. Facilitates ceramics-related programming and community-building for CU Boulder students.",
+          "kind": "explore"
+        },
+        {
+          "id": "boulder-venture-club",
+          "whyItFits": "Explore another interest: this is not a direct match to your request. Connects students with startups and venture capital through speakers, investment competitions, club meetings, and a student-run venture fund.",
+          "kind": "explore"
+        },
+        {
+          "id": "circle-k-international",
+          "whyItFits": "Explore another interest: this is not a direct match to your request. A collegiate service organization that supports community service, leadership development, and volunteer projects with local and student organizations.",
+          "kind": "explore"
+        },
+        {
+          "id": "african-student-association",
+          "whyItFits": "Explore another interest: this is not a direct match to your request. Promotes Pan-Africanism and builds community among African and Black-identifying students at CU Boulder.",
+          "kind": "explore"
+        },
+        {
+          "id": "cu-boulder-swing-dance",
+          "whyItFits": "Explore another interest: this is not a direct match to your request. Brings students together around swing dancing through lessons, practice sessions, and open dances.",
+          "kind": "explore"
+        }
+      ]
+    }
+  ]
+}
