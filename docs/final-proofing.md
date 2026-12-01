@@ -16,8 +16,8 @@ A separate review compared all 35 short/expanded descriptions and activity highl
 
 Names, links and contacts are catalog data. Generated recommendation explanations are separately constrained and screened, but the risk guard cannot prove complete semantic grounding. Illustrations are labeled AI representations, not photographs or official club artwork.
 
-[Testing](testing.md) distinguishes 53 automated tests, 800 historical HTTP scenario executions, actual live/fallback modes and browser observations. It does not describe those scenarios as 800 manual sessions or an independent user study. [Endpoint findings](endpoint-findings.md) records observed runtime model IDs; exact underlying coding-agent models remain unrecorded.
+[Testing](testing.md) distinguishes 53 automated tests, 800 historical HTTP scenario executions, actual live/fallback modes and browser observations. It does not describe those scenarios as 800 manual sessions or an independent user study. [Endpoint findings](endpoint-findings.md) records observed runtime model IDs; Adam now reports Claude Opus 5.5 for his work in the handoff; other exact underlying coding-agent models remain unrecorded.
 
 ## Handoff limits
 
-The [assignment checklist](rubric-checklist.md) identifies what needs team confirmation: instructor repository access, approval/originality records, any borrowed design references, exact coding-agent models, rehearsal, Canvas submission and individual peer evaluations. Prepared artifacts do not establish those actions.
+The team confirmed proposal approval and instructor repository access on December 1, 2026. The [assignment checklist](rubric-checklist.md) retains any borrowed design references, exact coding-agent models, rehearsal, Canvas submission and individual peer evaluations as remaining items. Canvas upload is pending.

@@ -56,4 +56,4 @@ The regression suite has 53 tests. Recorded production evidence contains four 20
 | [Assignment checklist](docs/rubric-checklist.md) | Requirement coverage and outstanding confirmations                 |
 | [Team handoff](docs/group-handoff.md)            | Contributions, presentation and submission steps                   |
 
-[Open the final presentation](https://docs.google.com/presentation/d/1vXTV-QIy4jo37wlXI6zsFUt66gspwBfwjCPHFOqO5nY/edit). Export it as PDF/PPTX for submission. Instructor access to this private repository and Canvas submission must be confirmed by the team.
+[Open the final presentation](https://docs.google.com/presentation/d/1vXTV-QIy4jo37wlXI6zsFUt66gspwBfwjCPHFOqO5nY/edit). Export it as PDF/PPTX for submission. The team confirmed proposal approval and instructor access to this private repository on December 1, 2026. Canvas upload is pending.
