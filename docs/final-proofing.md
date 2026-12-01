@@ -20,4 +20,4 @@ Names, links and contacts are catalog data. Generated recommendation explanation
 
 ## Handoff limits
 
-The [assignment checklist](rubric-checklist.md) identifies what needs team confirmation: instructor repository access, approval/originality records, any borrowed design references, exact coding-agent models, rehearsal, Canvas submission and individual peer evaluations. Prepared artifacts do not establish those actions.
+The team confirmed proposal approval and instructor repository access on December 1, 2026. The [assignment checklist](rubric-checklist.md) retains any borrowed design references, exact coding-agent models, rehearsal, Canvas submission and individual peer evaluations as remaining items. Canvas upload is pending.

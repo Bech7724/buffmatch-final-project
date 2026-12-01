@@ -18,8 +18,8 @@ Reported coding tools: **Claude, Codex and Hermes**, alongside course services. 
 
 ## Submission steps
 
-1. Confirm the instructor (`david.dobolyi@colorado.edu`) can access the private [GitHub repository](https://github.com/Bech7724/buffmatch-final-project). The current review account has write access but cannot verify instructor access.
-2. Resolve the confirmations in the [assignment checklist](rubric-checklist.md), including proposal approval, original development and any borrowed design references. Keep actual approval/feedback records; do not fabricate them.
+1. Proposal approval and instructor access to the private [GitHub repository](https://github.com/Bech7724/buffmatch-final-project) were confirmed by the team on December 1, 2026. Retain the approval/feedback records.
+2. Review the remaining items in the [assignment checklist](rubric-checklist.md), including exact coding-agent models and any borrowed design references.
 3. Run the [documented checks](testing.md), then export merged main without secrets, dependencies or build output:
 
    ```bash
