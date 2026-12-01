@@ -1,46 +1,34 @@
-# BuffMatch group handoff — December 1, 2026
+# Team handoff
 
-## Current app
+Presentation: **Friday, December 4, 2026 — Group A**. The [11-slide native deck](https://docs.google.com/presentation/d/1vXTV-QIy4jo37wlXI6zsFUt66gspwBfwjCPHFOqO5nY/edit) includes app screenshots, sources, runtime models, testing, contributions, limits and an approximately 11-minute talk track. Export the final version as PDF or PPTX for Canvas.
 
-Run `npm ci` then `npm run dev`. Without credentials, browse, quiz, saved clubs and baseline Finder work. The catalog has 35 public listings, expanded descriptions, contact paths, listing caveats and reviewed text-free illustrations generated using class 9006.
+## Team-reported contributions
 
-The quiz accepts multiple options in each selection section. Quiz completion and chat use the same server-side Finder, including the optional written response. When at least five eligible records remain after exclusions, results show five clubs with potential matches, similar clubs and unrelated exploration clearly distinguished. Retaking or starting a new Finder conversation resets preferences and cancels pending results; saved clubs stay saved. My interests includes the written-answer editor. Browse filters and detail pages have refreshable URLs; comparison and hide/restore controls support narrowing a shortlist.
+| Member            | Contribution                                                            |
+| ----------------- | ----------------------------------------------------------------------- |
+| Jaxon Riley Combs | Idea creation, slide design and finalization, and most app fine-tuning. |
+| Ben Chavez        | Initial app draft and GitHub organization.                              |
+| Seamus Podwoski   | Idea design and the initial slide draft.                                |
+| Jameson Davis     | Idea creation and some app fine-tuning.                                 |
+| Adam Birhane      | Ideas and team encouragement.                                           |
 
-Real 9001 text generation, 9002 embeddings and 9006 illustrations were observed on November 30. Sanitized fictional-input smoke results are committed under docs. Credentials stay in ignored `.env.local`; every teammate supplies their own authorized local configuration.
+Here, app fine-tuning means application refinements; no model-training claim is made. These roles are the team's account, not an inference from agent commits.
 
-The repository already exists at https://github.com/Bech7724/buffmatch-final-project and is private. Confirm the instructor can open it. Do not present browser access by one account as evidence of instructor access.
+Reported coding tools: **Claude, Codex and Hermes**, alongside course services. Exact underlying coding-agent model versions were not recorded. Recover them from actual session records if possible; do not substitute the app's runtime model IDs. [Runtime models](endpoint-findings.md) are recorded separately.
 
-## Facts and limitations
+## Submission steps
 
-Twenty clubs expose named contacts in public directory rows; six expose a mission email. Every card/detail links to its official listing, whose officer-message function may require university sign-in. No public member counts were established. Two listings show a registration caveat. No current schedules or commitment levels are inferred from editorial tags.
+1. Confirm the instructor (`david.dobolyi@colorado.edu`) can access the private [GitHub repository](https://github.com/Bech7724/buffmatch-final-project). The current review account has write access but cannot verify instructor access.
+2. Resolve the confirmations in the [assignment checklist](rubric-checklist.md), including proposal approval, original development and any borrowed design references. Keep actual approval/feedback records; do not fabricate them.
+3. Run the [documented checks](testing.md), then export merged main without secrets, dependencies or build output:
 
-All art is illustrative rather than actual event photography. The set was reviewed for subject relevance and absence of lettering. The app labels generated art and handles broken image loads.
+   ```bash
+   git archive --format=zip --prefix=buffmatch/ --output=../BuffMatch-final-source.zip main
+   ```
 
-## Presentation and team-reported contributions
+   Extract into a fresh folder and repeat install/checks there. The archive is a runnable source snapshot; the repository link preserves development history.
 
-The [native Google Slides deck](https://docs.google.com/presentation/d/1vXTV-QIy4jo37wlXI6zsFUt66gspwBfwjCPHFOqO5nY/edit) has 11 slides with actual app screenshots, sources, test evidence and an approximately 11-minute talk track. Presentation date: Friday, December 4, 2026. A PDF export is available in the final handoff package.
+4. Submit the repository link, tested source ZIP/TGZ and final deck export on Canvas. Rehearse for 10–12 minutes, plus 3 minutes Q&A in person; online students submit an MP4 instead.
+5. Each member submits their own peer evaluation. If non-course APIs are added, provide their testing credentials only through Canvas. The current app uses course generation services.
 
-Team-reported contributions:
-
-- **Jaxon Riley Combs:** idea creation, slide design and finalization, and most app fine-tuning.
-- **Ben Chavez:** initial app draft and GitHub organization.
-- **Seamus Podwoski:** idea design and the initial slide draft.
-- **Jameson Davis:** idea creation and some app fine-tuning.
-- **Adam Birhane:** ideas and team encouragement.
-
-Reported coding tools are Claude, Codex and Hermes, alongside class services. Exact underlying coding-agent model versions were not recorded and remain disclosed as unknown. App runtime models are verified in README and endpoint-findings.md.
-
-## Remaining submission steps
-
-- Confirm instructor access to the private repository.
-- Review the app together and record actual usability feedback.
-- Submit the final tested source ZIP/TGZ with the repository link; exclude credentials, node_modules and build output. See testing.md for clean-export evidence.
-- Rehearse the completed deck for the 10–12 minute presentation. In-person groups add 3 minutes Q&A; online groups provide MP4.
-- Confirm exact coding-agent model versions if recoverable. The deck already covers the app stack, sources, iterations, tests, contributions and limitations.
-- Have each member submit their own peer evaluation. Submit non-course testing keys only through Canvas if applicable.
-
-No team member’s work should be inferred from this agent’s commits. This app review does not independently establish instructor approval timing or originality. The obsolete brainstorming/agent prompt was removed from the repository root; earlier versions remain in Git history. Keep the submitted proposal and instructor feedback with the group’s course records.
-
-## Recorded development evidence
-
-The repository retains the November 30 Finder fixes for candidate labeling, saved-preference attribution, AI/pottery retrieval, conversational context and empty reasoning output. The v4 illustration update, pictorial prompts, compact WebP assets and regression tests are preserved on main. Repository history is development evidence; the latest team-reported human responsibilities appear above.
+A prepared artifact does not establish submission. [User guide](user-guide.md), [sources](data-sources.md) and [test evidence](testing.md) support the handoff.
