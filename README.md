@@ -24,6 +24,10 @@ Open `http://localhost:3000`. Browsing, a five-club baseline board, favorites an
 - Club details have shareable `/clubs/<id>` URLs. Browser Back and refresh preserve the current view and browse filters. A personalized reason stays with an opened result for the current browser session.
 - Thirty-five listings have text-free AI illustrations, expanded descriptions, activities, source dates, contact paths and registration caveats. Twenty have named public contacts; six publish a contact email. Public member counts were not established, so the UI explicitly says they are not published.
 
+## Visual identity
+
+The interface uses CU Gold (`#CFB87C`), black and neutral grays, with Accessible CU Gold (`#8D7334`) for text on light surfaces. Arial/Helvetica system fonts keep the interface readable without an external font download. Colors follow [CU Boulder’s visual identity guidance](https://www.colorado.edu/imc/cu-boulder-brand/visual-identity). Generated illustrations retain their original subject colors and provenance. BuffMatch remains a student project, not an official university service.
+
 ## Class services
 
 Copy `.env.example` to the gitignored `.env.local`. Configure the course credentials in your own environment. Separate `CLASS_CHAT_API_KEY`, `CLASS_EMBED_API_KEY` and `CLASS_IMAGE_API_KEY` are supported; `CLASS_API_KEY` remains a fallback for compatible shared-key configurations. Keys are server-side only and must never be committed.
@@ -64,7 +68,7 @@ npm run generate:art -- --all
 npm run generate:art -- --club=alpine-club-at-cu
 ```
 
-The generator uses class 9006 sequentially. `--all` reuses cached files and fills missing assets; `--club=<id>` explicitly regenerates one image. The current reviewed set is `public/art/*-v4.webp`, incorporating the newer main-branch artwork. All 35 images total about 0.56 MB instead of retaining duplicate PNG versions. `scripts/art-prompts.ts` holds wordless pictorial subjects. Adjacent JSON files preserve the exact prompt, model, endpoint, asset hash and provenance. Imported assets identify their source commit and reported generation date; exact original generation times are not invented. New generation records its actual timestamp.
+The generator uses class 9006 sequentially. `--all` reuses cached files and fills missing assets; `--club=<id>` explicitly regenerates one image. The current reviewed set is `public/art/*-v4.webp`, with per-image provenance. All 35 images total about 0.56 MB instead of retaining duplicate PNG versions. `scripts/art-prompts.ts` holds wordless pictorial subjects. Adjacent JSON files preserve the exact prompt, model, endpoint, asset hash and provenance. Imported assets identify their source commit and reported generation date; exact original generation times are not invented. New generation records its actual timestamp.
 
 Images illustrate activities and are not photographs or official club artwork. They contain no lettering or logos. The UI labels generated art and falls back gracefully if an asset fails to load. No student text is used in image prompts.
 
@@ -80,4 +84,4 @@ The Next.js/React/TypeScript stack provides control over responsive cards, clien
 
 ## Course handoff
 
-The GitHub repository exists at https://github.com/Bech7724/buffmatch-final-project and is private. Instructor access must be confirmed by the team. Final slides, presentation, the compressed source submission and each member's peer evaluation are separate deliverables. The final source export must be retested without credentials. Actual human contributions and coding-agent/model usage must be recorded by the team, not inferred from commit names. See `docs/group-handoff.md`, `docs/architecture.md`, `docs/data-sources.md` and `docs/testing.md`.
+The GitHub repository exists at https://github.com/Bech7724/buffmatch-final-project and is private. Instructor access must be confirmed by the team. Final slides, presentation, the compressed source submission and each member's peer evaluation are separate deliverables. The source-only archive of merged commit `4b746e5` passed a fresh install, all 53 tests, type checking, production build, baseline evaluation and dependency audit on December 1, 2026, without credentials. Later source changes require the same checks before submission. The updated [native presentation](https://docs.google.com/presentation/d/1vXTV-QIy4jo37wlXI6zsFUt66gspwBfwjCPHFOqO5nY/edit) contains 11 slides, actual app screenshots, sources and an approximately 11-minute talk track for December 4, 2026. Team-reported contributions: Jaxon developed the idea, designed/finalized the slides and handled most app fine-tuning; Ben built the initial app draft and organized GitHub; Seamus helped with idea design and drafted the initial slides; Jameson helped develop the idea and contributed some app fine-tuning; Adam contributed ideas and team encouragement. Reported coding tools are Claude, Codex and Hermes; their exact underlying model versions were not recorded. Runtime model IDs are verified above. See `docs/group-handoff.md`, `docs/architecture.md`, `docs/data-sources.md` and `docs/testing.md`.

@@ -4,7 +4,7 @@ Latest verification: December 1, 2026. The earlier November 30 evidence is retai
 
 ## Additional production stress pass
 
-Three passes of 200 named HTTP scenarios completed: initially 187/200, then 200/200 and 200/200 after fixes. See [the scenario breakdown and browser findings](stress-testing.md) and the three sanitized result files for exact coverage. This adds numeric-name, negation-scope, experience/preference, changed-mind, quiz-refinement and mobile-menu fixes.
+Four passes of 200 named HTTP scenarios completed: initially 187/200, followed by three clean 200/200 reruns after fixes. See [the scenario breakdown and browser findings](stress-testing.md) and the four sanitized result files for exact coverage. This adds numeric-name, negation-scope, experience/preference, changed-mind, quiz-refinement and mobile-menu fixes.
 
 ## Reproduce
 
@@ -32,7 +32,7 @@ npm run evaluate:live
 
 ## Clean export verification
 
-A source-only ZIP of commit `2a4ff25` was extracted into a fresh directory with no `.env.local`, `node_modules` or build output. `npm ci`, all 49 tests, typecheck, production build, the 12-profile baseline evaluation and the high-severity dependency audit passed there. Later documentation-only handoff notes do not change the tested runtime code. The final archive excludes credentials, build output, superseded PNGs and the duplicate art component.
+A source-only ZIP of merged main commit `4b746e5` was extracted into a fresh directory on December 1, 2026 with no `.env.local`, `node_modules` or build output. `npm ci`, all 53 tests, typecheck, production build, the 12-profile baseline evaluation and the high-severity dependency audit passed there. The final archive excludes credentials and generated build output. Any later source changes require repeating the checks before submission.
 
 ## Production browser checks
 
@@ -64,7 +64,7 @@ A source-only ZIP of commit `2a4ff25` was extracted into a fresh directory with 
 | Baseline misses printed “false” while CI still exited successfully                     | Nonzero evaluator exit on any failed expected result                                                 | Synthetic failing-profile regression                         |
 | Stale docs said images/live APIs were untested                                         | Replaced contradictory status text; removed obsolete root brainstorming prompt                       | Current README/docs; history retained in Git                 |
 
-Adam Birhane documented the November 30 live Finder tests that exposed shortlist wording, saved-choice attribution, short-query/context and hidden-reasoning-output failures. His main-branch fixes and regression tests are preserved. His later 35-image v4 update (main commit 2d68dd0) was also merged, including its pictorial prompt rules, compact WebP format and fallback coverage. Older PNG versions and the duplicate art component were removed; exact prompt provenance is retained. This statement records documented work; it does not allocate all team contributions.
+The November 30 live Finder tests exposed shortlist wording, saved-choice attribution, short-query/context and hidden-reasoning-output failures. The main-branch fixes and regression tests are preserved. The later 35-image v4 update (main commit 2d68dd0) was also merged, including its pictorial prompt rules, compact WebP format and fallback coverage. Older PNG versions and the duplicate art component were removed; exact prompt provenance is retained. Team-reported human responsibilities are recorded in group-handoff.md.
 
 ## Limits and handoff
 
