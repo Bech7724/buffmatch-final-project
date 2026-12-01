@@ -1,6 +1,6 @@
 # 200-scenario production checks — December 1, 2026
 
-Four complete passes exercised **800 named HTTP scenarios** against production Next.js servers, in addition to interactive browser checks and the automated regression suite. These are varied requests and workflows, not 800 manual end-to-end student sessions.
+Five complete passes exercised **1,000 named HTTP scenarios** against production Next.js servers, in addition to interactive browser checks and the automated regression suite. These are varied requests and workflows, not 1,000 manual end-to-end student sessions.
 
 | Pass                  | Passed    | Failed | Meaning                                                         |
 | --------------------- | --------- | ------ | --------------------------------------------------------------- |
@@ -9,12 +9,14 @@ Four complete passes exercised **800 named HTTP scenarios** against production N
 | Second complete rerun | 200 / 200 | 0      | Repeated the full set, including real class-service requests    |
 | Final proof rerun     | 200 / 200 | 0      | Repeated all cases during the CU theme and documentation review |
 
-Individual results: `stress-before.json`, `stress-pass-1.json`, `stress-pass-2.json`, `stress-final.json`. Inputs are fixed and fictional; credentials and raw upstream responses are not recorded.
+Individual results: `stress-before.json`, `stress-pass-1.json`, `stress-pass-2.json`, `stress-final.json`, `stress-art-update.json`. Inputs are fixed and fictional; credentials and raw upstream responses are not recorded.
+
+The fifth pass verified Adam’s December 1 artwork/frame/button update: **200/200 passed**, including 38 live responses and two safe fallbacks among the 40 live-configured requests. A separate 320px browser check then found and fixed filter-width overflow.
 
 ## What each pass covers
 
 - **70 offline Finder scenarios:** every catalog club's exact name, 20 negative/uncertain preference phrasings, five conversational-history cases, and ten malformed/edge inputs. The offline server has both chat keys explicitly blank.
-- **40 live-configured scenarios:** the 12 evaluation profiles as chat requests and as quiz requests, plus 16 synonyms, exclusions, changed preferences, unsupported facts and no-fit/adversarial cases. All three clean passes produced **38 live responses and two safe baseline responses**. This reports actual modes rather than treating every configured request as live generation.
+- **40 live-configured scenarios:** the 12 evaluation profiles as chat requests and as quiz requests, plus 16 synonyms, exclusions, changed preferences, unsupported facts and no-fit/adversarial cases. All four clean passes produced **38 live responses and two safe baseline responses**. This reports actual modes rather than treating every configured request as live generation.
 - **35 detail routes:** each club opens successfully with the right name, official link and honest unpublished member-count text.
 - **35 artwork requests:** every asset is reachable and has WebP MIME/signature. The separate image regression test decodes dimensions and checks prompt/hash provenance.
 - **20 page/URL cases:** main views, all quiz steps, an out-of-range step, keyword/category/interest filters, and invalid/unknown routes.

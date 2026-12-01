@@ -1,5 +1,4 @@
-import { readFile } from "node:fs/promises";
-import path from "node:path";
+import bundledCatalog from "../data/clubs.json";
 import type { Club } from "./ranking";
 
 export function validateCatalog(input: unknown): Club[] {
@@ -100,15 +99,7 @@ export function validateCatalog(input: unknown): Club[] {
 }
 
 export async function loadClubs(): Promise<Club[]> {
-  try {
-    const raw = await readFile(
-      path.join(process.cwd(), "data", "clubs.json"),
-      "utf8",
-    );
-    return validateCatalog(JSON.parse(raw));
-  } catch (error) {
-    if (error instanceof Error && "code" in error && error.code === "ENOENT")
-      return [];
-    throw error;
-  }
+  // Bundle read-only data for both Node and hosted Worker builds. Return fresh
+  // records so a caller cannot change another request's catalog in memory.
+  return validateCatalog(structuredClone(bundledCatalog));
 }

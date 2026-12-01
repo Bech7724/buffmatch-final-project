@@ -2,7 +2,11 @@
 
 **Find your people. Discover your thing.** A CU Boulder club-discovery app built by MBAX 6418 Group A. This is a student project, not an official university service.
 
-## Start here
+**[Open the live BuffMatch app](https://buffmatch-group-a.jaxonrileycombs.chatgpt.site)**
+
+The public demo runs without an account. [Hosting and update instructions](docs/deployment.md) explain how to keep it in sync with GitHub.
+
+## Run locally
 
 Requires **Node.js 22+** and npm.
 
@@ -41,7 +45,7 @@ npm run evaluate:baseline
 npm audit --audit-level=high
 ```
 
-The regression suite has 53 tests. Recorded production evidence contains four 200-scenario passes: an initial 187/200, then three 200/200 reruns. These are HTTP scenarios, not 800 manual user sessions. See [testing and limits](docs/testing.md) for dates, live/fallback modes and reproduction steps.
+The regression suite has 53 tests. Recorded production evidence contains five 200-scenario passes: an initial 187/200, then four 200/200 reruns. These are HTTP scenarios, not 1,000 manual user sessions. See [testing and limits](docs/testing.md) for dates, live/fallback modes and reproduction steps.
 
 ## Navigate the repository
 

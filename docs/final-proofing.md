@@ -16,8 +16,12 @@ A separate review compared all 35 short/expanded descriptions and activity highl
 
 Names, links and contacts are catalog data. Generated recommendation explanations are separately constrained and screened, but the risk guard cannot prove complete semantic grounding. Illustrations are labeled AI representations, not photographs or official club artwork.
 
-[Testing](testing.md) distinguishes 53 automated tests, 800 historical HTTP scenario executions, actual live/fallback modes and browser observations. It does not describe those scenarios as 800 manual sessions or an independent user study. [Endpoint findings](endpoint-findings.md) records observed runtime model IDs; The handoff records reported Claude Opus 5.5, Codex GPT-6 for this session, and Hermes using course endpoints. The earlier Hermes model ID remains unrecorded.
+[Testing](testing.md) distinguishes 53 automated tests, 1,000 recorded HTTP scenario executions, actual live/fallback modes and browser observations. It does not describe those scenarios as 800 manual sessions or an independent user study. [Endpoint findings](endpoint-findings.md) records observed runtime model IDs; The handoff records reported Claude Opus 5.5, Codex GPT-6 for this session, and Hermes using course endpoints. The earlier Hermes model ID remains unrecorded.
 
 ## Handoff limits
 
 The team confirmed proposal approval and instructor repository access on December 1, 2026. The [assignment checklist](rubric-checklist.md) retains any borrowed design references, the unrecorded Hermes model ID, rehearsal, Canvas submission and individual peer evaluations as remaining items. Canvas upload is pending.
+
+## Latest artwork and public deployment check
+
+Adam’s recolored/upscaled artwork and fitted frames passed an additional 200/200 production scenarios. All 35 public detail pages and all 35 artwork URLs returned successfully on the hosted app. A real hosted Finder request returned five distinct clubs in live mode and respected its exclusion. A 320px filter-width overflow was corrected, and the image-size check now supports both recorded post-processing and fresh original-size generations. See [hosting](deployment.md) and [testing](testing.md).
