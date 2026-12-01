@@ -1,0 +1,22 @@
+# Documentation
+
+Start with the page that matches your task. Historical JSON files record specific test runs; they are evidence, not setup instructions.
+
+| Need                                                | Read                                                        |
+| --------------------------------------------------- | ----------------------------------------------------------- |
+| Launch and use the app                              | [User guide](user-guide.md) and [root README](../README.md) |
+| Understand the implementation                       | [Architecture](architecture.md)                             |
+| Configure course services / identify runtime models | [Endpoint findings](endpoint-findings.md)                   |
+| Verify club facts and illustration provenance       | [Data sources](data-sources.md)                             |
+| Run checks / understand important fixes             | [Testing and bug log](testing.md)                           |
+| Reproduce the 200-scenario matrix                   | [Production stress checks](stress-testing.md)               |
+| Check assignment coverage                           | [Assignment checklist](rubric-checklist.md)                 |
+| Prepare the group submission                        | [Team handoff](group-handoff.md)                            |
+| Review the final factual audit                      | [Final proofing](final-proofing.md)                         |
+
+## Recorded evidence
+
+- [Source reachability and contact text check](source-recheck.json) — 35 public listings, December 1, 2026.
+- [Live smoke checks](live-smoke-results.json), [embedding smoke checks](embedding-smoke-results.json) and [live evaluation](evaluation-results.json) — fictional inputs; actual response modes and timings.
+- HTTP matrix: [initial failures](stress-before.json), [first clean rerun](stress-pass-1.json), [second clean rerun](stress-pass-2.json), [final clean rerun](stress-final.json).
+- [Browser check results](stress-browser-checks.json) — 33 named checks; methods and limits in the testing pages.

@@ -1,12 +1,8 @@
 # Testing and bug log
 
-Latest verification: December 1, 2026. The earlier November 30 evidence is retained below. This is smoke/regression evidence using fictional inputs, not independent user research or a guarantee of future source/provider availability.
+Reviewed December 1, 2026. Inputs are fictional. Recorded checks establish specific observed behavior, not independent user satisfaction, perfect factual accuracy or future provider availability.
 
-## Additional production stress pass
-
-Four passes of 200 named HTTP scenarios completed: initially 187/200, followed by three clean 200/200 reruns after fixes. See [the scenario breakdown and browser findings](stress-testing.md) and the four sanitized result files for exact coverage. This adds numeric-name, negation-scope, experience/preference, changed-mind, quiz-refinement and mobile-menu fixes.
-
-## Reproduce
+## Run the checks
 
 ```bash
 npm ci
@@ -14,35 +10,37 @@ npm test
 npm run typecheck
 npm run build
 npm run evaluate:baseline
-# Optional: authorized course credentials in ignored .env.local; real requests
+npm audit --audit-level=high
+```
+
+For live checks, first configure your authorized course credentials in ignored `.env.local`:
+
+```bash
 npm run test:live
 npm run evaluate:live
 ```
 
-## Current automated evidence
+[Production stress checks](stress-testing.md) documents the two-server setup for `npm run test:stress`. Make course-service requests sequentially.
 
-- 53 tests cover catalog validation, ranking/ties, five-result composition, exclusions, preference migration, stored-data recovery, keyword/category/interest filtering, routes, grounding guards, retrieval context/AI/pottery synonyms, image and embedding formats, accessible card output and evaluation failure detection.
-- Provider HTTP 401/429/500, malformed/empty responses and unknown IDs produce usable baseline suggestions. Invalid content receives exactly one correction request. Exclusions apply in both success and failure paths. A fabricated Tuesday/5pm/Room 200/$25 explanation for a valid club is replaced with catalog text. Hiding every club returns an honest empty state.
-- Dependency audit: 0 reported vulnerabilities after updating the newly merged image tool to sharp 0.35.6. The older 0.34.5 version carried upstream image-library advisories ([libvips](https://github.com/advisories/GHSA-f88m-g3jw-g9cj), [libheif](https://github.com/advisories/GHSA-rgj7-g3m4-5g8c), [librsvg](https://github.com/advisories/GHSA-wq5f-xc86-pv6w)). CI now audits dependencies for high-severity advisories.
-- TypeScript and Next.js production build pass. Real `/clubs/[id]` routes support refresh; unknown IDs return 404.
-- Baseline: 35 records, 12 fixed profiles, 11/11 answerable top-three hits; the no-fit profile returns no direct matches. The evaluator now exits nonzero if an expected result fails. A synthetic failing fixture confirms this behavior.
-- Live comparison: the same 12 profiles plus six regression/adversarial cases. All 11 answerable profiles have an acceptable direct match in the top three; results use known, distinct IDs. Each case shows five permissible clubs, with nonmatches labeled as alternatives. See `evaluation-results.json` for individual timings, matches, misses and fallback modes; this small same-catalog evaluation is not an independent quality study.
-- Manual review of returned direct explanations found no unsupported claims after the guard update; the prior environmental-initiative speculation is documented in the artifact review notes. This limited review cannot establish general factual accuracy.
-- The optional four-case smoke script separately checks quiz written answers, mixed interests, a follow-up and an unavailable interest. See `live-smoke-results.json`. A live service response may safely fall back; the artifact reports actual mode rather than claiming all requests were live.
+## Evidence and limits
 
-## Clean export verification
+| Check                        | Recorded result                                                                                                                                                                                                                                                                           |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Automated suite              | 53 tests: catalog, ranking/ties, exclusions, five-result composition, storage/migration, navigation, retrieval, grounding guards, provider failure, images/embeddings and evaluation failure detection.                                                                                   |
+| Typecheck / production build | Passed. Unknown detail IDs return 404. CI repeats install, audit, tests, typecheck, build and baseline evaluation.                                                                                                                                                                        |
+| Dependency audit             | No vulnerabilities reported at the December 1 check. Advisories can change; rerun before submission.                                                                                                                                                                                      |
+| Baseline evaluation          | 12 fixed profiles: 11/11 answerable top-three hits; the intentional no-fit case has no direct matches. The evaluator exits nonzero on failed expectations.                                                                                                                                |
+| Live comparison              | Same profiles plus six regression/adversarial cases; 11/11 answerable top-three hits. [Individual matches, timings, modes and review notes](evaluation-results.json). Small same-catalog evaluation, not an independent quality study.                                                    |
+| Live smoke / embeddings      | [Finder and quiz](live-smoke-results.json), [embedding format](embedding-smoke-results.json); observed November 30. Configured services may still fall back safely.                                                                                                                       |
+| Production HTTP matrix       | Four 200-scenario passes: 187/200, then three 200/200. Each clean pass has 38 live responses and two baseline fallbacks among 40 live-configured requests. [Coverage and raw results](stress-testing.md).                                                                                 |
+| Interactive browser checks   | [33 named checks](stress-browser-checks.json), plus final desktop/390px theme, reset and saved-state checks. Phone/tablet/desktop, keyboard focus, pending-request reset, clarification and controlled provider/image faults were exercised. Not full assistive-technology certification. |
+| Public sources               | [35 reachable listings with exact club/contact text presence](source-recheck.json), December 1. [Mission paraphrase review](data-sources.md) separately tightened three overstatements.                                                                                                   |
 
-A source-only ZIP of merged main commit `4b746e5` was extracted into a fresh directory on December 1, 2026 with no `.env.local`, `node_modules` or build output. `npm ci`, all 53 tests, typecheck, production build, the 12-profile baseline evaluation and the high-severity dependency audit passed there. The final archive excludes credentials and generated build output. Any later source changes require repeating the checks before submission.
+Manual review found no unsupported claims in the reviewed post-guard explanations. This bounded observation does not validate all possible output; the factual-risk guard is heuristic.
 
-## Production browser checks
+## Final source export
 
-- Quiz: starts blank, supports multiple interests/goals/activities/time choices, searches long lists without dropping selected choices, preserves written answers and choices across quiz Back/Forward. Completion shows five loaded illustrations and labeled alternatives. Explicit written exclusions remove badminton/religious clubs.
-- Reset: retaking the quiz and starting a new Finder conversation clear shared preferences, hidden IDs and pending results. Favorites remain independent. My interests includes an editable 500-character written answer and can refresh recommendations.
-- Detail: opened a live result; `/clubs/alpine-club-at-cu` URL, source facts/contact paths, unknown member count and personalized reason displayed. Reload preserved the same reason; Copy club link returned a canonical club URL. Browser navigation and browse filters remained usable.
-- Discovery: interest filter returned one exact Astronomy club plus four separate alternatives; URL and filter survived reload. Hidden clubs disappeared, remained hidden after reload and could be restored. All 35 illustrations loaded in the catalog.
-- Comparison: three clubs displayed side by side; a fourth was rejected with a status message; removal updated the columns and moved focus to the heading. Selection persisted through navigation/refresh.
-- Saved: removing the final card showed an empty state and kept focus on the page heading instead of BODY. Navigation focuses the main heading; quiz steps focus the question. Loading/status, current-page/current-step and pressed states are exposed. Secondary count/disclaimer text was darkened.
-- Phone (390 px), tablet (768 px) and desktop (1280 px) checks found no document overflow. The comparison table scrolls within its region on a phone. The Finder returns keyboard focus to its input when a response completes. All 35 final v4 images loaded, no browser console errors were observed, the skip link focused main, and an unknown club ID showed the 404 page. Full assistive-technology certification and genuine teammate usability testing remain outside these checks.
+Use the [handoff export procedure](group-handoff.md) for the latest merged main. Extract without `.env.local`, `node_modules` or `.next`, then rerun all checks above. Previous checks of an older archive do not certify a later export. The final handoff package records the exact commit and fresh-export verification separately, avoiding a stale commit label here.
 
 ## Significant bugs and fixes
 
@@ -64,10 +62,6 @@ A source-only ZIP of merged main commit `4b746e5` was extracted into a fresh dir
 | Baseline misses printed “false” while CI still exited successfully                     | Nonzero evaluator exit on any failed expected result                                                 | Synthetic failing-profile regression                         |
 | Stale docs said images/live APIs were untested                                         | Replaced contradictory status text; removed obsolete root brainstorming prompt                       | Current README/docs; history retained in Git                 |
 
-The November 30 live Finder tests exposed shortlist wording, saved-choice attribution, short-query/context and hidden-reasoning-output failures. The main-branch fixes and regression tests are preserved. The later 35-image v4 update (main commit 2d68dd0) was also merged, including its pictorial prompt rules, compact WebP format and fallback coverage. Older PNG versions and the duplicate art component were removed; exact prompt provenance is retained. Team-reported human responsibilities are recorded in group-handoff.md.
+## Before presenting
 
-## Limits and handoff
-
-All 35 source URLs and 35 image paths returned HTTP 200 during the audit. This establishes reachable pages/assets, not guaranteed club activity or a complete semantic recheck. Public directory data includes 20 named contact sets, six emails and two registration caveats. No membership totals, current schedules or commitment levels were established. Illustrations are generated representations, not club photographs or official branding.
-
-The factual-risk guard cannot prove all prose is grounded. Team members should review recommendation reasons and confirm current facts with official officers. The rubric checklist tracks instructor repository access, final slides/presentation and individual peer evaluations as separate human deliverables. Never commit credentials or actual student conversations.
+Confirm current details with club officers and gather actual teammate usability feedback. See the [assignment checklist](rubric-checklist.md) for access, coding-model and submission gaps. Never commit credentials or actual student conversations.
