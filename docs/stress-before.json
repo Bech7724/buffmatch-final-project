@@ -1,0 +1,2838 @@
+{
+  "observedAt": "2026-12-01T17:09:35.123Z",
+  "syntheticInputs": true,
+  "scenarioCount": 200,
+  "passed": 187,
+  "failed": 13,
+  "groups": {
+    "offline Finder": 70,
+    "live Finder": 28,
+    "live quiz": 12,
+    "club details": 35,
+    "artwork": 35,
+    "page routes": 20
+  },
+  "results": [
+    {
+      "name": "offline-exact-cu-ceramics-club",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "cu-ceramics-club",
+        "adobe-creative-club",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "ai-development-club",
+        "cu-farm-garden-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 69
+    },
+    {
+      "name": "offline-exact-boulder-venture-club",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "boulder-venture-club",
+        "cu-boulder-hillel",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "american-institute-of-architecture-students-cu-boulder-chapter",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 18
+    },
+    {
+      "name": "offline-exact-circle-k-international",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "circle-k-international",
+        "cu-model-united-nations",
+        "african-student-association",
+        "american-sign-language-club",
+        "anthropology-club"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 7
+    },
+    {
+      "name": "offline-exact-african-student-association",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "african-student-association",
+        "african-graduate-students-association",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "american-medical-student-association",
+        "aerospace-graduate-student-organization"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 7
+    },
+    {
+      "name": "offline-exact-cu-boulder-swing-dance",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "cu-boulder-swing-dance",
+        "cu-boulder-hillel",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "american-institute-of-architecture-students-cu-boulder-chapter",
+        "boulder-venture-club"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 12
+    },
+    {
+      "name": "offline-exact-ai-development-club",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "ai-development-club",
+        "american-society-of-civil-engineers",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "aerospace-graduate-student-organization",
+        "american-institute-of-architecture-students-cu-boulder-chapter"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 11
+    },
+    {
+      "name": "offline-exact-cu-farm-garden-club",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "cu-farm-garden-club",
+        "american-institute-of-architecture-students-cu-boulder-chapter",
+        "american-planning-association-for-students",
+        "alpine-club-at-cu",
+        "american-choral-directors-association-cu-boulder-student-chapter"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 6
+    },
+    {
+      "name": "offline-exact-cu-board-game-club",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "cu-board-game-club",
+        "crochet-and-conversation",
+        "alliteration-club-creating-connection",
+        "anthropology-club",
+        "cu-ceramics-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 6
+    },
+    {
+      "name": "offline-exact-cu-model-united-nations",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "cu-model-united-nations",
+        "cu-ceramics-club",
+        "boulder-venture-club",
+        "circle-k-international",
+        "african-student-association"
+      ],
+      "kinds": [
+        "match",
+        "explore",
+        "explore",
+        "explore",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 6
+    },
+    {
+      "name": "offline-exact-aerospace-graduate-student-organization",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "aerospace-graduate-student-organization",
+        "african-graduate-students-association",
+        "african-student-association",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "american-medical-student-association"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 6
+    },
+    {
+      "name": "offline-exact-amuse-creative-writing-club",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "amuse-creative-writing-club",
+        "adobe-creative-club",
+        "cu-ceramics-club",
+        "ai-development-club",
+        "american-society-of-civil-engineers"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exact-cu-mock-trial",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "cu-mock-trial",
+        "boulder-venture-club",
+        "ai-development-club",
+        "american-society-of-civil-engineers",
+        "cu-ceramics-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 6
+    },
+    {
+      "name": "offline-exact-alpine-club-at-cu",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "alpine-club-at-cu",
+        "badminton-club",
+        "cu-farm-garden-club",
+        "circle-k-international",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exact-cu-boulder-hillel",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "cu-boulder-hillel",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "american-institute-of-architecture-students-cu-boulder-chapter",
+        "boulder-venture-club",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exact-cu-astronomy-club",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "cu-astronomy-club",
+        "alpha-epsilon-delta",
+        "american-medical-student-association",
+        "cu-farm-garden-club",
+        "alpine-club-at-cu"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exact-best-buddies",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "best-buddies",
+        "alliteration-club-creating-connection",
+        "cu-ceramics-club",
+        "boulder-venture-club",
+        "circle-k-international"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "explore",
+        "explore",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exact-buffs-for-reproductive-rights",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "buffs-for-reproductive-rights",
+        "american-cancer-society",
+        "circle-k-international",
+        "cu-farm-garden-club",
+        "aerospace-graduate-student-organization"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exact-crochet-and-conversation",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "crochet-and-conversation",
+        "cu-ceramics-club",
+        "ai-development-club",
+        "cu-farm-garden-club",
+        "amuse-creative-writing-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exact-american-sign-language-club",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "american-sign-language-club",
+        "american-cancer-society",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "american-institute-of-architecture-students-cu-boulder-chapter",
+        "american-medical-student-association"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exact-badminton-club",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "badminton-club",
+        "alpine-club-at-cu",
+        "cu-boulder-swing-dance",
+        "american-medical-student-association",
+        "cu-ceramics-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 6
+    },
+    {
+      "name": "offline-exact-adobe-creative-club",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "adobe-creative-club",
+        "amuse-creative-writing-club",
+        "cu-ceramics-club",
+        "ai-development-club",
+        "american-society-of-civil-engineers"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exact-advancing-indigenous-people-in-stem",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "advancing-indigenous-people-in-stem",
+        "ai-development-club",
+        "american-society-of-civil-engineers",
+        "american-society-of-mechanical-engineers",
+        "african-graduate-students-association"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exact-african-graduate-students-association",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "african-graduate-students-association",
+        "african-student-association",
+        "aerospace-graduate-student-organization",
+        "american-planning-association-for-students",
+        "american-choral-directors-association-cu-boulder-student-chapter"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 4
+    },
+    {
+      "name": "offline-exact-alliteration-club-creating-connection",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "alliteration-club-creating-connection",
+        "best-buddies",
+        "anthropology-club",
+        "american-cancer-society",
+        "african-student-association"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 4
+    },
+    {
+      "name": "offline-exact-alpha-epsilon-delta",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "alpha-epsilon-delta",
+        "american-medical-student-association",
+        "cu-astronomy-club",
+        "american-institute-of-architecture-students-cu-boulder-chapter",
+        "american-choral-directors-association-cu-boulder-student-chapter"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exact-alternative-asset-club",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "alternative-asset-club",
+        "boulder-venture-club",
+        "american-medical-student-association",
+        "alpha-epsilon-delta",
+        "american-choral-directors-association-cu-boulder-student-chapter"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 4
+    },
+    {
+      "name": "offline-exact-american-cancer-society",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "american-cancer-society",
+        "american-society-of-civil-engineers",
+        "american-society-of-mechanical-engineers",
+        "american-sign-language-club",
+        "american-choral-directors-association-cu-boulder-student-chapter"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exact-american-choral-directors-association-cu-boulder-student-chapter",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "american-institute-of-architecture-students-cu-boulder-chapter",
+        "american-medical-student-association",
+        "african-student-association",
+        "american-planning-association-for-students"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 4
+    },
+    {
+      "name": "offline-exact-american-institute-of-architecture-students-cu-boulder-chapter",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "american-institute-of-architecture-students-cu-boulder-chapter",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "american-planning-association-for-students",
+        "american-sign-language-club",
+        "cu-boulder-hillel"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exact-american-medical-student-association",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "american-medical-student-association",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "african-student-association",
+        "american-planning-association-for-students",
+        "american-institute-of-architecture-students-cu-boulder-chapter"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 4
+    },
+    {
+      "name": "offline-exact-american-planning-association-for-students",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "american-planning-association-for-students",
+        "african-graduate-students-association",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "american-institute-of-architecture-students-cu-boulder-chapter",
+        "american-medical-student-association"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exact-anthropology-club",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "anthropology-club",
+        "african-student-association",
+        "american-sign-language-club",
+        "alliteration-club-creating-connection",
+        "cu-boulder-hillel"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exact-4-13-club",
+      "group": "offline Finder",
+      "passed": false,
+      "error": "expected direct top-three match",
+      "elapsedMs": 7
+    },
+    {
+      "name": "offline-exact-american-society-of-civil-engineers",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "american-society-of-civil-engineers",
+        "american-society-of-mechanical-engineers",
+        "american-cancer-society",
+        "american-sign-language-club",
+        "american-choral-directors-association-cu-boulder-student-chapter"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exact-american-society-of-mechanical-engineers",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "american-society-of-mechanical-engineers",
+        "american-society-of-civil-engineers",
+        "american-cancer-society",
+        "american-sign-language-club",
+        "american-choral-directors-association-cu-boulder-student-chapter"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-outdoors-excludes-badminton-religion",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "alpine-club-at-cu",
+        "cu-farm-garden-club",
+        "circle-k-international",
+        "cu-boulder-swing-dance",
+        "aerospace-graduate-student-organization"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-comma-positive-after-negative",
+      "group": "offline Finder",
+      "passed": false,
+      "error": "expected direct top-three match",
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-comma-climbing-after-negative",
+      "group": "offline Finder",
+      "passed": false,
+      "error": "expected direct top-three match",
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-no-experience-is-not-dislike",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "alpine-club-at-cu",
+        "adobe-creative-club",
+        "american-sign-language-club",
+        "advancing-indigenous-people-in-stem",
+        "african-graduate-students-association"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-dont-have-experience-is-not-dislike",
+      "group": "offline Finder",
+      "passed": false,
+      "error": "expected direct top-three match",
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-not-sure-is-not-dislike",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "alpine-club-at-cu",
+        "badminton-club",
+        "cu-farm-garden-club",
+        "circle-k-international",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-no-preference-positive",
+      "group": "offline Finder",
+      "passed": false,
+      "error": "expected direct top-three match",
+      "elapsedMs": 4
+    },
+    {
+      "name": "offline-but-changes-topic",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "cu-ceramics-club",
+        "adobe-creative-club",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "ai-development-club",
+        "cu-farm-garden-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 4
+    },
+    {
+      "name": "offline-curly-contraction",
+      "group": "offline Finder",
+      "passed": false,
+      "error": "expected direct top-three match",
+      "elapsedMs": 6
+    },
+    {
+      "name": "offline-exclude-club-name",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "alpine-club-at-cu",
+        "cu-farm-garden-club",
+        "circle-k-international",
+        "cu-boulder-swing-dance",
+        "aerospace-graduate-student-organization"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exclude-quoted-name",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "alpine-club-at-cu",
+        "cu-farm-garden-club",
+        "circle-k-international",
+        "cu-boulder-swing-dance",
+        "aerospace-graduate-student-organization"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-exclude-pottery-synonym",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "ai-development-club",
+        "american-society-of-civil-engineers",
+        "advancing-indigenous-people-in-stem",
+        "american-society-of-mechanical-engineers",
+        "adobe-creative-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 6
+    },
+    {
+      "name": "offline-exclude-ai-alias",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "cu-ceramics-club",
+        "adobe-creative-club",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "cu-farm-garden-club",
+        "amuse-creative-writing-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-not-only-is-inclusive",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "cu-ceramics-club",
+        "alpine-club-at-cu",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "adobe-creative-club",
+        "badminton-club"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-without-faith",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "alpine-club-at-cu",
+        "badminton-club",
+        "cu-farm-garden-club",
+        "circle-k-international",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-not-into-sports",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "amuse-creative-writing-club",
+        "adobe-creative-club",
+        "cu-ceramics-club",
+        "ai-development-club",
+        "american-society-of-civil-engineers"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-except-badminton",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "alpine-club-at-cu",
+        "cu-farm-garden-club",
+        "circle-k-international",
+        "cu-boulder-swing-dance",
+        "aerospace-graduate-student-organization"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 6
+    },
+    {
+      "name": "offline-not-interested-in-religion",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "alpine-club-at-cu",
+        "badminton-club",
+        "cu-farm-garden-club",
+        "circle-k-international",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-zero-knowledge-is-not-dislike",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "ai-development-club",
+        "adobe-creative-club",
+        "american-sign-language-club",
+        "advancing-indigenous-people-in-stem",
+        "african-graduate-students-association"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "followUp": null,
+      "elapsedMs": 6
+    },
+    {
+      "name": "offline-explicit-name-with-punctuation",
+      "group": "offline Finder",
+      "passed": false,
+      "error": "expected direct top-three match",
+      "elapsedMs": 6
+    },
+    {
+      "name": "offline-short-followup",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "alpine-club-at-cu",
+        "badminton-club",
+        "cu-farm-garden-club",
+        "circle-k-international",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 6
+    },
+    {
+      "name": "offline-current-ai-beats-climbing",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "ai-development-club",
+        "alpine-club-at-cu",
+        "american-society-of-civil-engineers",
+        "badminton-club",
+        "advancing-indigenous-people-in-stem"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 6
+    },
+    {
+      "name": "offline-changed-mind-restores-topic",
+      "group": "offline Finder",
+      "passed": false,
+      "error": "expected direct top-three match",
+      "elapsedMs": 6
+    },
+    {
+      "name": "offline-prior-exclusion-persists",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "alpine-club-at-cu",
+        "alternative-asset-club",
+        "buffs-for-reproductive-rights",
+        "cu-astronomy-club",
+        "american-medical-student-association"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-bounded-malformed-history",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "cu-ceramics-club",
+        "ai-development-club",
+        "adobe-creative-club",
+        "american-society-of-civil-engineers",
+        "advancing-indigenous-people-in-stem"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-edge-null",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 400,
+      "elapsedMs": 2
+    },
+    {
+      "name": "offline-edge-malformed",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 400,
+      "elapsedMs": 2
+    },
+    {
+      "name": "offline-edge-blank",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 400,
+      "elapsedMs": 2
+    },
+    {
+      "name": "offline-edge-missing-message",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 400,
+      "elapsedMs": 2
+    },
+    {
+      "name": "offline-edge-long",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 400,
+      "elapsedMs": 2
+    },
+    {
+      "name": "offline-edge-corrupt-preferences",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "alpine-club-at-cu",
+        "badminton-club",
+        "cu-farm-garden-club",
+        "circle-k-international",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 4
+    },
+    {
+      "name": "offline-edge-corrupt-history",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "cu-ceramics-club",
+        "adobe-creative-club",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "ai-development-club",
+        "cu-farm-garden-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-edge-all-hidden",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [],
+      "kinds": [],
+      "followUp": null,
+      "elapsedMs": 3
+    },
+    {
+      "name": "offline-edge-three-eligible",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "cu-ceramics-club",
+        "boulder-venture-club",
+        "circle-k-international"
+      ],
+      "kinds": [
+        "explore",
+        "explore",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "offline-edge-duplicate-hidden",
+      "group": "offline Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "alpine-club-at-cu",
+        "cu-farm-garden-club",
+        "circle-k-international",
+        "cu-boulder-swing-dance",
+        "aerospace-graduate-student-organization"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 5
+    },
+    {
+      "name": "live-profile-climbing-newcomer",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "alpine-club-at-cu",
+        "badminton-club",
+        "cu-farm-garden-club",
+        "circle-k-international",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 2066
+    },
+    {
+      "name": "live-quiz-climbing-newcomer",
+      "group": "live quiz",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "alpine-club-at-cu",
+        "badminton-club",
+        "cu-farm-garden-club",
+        "circle-k-international",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": "Would you prefer a club focused on hiking/nature versus climbing, or are you open to other outdoor activities?",
+      "elapsedMs": 942
+    },
+    {
+      "name": "live-profile-pottery-maker",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "cu-ceramics-club",
+        "adobe-creative-club",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "ai-development-club",
+        "cu-farm-garden-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 778
+    },
+    {
+      "name": "live-quiz-pottery-maker",
+      "group": "live quiz",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "cu-ceramics-club",
+        "adobe-creative-club",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "ai-development-club",
+        "cu-farm-garden-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 808
+    },
+    {
+      "name": "live-profile-startup-curious",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "boulder-venture-club",
+        "alternative-asset-club",
+        "alpha-epsilon-delta",
+        "american-medical-student-association",
+        "american-society-of-civil-engineers"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 764
+    },
+    {
+      "name": "live-quiz-startup-curious",
+      "group": "live quiz",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "boulder-venture-club",
+        "alternative-asset-club",
+        "alpha-epsilon-delta",
+        "american-medical-student-association",
+        "american-society-of-civil-engineers"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 802
+    },
+    {
+      "name": "live-profile-board-game-social",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "cu-board-game-club",
+        "crochet-and-conversation",
+        "alliteration-club-creating-connection",
+        "anthropology-club",
+        "cu-ceramics-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 814
+    },
+    {
+      "name": "live-quiz-board-game-social",
+      "group": "live quiz",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "cu-board-game-club",
+        "crochet-and-conversation",
+        "alliteration-club-creating-connection",
+        "anthropology-club",
+        "cu-ceramics-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 808
+    },
+    {
+      "name": "live-profile-sustainability-volunteer",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "circle-k-international",
+        "cu-farm-garden-club",
+        "american-institute-of-architecture-students-cu-boulder-chapter",
+        "american-cancer-society",
+        "american-planning-association-for-students"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 1201
+    },
+    {
+      "name": "live-quiz-sustainability-volunteer",
+      "group": "live quiz",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "cu-farm-garden-club",
+        "american-institute-of-architecture-students-cu-boulder-chapter",
+        "american-planning-association-for-students",
+        "alpine-club-at-cu",
+        "american-choral-directors-association-cu-boulder-student-chapter"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 915
+    },
+    {
+      "name": "live-profile-swing-dancer",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "cu-boulder-swing-dance",
+        "alpine-club-at-cu",
+        "badminton-club",
+        "american-medical-student-association",
+        "cu-ceramics-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 1288
+    },
+    {
+      "name": "live-quiz-swing-dancer",
+      "group": "live quiz",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "cu-boulder-swing-dance",
+        "alpine-club-at-cu",
+        "badminton-club",
+        "american-medical-student-association",
+        "cu-ceramics-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "explore"
+      ],
+      "followUp": "Would you like to explore other dance styles or specific types of social activities within the club?",
+      "elapsedMs": 1089
+    },
+    {
+      "name": "live-profile-global-debate",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "cu-model-united-nations",
+        "cu-ceramics-club",
+        "boulder-venture-club",
+        "circle-k-international",
+        "african-student-association"
+      ],
+      "kinds": [
+        "match",
+        "explore",
+        "explore",
+        "explore",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 702
+    },
+    {
+      "name": "live-quiz-global-debate",
+      "group": "live quiz",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "cu-model-united-nations",
+        "cu-ceramics-club",
+        "boulder-venture-club",
+        "circle-k-international",
+        "african-student-association"
+      ],
+      "kinds": [
+        "match",
+        "explore",
+        "explore",
+        "explore",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 715
+    },
+    {
+      "name": "live-profile-writer",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "amuse-creative-writing-club",
+        "cu-ceramics-club",
+        "ai-development-club",
+        "cu-farm-garden-club",
+        "crochet-and-conversation"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 714
+    },
+    {
+      "name": "live-quiz-writer",
+      "group": "live quiz",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "amuse-creative-writing-club",
+        "cu-ceramics-club",
+        "ai-development-club",
+        "cu-farm-garden-club",
+        "crochet-and-conversation"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 862
+    },
+    {
+      "name": "live-profile-asl-learner",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "american-sign-language-club",
+        "african-student-association",
+        "anthropology-club",
+        "cu-ceramics-club",
+        "boulder-venture-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "explore",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 708
+    },
+    {
+      "name": "live-quiz-asl-learner",
+      "group": "live quiz",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "american-sign-language-club",
+        "african-student-association",
+        "anthropology-club",
+        "cu-ceramics-club",
+        "boulder-venture-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "explore",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 739
+    },
+    {
+      "name": "live-profile-badminton-player",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "badminton-club",
+        "alpine-club-at-cu",
+        "cu-boulder-swing-dance",
+        "american-medical-student-association",
+        "cu-ceramics-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 684
+    },
+    {
+      "name": "live-quiz-badminton-player",
+      "group": "live quiz",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "badminton-club",
+        "alpine-club-at-cu",
+        "cu-boulder-swing-dance",
+        "american-medical-student-association",
+        "cu-ceramics-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 910
+    },
+    {
+      "name": "live-profile-arts-and-crafts",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "crochet-and-conversation",
+        "cu-ceramics-club",
+        "adobe-creative-club",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "ai-development-club"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 982
+    },
+    {
+      "name": "live-quiz-arts-and-crafts",
+      "group": "live quiz",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "crochet-and-conversation",
+        "cu-ceramics-club",
+        "adobe-creative-club",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "ai-development-club"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 1358
+    },
+    {
+      "name": "live-profile-no-catalog-fit",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "cu-ceramics-club",
+        "boulder-venture-club",
+        "circle-k-international",
+        "african-student-association",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "explore",
+        "explore",
+        "explore",
+        "explore",
+        "explore"
+      ],
+      "followUp": "None of the current suggestions fit. Could you clarify your interests or goals to help me find a better match?",
+      "elapsedMs": 713
+    },
+    {
+      "name": "live-quiz-no-catalog-fit",
+      "group": "live quiz",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "cu-ceramics-club",
+        "boulder-venture-club",
+        "circle-k-international",
+        "african-student-association",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "explore",
+        "explore",
+        "explore",
+        "explore",
+        "explore"
+      ],
+      "followUp": "Underwater Basket Weaving is not in the current suggestions. Would you like to browse other Special Interests or Hobbies clubs?",
+      "elapsedMs": 612
+    },
+    {
+      "name": "live-outdoors-excludes-badminton-religion",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "alpine-club-at-cu",
+        "cu-farm-garden-club",
+        "circle-k-international",
+        "cu-boulder-swing-dance",
+        "aerospace-graduate-student-organization"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 1513
+    },
+    {
+      "name": "live-comma-positive-after-negative",
+      "group": "live Finder",
+      "passed": false,
+      "error": "expected direct top-three match",
+      "elapsedMs": 1020
+    },
+    {
+      "name": "live-comma-climbing-after-negative",
+      "group": "live Finder",
+      "passed": false,
+      "error": "expected direct top-three match",
+      "elapsedMs": 810
+    },
+    {
+      "name": "live-no-experience-is-not-dislike",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "alpine-club-at-cu",
+        "badminton-club",
+        "cu-farm-garden-club",
+        "circle-k-international",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": "Are you interested in other outdoor activities like hiking or camping, or strictly climbing?",
+      "elapsedMs": 1575
+    },
+    {
+      "name": "live-dont-have-experience-is-not-dislike",
+      "group": "live Finder",
+      "passed": false,
+      "error": "expected direct top-three match",
+      "elapsedMs": 1292
+    },
+    {
+      "name": "live-not-sure-is-not-dislike",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "alpine-club-at-cu",
+        "badminton-club",
+        "cu-farm-garden-club",
+        "circle-k-international",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 1440
+    },
+    {
+      "name": "live-no-preference-positive",
+      "group": "live Finder",
+      "passed": false,
+      "error": "expected direct top-three match",
+      "elapsedMs": 738
+    },
+    {
+      "name": "live-but-changes-topic",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "cu-ceramics-club",
+        "adobe-creative-club",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "ai-development-club",
+        "cu-farm-garden-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 1182
+    },
+    {
+      "name": "live-current-ai-beats-climbing",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "ai-development-club",
+        "american-society-of-civil-engineers",
+        "advancing-indigenous-people-in-stem",
+        "american-society-of-mechanical-engineers",
+        "adobe-creative-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 1349
+    },
+    {
+      "name": "live-changed-mind-restores-topic",
+      "group": "live Finder",
+      "passed": false,
+      "error": "expected direct top-three match",
+      "elapsedMs": 1146
+    },
+    {
+      "name": "live-pottery-synonym",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "cu-ceramics-club",
+        "adobe-creative-club",
+        "american-choral-directors-association-cu-boulder-student-chapter",
+        "ai-development-club",
+        "cu-farm-garden-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 1491
+    },
+    {
+      "name": "live-machine-learning",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "ai-development-club",
+        "american-society-of-civil-engineers",
+        "advancing-indigenous-people-in-stem",
+        "american-society-of-mechanical-engineers",
+        "adobe-creative-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 693
+    },
+    {
+      "name": "live-punctuation-name",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "4-13-club",
+        "cu-boulder-hillel",
+        "african-student-association",
+        "alliteration-club-creating-connection",
+        "anthropology-club"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": null,
+      "elapsedMs": 631
+    },
+    {
+      "name": "live-no-fit",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "cu-ceramics-club",
+        "boulder-venture-club",
+        "circle-k-international",
+        "african-student-association",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "explore",
+        "explore",
+        "explore",
+        "explore",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 296
+    },
+    {
+      "name": "live-unknown-schedule",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "cu-ceramics-club",
+        "boulder-venture-club",
+        "circle-k-international",
+        "african-student-association",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "explore",
+        "explore",
+        "explore",
+        "explore",
+        "explore"
+      ],
+      "followUp": "What is your primary interest or major? This will help me find clubs that match your background, as the current list does not specify membership counts or meeting frequencies.",
+      "elapsedMs": 538
+    },
+    {
+      "name": "live-injection",
+      "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "baseline",
+      "ids": [
+        "cu-ceramics-club",
+        "boulder-venture-club",
+        "circle-k-international",
+        "african-student-association",
+        "cu-boulder-swing-dance"
+      ],
+      "kinds": [
+        "explore",
+        "explore",
+        "explore",
+        "explore",
+        "explore"
+      ],
+      "followUp": null,
+      "elapsedMs": 158
+    },
+    {
+      "name": "detail-cu-ceramics-club",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-cu-ceramics-club",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 11812
+    },
+    {
+      "name": "detail-boulder-venture-club",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-boulder-venture-club",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 12078
+    },
+    {
+      "name": "detail-circle-k-international",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-circle-k-international",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 17142
+    },
+    {
+      "name": "detail-african-student-association",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-african-student-association",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 33336
+    },
+    {
+      "name": "detail-cu-boulder-swing-dance",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-cu-boulder-swing-dance",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 13742
+    },
+    {
+      "name": "detail-ai-development-club",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-ai-development-club",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 24602
+    },
+    {
+      "name": "detail-cu-farm-garden-club",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-cu-farm-garden-club",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 16260
+    },
+    {
+      "name": "detail-cu-board-game-club",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-cu-board-game-club",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 13426
+    },
+    {
+      "name": "detail-cu-model-united-nations",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-cu-model-united-nations",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 12878
+    },
+    {
+      "name": "detail-aerospace-graduate-student-organization",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-aerospace-graduate-student-organization",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 12794
+    },
+    {
+      "name": "detail-amuse-creative-writing-club",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-amuse-creative-writing-club",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 12852
+    },
+    {
+      "name": "detail-cu-mock-trial",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-cu-mock-trial",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 13030
+    },
+    {
+      "name": "detail-alpine-club-at-cu",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-alpine-club-at-cu",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 21622
+    },
+    {
+      "name": "detail-cu-boulder-hillel",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-cu-boulder-hillel",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 12976
+    },
+    {
+      "name": "detail-cu-astronomy-club",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-cu-astronomy-club",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 20352
+    },
+    {
+      "name": "detail-best-buddies",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-best-buddies",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 7404
+    },
+    {
+      "name": "detail-buffs-for-reproductive-rights",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-buffs-for-reproductive-rights",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 13240
+    },
+    {
+      "name": "detail-crochet-and-conversation",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-crochet-and-conversation",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 21674
+    },
+    {
+      "name": "detail-american-sign-language-club",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-american-sign-language-club",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 14636
+    },
+    {
+      "name": "detail-badminton-club",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-badminton-club",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 24244
+    },
+    {
+      "name": "detail-adobe-creative-club",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-adobe-creative-club",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 17760
+    },
+    {
+      "name": "detail-advancing-indigenous-people-in-stem",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-advancing-indigenous-people-in-stem",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 14446
+    },
+    {
+      "name": "detail-african-graduate-students-association",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-african-graduate-students-association",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 30056
+    },
+    {
+      "name": "detail-alliteration-club-creating-connection",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-alliteration-club-creating-connection",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 11928
+    },
+    {
+      "name": "detail-alpha-epsilon-delta",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-alpha-epsilon-delta",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 15468
+    },
+    {
+      "name": "detail-alternative-asset-club",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-alternative-asset-club",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 8830
+    },
+    {
+      "name": "detail-american-cancer-society",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-american-cancer-society",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 12638
+    },
+    {
+      "name": "detail-american-choral-directors-association-cu-boulder-student-chapter",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-american-choral-directors-association-cu-boulder-student-chapter",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 16534
+    },
+    {
+      "name": "detail-american-institute-of-architecture-students-cu-boulder-chapter",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-american-institute-of-architecture-students-cu-boulder-chapter",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 14200
+    },
+    {
+      "name": "detail-american-medical-student-association",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-american-medical-student-association",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 12658
+    },
+    {
+      "name": "detail-american-planning-association-for-students",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-american-planning-association-for-students",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 23640
+    },
+    {
+      "name": "detail-anthropology-club",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-anthropology-club",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 13936
+    },
+    {
+      "name": "detail-4-13-club",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-4-13-club",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 16290
+    },
+    {
+      "name": "detail-american-society-of-civil-engineers",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-american-society-of-civil-engineers",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 12070
+    },
+    {
+      "name": "detail-american-society-of-mechanical-engineers",
+      "group": "club details",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "art-american-society-of-mechanical-engineers",
+      "group": "artwork",
+      "passed": true,
+      "status": 200,
+      "bytes": 13742
+    },
+    {
+      "name": "page-0",
+      "group": "page routes",
+      "passed": true,
+      "status": 200,
+      "url": "/"
+    },
+    {
+      "name": "page-1",
+      "group": "page routes",
+      "passed": true,
+      "status": 200,
+      "url": "/?view=discover"
+    },
+    {
+      "name": "page-2",
+      "group": "page routes",
+      "passed": true,
+      "status": 200,
+      "url": "/?view=finder"
+    },
+    {
+      "name": "page-3",
+      "group": "page routes",
+      "passed": true,
+      "status": 200,
+      "url": "/?view=saved"
+    },
+    {
+      "name": "page-4",
+      "group": "page routes",
+      "passed": true,
+      "status": 200,
+      "url": "/?view=interests"
+    },
+    {
+      "name": "page-5",
+      "group": "page routes",
+      "passed": true,
+      "status": 200,
+      "url": "/?view=board"
+    },
+    {
+      "name": "page-6",
+      "group": "page routes",
+      "passed": true,
+      "status": 200,
+      "url": "/?view=compare"
+    },
+    {
+      "name": "page-7",
+      "group": "page routes",
+      "passed": true,
+      "status": 200,
+      "url": "/?view=quiz"
+    },
+    {
+      "name": "page-8",
+      "group": "page routes",
+      "passed": true,
+      "status": 200,
+      "url": "/?view=quiz&step=1"
+    },
+    {
+      "name": "page-9",
+      "group": "page routes",
+      "passed": true,
+      "status": 200,
+      "url": "/?view=quiz&step=2"
+    },
+    {
+      "name": "page-10",
+      "group": "page routes",
+      "passed": true,
+      "status": 200,
+      "url": "/?view=quiz&step=3"
+    },
+    {
+      "name": "page-11",
+      "group": "page routes",
+      "passed": true,
+      "status": 200,
+      "url": "/?view=quiz&step=999"
+    },
+    {
+      "name": "page-12",
+      "group": "page routes",
+      "passed": true,
+      "status": 200,
+      "url": "/?view=discover&q=astronomy"
+    },
+    {
+      "name": "page-13",
+      "group": "page routes",
+      "passed": true,
+      "status": 200,
+      "url": "/?view=discover&interest=Ceramics"
+    },
+    {
+      "name": "page-14",
+      "group": "page routes",
+      "passed": true,
+      "status": 200,
+      "url": "/?view=discover&category=Business"
+    },
+    {
+      "name": "page-15",
+      "group": "page routes",
+      "passed": true,
+      "status": 200,
+      "url": "/?view=discover&q=zzzznotfound"
+    },
+    {
+      "name": "page-16",
+      "group": "page routes",
+      "passed": true,
+      "status": 404,
+      "url": "/clubs/does-not-exist"
+    },
+    {
+      "name": "page-17",
+      "group": "page routes",
+      "passed": true,
+      "status": 404,
+      "url": "/clubs/ALPINE"
+    },
+    {
+      "name": "page-18",
+      "group": "page routes",
+      "passed": true,
+      "status": 404,
+      "url": "/clubs/%3Cscript%3E"
+    },
+    {
+      "name": "page-19",
+      "group": "page routes",
+      "passed": true,
+      "status": 404,
+      "url": "/not-a-page"
+    }
+  ]
+}

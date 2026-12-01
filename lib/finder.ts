@@ -107,17 +107,29 @@ export function lexicalCandidates(
         goals = words(club.goalTags.join(" "));
       const activities = words(club.activityTags.join(" ")),
         category = words(club.category);
-      const score = [...terms].reduce(
-        (sum, term) =>
-          sum +
-          (name.has(term) ? 3 : 0) +
-          (interests.has(term) ? 4 : 0) +
-          (goals.has(term) ? 2 : 0) +
-          (activities.has(term) ? 2 : 0) +
-          (category.has(term) ? 1 : 0) +
-          (description.has(term) ? 1 : 0),
-        0,
+      const canonical = (text: string) =>
+        text
+          .toLowerCase()
+          .replace(/[’']/g, "")
+          .replace(/[^a-z0-9]+/g, " ")
+          .trim();
+      const phrase = ` ${canonical(query)} `;
+      const exactName = [club.name, club.id].some((value) =>
+        phrase.includes(` ${canonical(value)} `),
       );
+      const score =
+        (exactName ? 100 : 0) +
+        [...terms].reduce(
+          (sum, term) =>
+            sum +
+            (name.has(term) ? 3 : 0) +
+            (interests.has(term) ? 4 : 0) +
+            (goals.has(term) ? 2 : 0) +
+            (activities.has(term) ? 2 : 0) +
+            (category.has(term) ? 1 : 0) +
+            (description.has(term) ? 1 : 0),
+          0,
+        );
       return { club, score };
     })
     .filter((item) => item.score > 0)

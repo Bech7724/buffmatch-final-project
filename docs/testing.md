@@ -1,6 +1,10 @@
 # Testing and bug log
 
-Verified November 30, 2026. This is smoke/regression evidence using fictional inputs, not independent user research or a guarantee of future source/provider availability.
+Latest verification: December 1, 2026. The earlier November 30 evidence is retained below. This is smoke/regression evidence using fictional inputs, not independent user research or a guarantee of future source/provider availability.
+
+## Additional production stress pass
+
+Three passes of 200 named HTTP scenarios completed: initially 187/200, then 200/200 and 200/200 after fixes. See [the scenario breakdown and browser findings](stress-testing.md) and the three sanitized result files for exact coverage. This adds numeric-name, negation-scope, experience/preference, changed-mind, quiz-refinement and mobile-menu fixes.
 
 ## Reproduce
 
@@ -17,7 +21,7 @@ npm run evaluate:live
 
 ## Current automated evidence
 
-- 49 tests cover catalog validation, ranking/ties, five-result composition, exclusions, preference migration, stored-data recovery, keyword/category/interest filtering, routes, grounding guards, retrieval context/AI/pottery synonyms, image and embedding formats, accessible card output and evaluation failure detection.
+- 53 tests cover catalog validation, ranking/ties, five-result composition, exclusions, preference migration, stored-data recovery, keyword/category/interest filtering, routes, grounding guards, retrieval context/AI/pottery synonyms, image and embedding formats, accessible card output and evaluation failure detection.
 - Provider HTTP 401/429/500, malformed/empty responses and unknown IDs produce usable baseline suggestions. Invalid content receives exactly one correction request. Exclusions apply in both success and failure paths. A fabricated Tuesday/5pm/Room 200/$25 explanation for a valid club is replaced with catalog text. Hiding every club returns an honest empty state.
 - Dependency audit: 0 reported vulnerabilities after updating the newly merged image tool to sharp 0.35.6. The older 0.34.5 version carried upstream image-library advisories ([libvips](https://github.com/advisories/GHSA-f88m-g3jw-g9cj), [libheif](https://github.com/advisories/GHSA-rgj7-g3m4-5g8c), [librsvg](https://github.com/advisories/GHSA-wq5f-xc86-pv6w)). CI now audits dependencies for high-severity advisories.
 - TypeScript and Next.js production build pass. Real `/clubs/[id]` routes support refresh; unknown IDs return 404.
