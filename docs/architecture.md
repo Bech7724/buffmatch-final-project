@@ -1,6 +1,6 @@
 # Architecture and behavior
 
-Next.js 16.4.6 / React 19.3.1 / TypeScript 5.9.3 provide the client interface and server routes. The validated, read-only JSON catalog contains 35 public university directory listings. No account or database service is required.
+Next.js 16.4.6 / React 19.3.1 / TypeScript 5.9.3 provide the client interface and server routes. The validated, read-only JSON catalog contains 35 public university directory listings. The catalog is bundled with the application, with a fresh copy per load, so it works in Node and hosted Worker runtimes. No account or database service is required.
 
 ## State and reset
 
@@ -28,7 +28,7 @@ All illustrations are cached `public/art/*-v4.webp` files generated through clas
 
 ## Service and security boundary
 
-Separate chat, embedding and image credentials are supported in gitignored `.env.local`, with a shared-key fallback. No secret uses `NEXT_PUBLIC_*`. Port 9000 is reserved for Hermes and unused. The course handout specifies HTTP endpoints; use its intended network and avoid sensitive personal data. A public deployment would need authentication/rate limits and transport review; local course operation does not require hosting.
+Separate chat, embedding and image credentials are supported in gitignored `.env.local`, with a shared-key fallback. No secret uses `NEXT_PUBLIC_*`. Port 9000 is reserved for Hermes and unused. The course handout specifies HTTP endpoints; use its intended network and avoid sensitive personal data. The [public deployment](deployment.md) uses a Sites/Vinext Worker compatibility build, server-side secrets and a best-effort per-instance request cap. The local project still runs with Next.js.
 
 November 30 live evidence is in `live-smoke-results.json` and `embedding-smoke-results.json`. These are fictional-input smoke checks, not a broad user study or guarantee of provider availability.
 

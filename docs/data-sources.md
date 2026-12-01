@@ -57,6 +57,6 @@ Expanded descriptions were drafted with course 9001 from public Mission text and
 
 All 35 `public/art/*-v4.webp` assets are cached, text-free illustrations generated through course 9006 using `black-forest-labs/FLUX.2-klein-4B`. They depict activities, not real club events or official branding. The UI labels generated art and supplies a fallback on load failure.
 
-`scripts/art-prompts.ts` holds reviewed pictorial subjects. Adjacent JSON metadata preserves the prompt, model, endpoint, hash and provenance. Imported assets cite their source commit and reported date rather than inventing exact original timestamps. Total WebP size is about 0.56 MB.
+`scripts/art-prompts.ts` holds reviewed pictorial subjects. Adjacent JSON metadata preserves the prompt, model, endpoint, hash and provenance. Imported assets cite their source commit and reported date rather than inventing exact original timestamps. On December 1 the cached set was recolored and upscaled to 1536×1024; adjacent metadata records that post-processing. The 35 WebP files total about 1.25 MB (1,247,720 bytes). Fresh generation still requests 768×512, so review and post-process replacements before release.
 
 To fill missing cached assets, configure `.env.local` and run `npm run generate:art -- --all`. To explicitly regenerate one, use `npm run generate:art -- --club=alpine-club-at-cu`. Generation is sequential and outside student request flows; student quiz text is not used in image prompts.

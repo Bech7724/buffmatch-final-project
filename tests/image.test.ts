@@ -35,7 +35,7 @@ test("art falls back to the labeled placeholder when there is no image or it fai
   });
 });
 
-import { artPrompt, ART_SUBJECTS } from "../scripts/art-prompts";
+import { artPrompt, ART_SUBJECTS, IMAGE_SIZE } from "../scripts/art-prompts";
 import catalog from "../data/clubs.json";
 test("every club has a hand-written art subject and prompts never include club names (models render them as text)", () => {
   for (const club of catalog) {
@@ -56,14 +56,19 @@ test("every catalog illustration decodes at the intended size with matching prov
     const bytes = await readFile(`public${club.imagePath}`);
     const metadata = await sharp(bytes).metadata();
     assert.equal(metadata.format, "webp");
-    assert.equal(metadata.width, 1536); // generated at 768x512, upscaled 2x (see postProcess in each .json)
-    assert.equal(metadata.height, 1024);
     const provenance = JSON.parse(
       await readFile(
         `public${club.imagePath.replace(/\.webp$/, ".json")}`,
         "utf8",
       ),
     );
+    // Fresh 9006 generations retain the requested size. Adam's cached set
+    // records its separate 2x post-processing rather than changing that API.
+    const expectedSize = provenance.postProcess?.size ?? IMAGE_SIZE;
+    assert.ok([IMAGE_SIZE, "1536x1024"].includes(expectedSize));
+    const [width, height] = expectedSize.split("x").map(Number);
+    assert.equal(metadata.width, width);
+    assert.equal(metadata.height, height);
     assert.equal(provenance.clubId, club.id);
     assert.equal(
       provenance.sha256,

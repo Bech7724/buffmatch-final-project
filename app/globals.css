@@ -679,6 +679,10 @@ h2 em {
   gap: 13px;
   margin: 38px 0 18px;
 }
+.browse-toolbar > label {
+  min-width: 0;
+  max-width: 100%;
+}
 .search-field {
   display: flex;
   align-items: center;
@@ -2194,7 +2198,9 @@ h2 em {
   font-weight: 600;
   line-height: 1;
   cursor: pointer;
-  transition: border-color 0.15s, background-color 0.15s;
+  transition:
+    border-color 0.15s,
+    background-color 0.15s;
 }
 .card-options button:hover {
   border-color: #111111;

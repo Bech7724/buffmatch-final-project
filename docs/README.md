@@ -14,9 +14,11 @@ Start with the page that matches your task. Historical JSON files record specifi
 | Prepare the group submission                        | [Team handoff](group-handoff.md)                            |
 | Review the final factual audit                      | [Final proofing](final-proofing.md)                         |
 
+[Hosted app and publishing instructions](deployment.md) explain the live deployment and future updates.
+
 ## Recorded evidence
 
 - [Source reachability and contact text check](source-recheck.json) — 35 public listings, December 1, 2026.
 - [Live smoke checks](live-smoke-results.json), [embedding smoke checks](embedding-smoke-results.json) and [live evaluation](evaluation-results.json) — fictional inputs; actual response modes and timings.
-- HTTP matrix: [initial failures](stress-before.json), [first clean rerun](stress-pass-1.json), [second clean rerun](stress-pass-2.json), [final clean rerun](stress-final.json).
+- HTTP matrix: [initial failures](stress-before.json), [first clean rerun](stress-pass-1.json), [second clean rerun](stress-pass-2.json), [final CU-theme rerun](stress-final.json), [artwork update verification](stress-art-update.json).
 - [Browser check results](stress-browser-checks.json) — 33 named checks; methods and limits in the testing pages.
