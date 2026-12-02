@@ -8,7 +8,7 @@ Names, directory categories, public contacts and links come from official pages.
 
 Descriptions paraphrase public missions or identify the limited facts available from a university listing. Some directory records publish no mission; those records explicitly say so. Course 9001 assisted summary drafting and a second source-comparison pass; this is not independent human validation of every statement. The original 35 descriptions retain their earlier manual review. Tags and similarity links are editorial discovery metadata, not official requirements.
 
-`isVerified` means the named listing and available public facts were checked on `lastVerifiedAt`. It does not establish present registration, contact responsiveness, eligibility or availability. Individual sources and additional official links remain in each record. The [coverage audit](catalog-expansion-audit.json) records directory IDs, source URLs, snapshot hash and link issues. The [guide index](../data/campus-guides.json) preserves all 38 unique supplied source links, including the corrected music URL. The older [35-record source check](source-recheck.json) is historical prototype evidence.
+`isVerified` means the named listing and available public facts were checked on `lastVerifiedAt`. It does not establish present registration, contact responsiveness, eligibility or availability. Individual sources and additional official links remain in each record. The [coverage audit](evidence/catalog-audit.json) records directory IDs, source URLs, snapshot hash and link issues. The [guide index](../data/campus-guides.json) preserves all 38 unique supplied source links, including the corrected music URL.
 
 ## Illustrations
 

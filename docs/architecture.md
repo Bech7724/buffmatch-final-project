@@ -30,7 +30,7 @@ Individual and shared topic illustrations are cached WebP files generated throug
 
 Separate chat, embedding and image credentials are supported in gitignored `.env.local`, with a shared-key fallback. No secret uses `NEXT_PUBLIC_*`. Port 9000 is reserved for Hermes and unused. The course handout specifies HTTP endpoints; use its intended network and avoid sensitive personal data. The [public deployment](deployment.md) uses a Sites/Vinext Worker compatibility build, server-side secrets and a best-effort per-instance request cap. The local project still runs with Next.js.
 
-November 30 live evidence is in `live-smoke-results.json` and `embedding-smoke-results.json`. These are fictional-input smoke checks, not a broad user study or guarantee of provider availability.
+Current service outcomes are recorded in the [production HTTP report](evidence/stress-results.json). Inputs are fictional, and passing checks do not guarantee future provider availability.
 
 ## Navigation and accessibility
 

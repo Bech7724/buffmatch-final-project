@@ -1,4 +1,5 @@
-import { writeFile } from "node:fs/promises";
+import { mkdir, writeFile } from "node:fs/promises";
+import { dirname } from "node:path";
 import { POST } from "../app/api/finder/route";
 
 // Fictional student inputs only. Never log provider credentials or raw provider responses.
@@ -69,8 +70,10 @@ async function main() {
     )
       throw new Error("Live smoke contract failed");
   }
+  const out = process.argv[2] || "docs/evidence/live-smoke.json";
+  await mkdir(dirname(out), { recursive: true });
   await writeFile(
-    "docs/live-smoke-results.json",
+    out,
     JSON.stringify(
       { observedAt: new Date().toISOString(), syntheticInputs: true, results },
       null,

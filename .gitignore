@@ -9,3 +9,6 @@ test-results/
 coverage/
 *.tsbuildinfo
 .DS_Store
+
+# Next.js regenerates local coding-agent guidance.
+/AGENTS.md

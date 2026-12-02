@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
-import { writeFile } from "node:fs/promises";
+import { mkdir, writeFile } from "node:fs/promises";
+import { dirname } from "node:path";
 import clubs from "../data/clubs.json";
 import profiles from "../evaluation/profiles.json";
 
@@ -482,7 +483,8 @@ async function main() {
         `Completed ${results.length}/${cases.length}; ${failures} failures`,
       );
   }
-  const out = process.argv[2] || "docs/stress-results.json";
+  const out = process.argv[2] || "docs/evidence/stress-results.json";
+  await mkdir(dirname(out), { recursive: true });
   await writeFile(
     out,
     JSON.stringify(

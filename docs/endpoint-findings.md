@@ -1,6 +1,6 @@
 # Class endpoints: verified configuration
 
-Observed November 30, 2026 with authorized course credentials. All three `/v1/models` discovery requests returned HTTP 200 and the advertised models. Earlier access blockers are resolved; Git history retains the earlier investigation.
+Observed November 30, 2026 with authorized course credentials. All three `/v1/models` discovery requests returned HTTP 200 and the advertised models.
 
 | Role       | Base URL and route                              | Model                               | Observed response                                                                      |
 | ---------- | ----------------------------------------------- | ----------------------------------- | -------------------------------------------------------------------------------------- |
@@ -16,7 +16,7 @@ Chat uses `chat_template_kwargs: {enable_thinking:false}`, `response_format: {ty
 
 Document embeddings are cached per process and invalidated by endpoint/catalog changes. Provider timeouts, HTTP errors, empty output and invalid JSON fall back to the baseline. Invalid model output gets one correction attempt. Failure logs record only a category. Images are generated sequentially by an explicit development script, never per student request.
 
-Evidence: `live-smoke-results.json`, `embedding-smoke-results.json`, `evaluation-results.json`, and adjacent image prompt metadata. These establish observed operation, not guaranteed future uptime or comprehensive model quality.
+Evidence: the [current production HTTP report](evidence/stress-results.json) records live/fallback outcomes, and adjacent image metadata records generation provenance. Rerun `npm run test:live` or `npm run evaluate:live` with course credentials for fresh service checks.
 
 ## Documentation references
 

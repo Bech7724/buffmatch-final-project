@@ -1,6 +1,6 @@
 # Production HTTP checks
 
-The expanded 744-listing catalog passed **2,327/2,327 scenarios**. [Raw results](stress-catalog-expansion.json) record each case and actual live/fallback modes; [coverage and fixes](catalog-expansion.md) explain the expansion. These are HTTP scenarios, not manual student sessions or an independent quality study.
+The expanded 744-listing catalog passed **2,327/2,327 scenarios**. [Raw results](evidence/stress-results.json) record each case and actual live/fallback modes; [coverage and fixes](catalog-expansion.md) explain the expansion. These are HTTP scenarios, not manual student sessions or an independent quality study.
 
 ## Reproduce
 
@@ -14,7 +14,7 @@ npm start -- --port 3101
 # Terminal 2: offline app
 CLASS_CHAT_API_KEY='' CLASS_API_KEY='' npm start -- --port 3102
 # Terminal 3
-LIVE_APP_URL=http://127.0.0.1:3101 BASELINE_APP_URL=http://127.0.0.1:3102 npm run test:stress -- docs/stress-catalog-expansion.json
+LIVE_APP_URL=http://127.0.0.1:3101 BASELINE_APP_URL=http://127.0.0.1:3102 npm run test:stress -- docs/evidence/stress-results.json
 ```
 
 Run requests sequentially to the shared class provider. The script exits nonzero if a scenario fails. Total scenarios scale as `3 × catalog size + 95`.
@@ -31,8 +31,4 @@ Run requests sequentially to the shared class provider. The script exits nonzero
 
 Finder checks include distinct known IDs, permissible result counts, nonempty labeled explanations, expected top-three results where applicable, exclusions and honest no-fit handling. All-hidden and fewer-than-five states are checked separately.
 
-## Earlier evidence
-
-The original 35-record prototype has five retained runs: [187/200 before fixes](stress-before.json), then four clean reruns ([first](stress-pass-1.json), [second](stress-pass-2.json), [theme](stress-final.json), [artwork](stress-art-update.json)). They remain dated regression evidence; they do not describe current catalog size. [Browser observations](stress-browser-checks.json) separately record 33 named checks, including controlled local provider/image failures.
-
-These checks cannot establish perfect natural-language understanding, complete semantic grounding, every-device accessibility or continued source/provider availability.
+The current report is the retained submission evidence. Earlier prototype runs remain in Git history. These checks cannot establish perfect natural-language understanding, complete semantic grounding, every-device accessibility or continued source/provider availability.

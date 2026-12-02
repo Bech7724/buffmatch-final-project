@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import catalog from "../data/clubs.json";
 import guides from "../data/campus-guides.json";
-import audit from "../docs/catalog-expansion-audit.json";
+import audit from "../docs/evidence/catalog-audit.json";
 import { validateCatalog } from "../lib/catalog";
 import { lexicalCandidates } from "../lib/finder";
 

@@ -30,9 +30,9 @@ See [production HTTP checks](stress-testing.md) for the two-server catalog-wide 
 | Typecheck / build | Passed. Unknown detail IDs return 404. CI repeats install, audit, tests, typecheck, build and baseline evaluation. |
 | Dependency audit | No vulnerabilities reported in the December 1 check; advisories can change. |
 | Baseline evaluation | 12 fixed profiles: all 11 answerable profiles have an expected result in the top three; the intentional no-fit case has no direct matches. The evaluator fails on unmet expectations. |
-| Production HTTP matrix | 2,327/2,327 scenarios passed on the expanded catalog. [Recorded results](stress-catalog-expansion.json) include actual live/fallback modes. |
+| Production HTTP matrix | 2,327/2,327 scenarios passed on the expanded catalog. [Recorded results](evidence/stress-results.json) include actual live/fallback modes. |
 | Public deployment | All 744 detail routes and 102 unique illustration URLs returned successfully during the expanded release audit. A hosted Finder request returned five distinct options in live mode and respected exclusions. |
-| Browser review | Quiz multi-select/Back/reset, chat reset, save/compare, hide/restore, filters/pagination, detail/share/reload and responsive layouts were exercised. Historical [33 named checks](stress-browser-checks.json) retain the controlled fault-injection observations. This is not full accessibility certification. |
+| Browser review | Quiz multi-select/Back/reset, chat reset, save/compare, hide/restore, filters/pagination, detail/share/reload and responsive layouts were exercised. This is not full accessibility certification. |
 
 [Coverage and source limits](catalog-expansion.md) explain the directory snapshot. Source comparison used course-assisted drafting/review and targeted manual review; it was not an independent human validation of every statement. Generated explanation screening is heuristic.
 
@@ -56,4 +56,4 @@ Illustrations retain adjacent prompt/model/hash provenance. Original covers reco
 
 ## Final handoff
 
-Use the [source export procedure](group-handoff.md) for the latest merged main. Extract without credentials or build folders and rerun the checks. An older archive's test result does not certify a newer export. Submission, rehearsal and remaining team confirmations are tracked in the [assignment checklist](rubric-checklist.md).
+Use the [source export procedure](group-handoff.md) for the latest merged main. Extract without credentials or build folders and rerun the checks. An older archive's test result does not certify a newer export. Submission, rehearsal and remaining team confirmations are tracked in the [team handoff](group-handoff.md).
