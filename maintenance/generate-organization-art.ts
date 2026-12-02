@@ -2,9 +2,9 @@ import { access, mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 import { createHash } from "node:crypto";
-import { validateCatalog } from "../lib/catalog";
-import { decodeGeneratedPng } from "../lib/image";
-import { artPrompt, IMAGE_SIZE, PROMPT_VERSION } from "./art-prompts";
+import { validateCatalog } from "../application-logic/organization-catalog";
+import { decodeGeneratedPng } from "../application-logic/artwork-processing";
+import { artPrompt, IMAGE_SIZE, PROMPT_VERSION } from "./illustration-prompts";
 
 // Course 9006 only; public subjects, never student text. --all resumes; --club explicitly regenerates one.
 async function main() {
@@ -14,7 +14,7 @@ async function main() {
     throw new Error(
       "Usage: npm run generate:art -- --all OR --club=verified-club-id",
     );
-  const catalogPath = path.join(process.cwd(), "data", "clubs.json");
+  const catalogPath = path.join(process.cwd(), "organization-data", "campus-organizations.json");
   const load = async () =>
     validateCatalog(JSON.parse(await readFile(catalogPath, "utf8")));
   const clubs = (await load()).filter(

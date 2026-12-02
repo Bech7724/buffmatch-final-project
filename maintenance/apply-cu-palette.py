@@ -3,8 +3,8 @@
 Keeps each generated image exactly as composed and only remaps colors:
 mustard/gold areas -> CU Gold (#CFB87C); every other color -> a brightness-preserving
 warm grey (greens become charcoal/black, terracotta grey, cream off-white).
-No model call is made. Usage: python3 scripts/recolor-art.py public/art public/art
-(then update each <id>-v4.json sha256; see tests/image.test.ts).
+No model call is made. Usage: python3 maintenance/apply-cu-palette.py public/art public/art
+(then update each <id>-v4.json sha256; see validation/artwork-validation.test.ts).
 """
 # Requires: pip install pillow numpy matplotlib
 import sys, glob, os

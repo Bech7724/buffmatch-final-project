@@ -1,4 +1,4 @@
-import type { Club } from "../lib/ranking";
+import type { Club } from "../application-logic/recommendation-ranking";
 
 // Version 4 uses pictorial objects/settings without club names, lettering or people.
 export const PROMPT_VERSION = "v4";

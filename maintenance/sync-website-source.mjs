@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 const source = fileURLToPath(new URL("../", import.meta.url));
 if (!process.argv[2])
   throw new Error(
-    "Usage: node scripts/sync-hosted-source.mjs /path/to/Sites-checkout",
+    "Usage: node maintenance/sync-website-source.mjs /path/to/Sites-checkout",
   );
 const target = path.resolve(process.argv[2]);
 if (
@@ -27,19 +27,23 @@ const knownMain = 'main: "./worker/index.ts"';
 const newMain = 'main: "./worker/buffmatch.mjs"';
 if (!config.includes(knownMain) && !config.includes(newMain))
   throw new Error("Review the Site's Worker configuration before syncing.");
-for (const directory of ["app", "data", "public"]) {
+for (const directory of ["app", "application-logic", "organization-data", "public"]) {
   await rm(path.join(target, directory), { recursive: true, force: true });
   await cp(path.join(source, directory), path.join(target, directory), {
     recursive: true,
   });
 }
-// Preserve the framework's helper modules in the hosted lib directory.
-await cp(path.join(source, "lib"), path.join(target, "lib"), {
-  recursive: true,
-});
+// Remove only BuffMatch's legacy paths; retain the hosting framework's lib helpers.
+for (const file of [
+  "data/clubs.json", "data/art-topics.json", "data/campus-guides.json",
+  ...["catalog", "constraints", "discovery", "embedding", "finder", "grounding",
+    "image", "navigation", "preferences", "ranking", "storage"].map((name) => `lib/${name}.ts`),
+]) {
+  await rm(path.join(target, file), { force: true });
+}
 await mkdir(path.join(target, "worker"), { recursive: true });
 await cp(
-  path.join(source, "hosting/worker.mjs"),
+  path.join(source, "maintenance/website-worker.mjs"),
   path.join(target, "worker/buffmatch.mjs"),
 );
 await writeFile(configPath, config.replace(knownMain, newMain));

@@ -1,8 +1,8 @@
 import { writeFile, mkdir, access } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import sharp from "sharp";
-import topics from "../data/art-topics.json";
-import { decodeGeneratedPng } from "../lib/image";
+import topics from "../organization-data/illustration-topics.json";
+import { decodeGeneratedPng } from "../application-logic/artwork-processing";
 
 // Development only. These shared topic covers are not official club images.
 async function main() {
