@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import BuffMatch from "../../BuffMatch";
-import { loadClubs } from "../../../lib/catalog";
-import { readLocation } from "../../../lib/navigation";
+import { loadClubs } from "../../../application-logic/organization-catalog";
+import { readLocation } from "../../../application-logic/page-navigation";
 export const dynamic = "force-dynamic";
 export default async function ClubPage({
   params,
