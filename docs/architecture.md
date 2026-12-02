@@ -24,13 +24,13 @@ Browse retains keyword/category/interest/type results, with URL-backed paginatio
 
 Expanded descriptions/highlights are public-mission paraphrases reviewed for unsupported claims. Named contacts, emails and listing caveats come directly from public BuffConnect rows. Missing member counts and meeting details stay unknown. A directory listing is not proof of current registration, meetings or eligibility.
 
-Individual and shared topic illustrations are cached WebP files generated through class 9006. The UI identifies shared topic covers, and `data/art-topics.json` holds their subjects. Individual pictorial subjects remain in `scripts/art-prompts.ts`. Metadata includes prompt, model, endpoint, hash and provenance. Imported artwork references its original source commit rather than inventing exact generation timestamps. The generator converts returned PNGs to compact WebP. Illustrations are text-free and explicitly labeled as generated rather than real event photos. The stable ClubArtwork component handles image load failures.
+Individual and shared topic illustrations are cached WebP files generated through class 9006. The UI identifies shared topic covers, and `organization-data/illustration-topics.json` holds their subjects. Individual pictorial subjects remain in `maintenance/illustration-prompts.ts`. Metadata includes prompt, model, endpoint, hash and provenance. Imported artwork references its original source commit rather than inventing exact generation timestamps. The generator converts returned PNGs to compact WebP. Illustrations are text-free and explicitly labeled as generated rather than real event photos. The stable ClubArtwork component handles image load failures.
 
 ## Service and security boundary
 
 Separate chat, embedding and image credentials are supported in gitignored `.env.local`, with a shared-key fallback. No secret uses `NEXT_PUBLIC_*`. Port 9000 is reserved for Hermes and unused. The course handout specifies HTTP endpoints; use its intended network and avoid sensitive personal data. The [public deployment](deployment.md) uses a Sites/Vinext Worker compatibility build, server-side secrets and a best-effort per-instance request cap. The local project still runs with Next.js.
 
-Current service outcomes are recorded in the [production HTTP report](evidence/stress-results.json). Inputs are fictional, and passing checks do not guarantee future provider availability.
+Current service outcomes are recorded in the [production HTTP report](../validation/http-results.json). Inputs are fictional, and passing checks do not guarantee future provider availability.
 
 ## Navigation and accessibility
 

@@ -45,6 +45,6 @@ A prepared artifact does not establish submission. [User guide](user-guide.md), 
 
 The assignment requires an accessible repository, a runnable compressed source export with current README/documentation, a final PDF/PPTX deck, the 10–12 minute presentation, and individual peer evaluations. Non-course API testing keys are required only if applicable and belong in Canvas, never Git.
 
-The deck covers framing, app demonstration, coding tools/models, app stack, sources, build/testing, contributions, lessons and limitations. Its current [demo screenshots](screenshots/README.md) retain capture provenance. The [test report](evidence/stress-results.json) and [catalog audit](evidence/catalog-audit.json) provide the retained supporting evidence.
+The deck covers framing, app demonstration, coding tools/models, app stack, sources, build/testing, contributions, lessons and limitations. Its current [demo screenshots](screenshots/README.md) retain capture provenance. The [test report](../validation/http-results.json) and [catalog audit](../organization-data/source-audit.json) provide the retained supporting evidence.
 
 The proposal initially considered Python/Streamlit/SQLite; the implemented Next.js/React/TypeScript app uses a read-only JSON catalog. The team-requested expansion now covers 744 listings with programs/resources labeled separately. Optional audio was not required or implemented. Preparation does not establish Canvas submission or rehearsal.
