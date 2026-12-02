@@ -11022,7 +11022,7 @@
   {
     "id": "end-overdose-at-cu-boulder",
     "name": "End Overdose at CU Boulder",
-    "description": "Ends drug-related overdoses through medical intervention, resource distribution, and education. It is a branch of a Los Angeles based 501c3 nonprofit.",
+    "description": "Aims to prevent drug-related overdoses through education, resource distribution and awareness of overdose response. The group is affiliated with the End Overdose nonprofit.",
     "category": "Community Service & Engagement",
     "entryType": "Student organization",
     "interestTags": [
@@ -11053,7 +11053,7 @@
     "imageTopic": "service",
     "imagePath": "/art/topic-service-v1.webp",
     "directoryId": "35703",
-    "detailedDescription": "Ends drug-related overdoses through medical intervention, resource distribution, and education. It is a branch of a Los Angeles based 501c3 nonprofit."
+    "detailedDescription": "Aims to prevent drug-related overdoses through education, resource distribution and awareness of overdose response. The group is affiliated with the End Overdose nonprofit."
   },
   {
     "id": "engineering-academic-success-programs-events",
@@ -12332,7 +12332,7 @@
   {
     "id": "girl-gains-at-cu",
     "name": "Girl Gains at CU",
-    "description": "Girl Gains at CU promotes female weightlifting and empowers women of all fitness levels. It aims to provide a judgment-community for strength training.",
+    "description": "Girl Gains at CU promotes female weightlifting and a supportive strength-training community for women across fitness levels.",
     "category": "Recreation, Fitness, & Wellness",
     "entryType": "Student organization",
     "interestTags": [
@@ -12363,7 +12363,7 @@
     "imageTopic": "weights",
     "imagePath": "/art/topic-weights-v1.webp",
     "directoryId": "36101",
-    "detailedDescription": "Girl Gains at CU promotes female weightlifting and empowers women of all fitness levels. It aims to provide a judgment-community for strength training."
+    "detailedDescription": "Girl Gains at CU promotes female weightlifting and a supportive strength-training community for women across fitness levels."
   },
   {
     "id": "girls-run-the-world",
@@ -15894,12 +15894,13 @@
     "contactNames": [],
     "contactUrl": "https://buffconnect.colorado.edu/club_signup?search=Law+-+Black+Bear+Class",
     "memberCount": null,
-    "listingStatus": "Public BuffConnect listing; confirm current activity",
+    "listingStatus": "Cohort-specific directory listing; current activity not confirmed",
     "joiningInfo": "Check the official page for current participation, eligibility, registration, fees and contact details.",
     "imageTopic": "campus",
     "imagePath": "/art/topic-campus-v1.webp",
     "directoryId": "35551",
-    "detailedDescription": "Serves as a student organization for the Class of 2025 and others interested in studying law. Led by elected officers, it supports students pursuing legal education at the university."
+    "detailedDescription": "Serves as a student organization for the Class of 2025 and others interested in studying law. Led by elected officers, it supports students pursuing legal education at the university.",
+    "audience": "Law-school cohort entry. Confirm the named class, current activity and participation eligibility with the law school."
   },
   {
     "id": "law-prairie-dog-class",
@@ -15924,12 +15925,13 @@
     "contactNames": [],
     "contactUrl": "https://buffconnect.colorado.edu/club_signup?search=Law+-+Prairie+Dog+Class",
     "memberCount": null,
-    "listingStatus": "Public BuffConnect listing; confirm current activity",
+    "listingStatus": "Cohort-specific directory listing; current activity not confirmed",
     "joiningInfo": "Check the official page for current participation, eligibility, registration, fees and contact details.",
     "imageTopic": "campus",
     "imagePath": "/art/topic-campus-v1.webp",
     "directoryId": "36140",
-    "detailedDescription": "Supports the Class of 2026 at the Law School. The organization serves this specific cohort of students within the academic program."
+    "detailedDescription": "Supports the Class of 2026 at the Law School. The organization serves this specific cohort of students within the academic program.",
+    "audience": "Law-school cohort entry. Confirm the named class, current activity and participation eligibility with the law school."
   },
   {
     "id": "law-wolf-class",
@@ -15955,12 +15957,13 @@
     "contactNames": [],
     "contactUrl": "https://buffconnect.colorado.edu/club_signup?search=Law+-+Wolf+Class",
     "memberCount": null,
-    "listingStatus": "Public BuffConnect listing; confirm current activity",
+    "listingStatus": "Cohort-specific directory listing; current activity not confirmed",
     "joiningInfo": "Check the official page for current participation, eligibility, registration, fees and contact details.",
     "imageTopic": "campus",
     "imagePath": "/art/topic-campus-v1.webp",
     "directoryId": "36139",
-    "detailedDescription": "Improves the experience of the Class of 2027 at CU Law. The organization focuses on enhancing the academic and social environment for this specific student cohort."
+    "detailedDescription": "Improves the experience of the Class of 2027 at CU Law. The organization focuses on enhancing the academic and social environment for this specific student cohort.",
+    "audience": "Law-school cohort entry. Confirm the named class, current activity and participation eligibility with the law school."
   },
   {
     "id": "leadership-at-cu-boulder",
@@ -24531,7 +24534,7 @@
   {
     "id": "turning-point-usa-at-the-university-of-colorado-boulder",
     "name": "Turning Point USA at the University of Colorado Boulder",
-    "description": "The group promotes markets, limited government, and fiscal responsibility to students. It achieves these goals through meetings, tabling, activism events, and bringing speakers to campus.",
+    "description": "The group promotes free markets, limited government and fiscal responsibility through student meetings, tabling, activism events and campus speakers.",
     "category": "Government & Politics",
     "entryType": "Student organization",
     "interestTags": [
@@ -24560,7 +24563,7 @@
     "imageTopic": "leadership",
     "imagePath": "/art/topic-leadership-v1.webp",
     "directoryId": "35940",
-    "detailedDescription": "The group promotes markets, limited government, and fiscal responsibility to students. It achieves these goals through meetings, tabling, activism events, and bringing speakers to campus."
+    "detailedDescription": "The group promotes free markets, limited government and fiscal responsibility through student meetings, tabling, activism events and campus speakers."
   },
   {
     "id": "u-s-peace-corps",
@@ -24858,7 +24861,7 @@
   {
     "id": "university-of-colorado-boulder-chapter-of-society-of-professional-journalists",
     "name": "University of Colorado Boulder Chapter of Society of Professional Journalists",
-    "description": "The Society of Professional Journalists chapter promotes a press and protects the First Amendment. The organization stimulates ethical journalism standards and fosters excellence among student journalists.",
+    "description": "Supports freedom of the press, First Amendment protections and ethical journalism through a student chapter of the Society of Professional Journalists.",
     "category": "Humanities, Writing and Publications",
     "entryType": "Student organization",
     "interestTags": [
@@ -24887,7 +24890,7 @@
     "imageTopic": "writing",
     "imagePath": "/art/topic-writing-v1.webp",
     "directoryId": "36302",
-    "detailedDescription": "The Society of Professional Journalists chapter promotes a press and protects the First Amendment. The organization stimulates ethical journalism standards and fosters excellence among student journalists."
+    "detailedDescription": "Supports freedom of the press, First Amendment protections and ethical journalism through a student chapter of the Society of Professional Journalists."
   },
   {
     "id": "university-of-colorado-boulder-engineering-council",
@@ -25182,7 +25185,7 @@
   {
     "id": "vaw-global-health-alliances-cu-boulder-chapter",
     "name": "VAW Global Health Alliances CU Boulder Chapter",
-    "description": "VAW advances global health interests by promoting health philanthropy and providing medical access abroad. Students gain first-hand medical knowledge through international volunteer work.",
+    "description": "Connects students interested in medicine and global health with international volunteer experiences and health-focused philanthropy.",
     "category": "Community Service & Engagement",
     "entryType": "Student organization",
     "interestTags": [
@@ -25214,7 +25217,7 @@
     "imageTopic": "service",
     "imagePath": "/art/topic-service-v1.webp",
     "directoryId": "35954",
-    "detailedDescription": "VAW advances global health interests by promoting health philanthropy and providing medical access abroad. Students gain first-hand medical knowledge through international volunteer work."
+    "detailedDescription": "Connects students interested in medicine and global health with international volunteer experiences and health-focused philanthropy."
   },
   {
     "id": "verve-collisionz",

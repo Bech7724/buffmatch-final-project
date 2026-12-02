@@ -4,6 +4,7 @@ import {
   validateFinderResponse,
   lexicalCandidates,
   conversationCandidates,
+  quizSearchText,
 } from "../lib/finder";
 import type { Club } from "../lib/ranking";
 import catalog from "../data/clubs.json";
@@ -28,6 +29,12 @@ const clubs = [
   c("music", "Students meet people while playing in music ensembles."),
 ];
 test("retrieval finds catalog records without inventing new clubs", () => {
+  const quizText = quizSearchText({ interests: ["Climbing", "Ceramics"], goals: [] },
+    "Recommend clubs based on my quiz answers and optional written response.");
+  assert.equal(quizText, "Climbing\nCeramics");
+  assert.ok(!lexicalCandidates(catalog, quizText).some((club) => club.id === "cu-quiz-bowl"));
+  assert.ok(quizSearchText({ interests: [], goals: [] }, "I want Quiz Bowl").includes("Quiz Bowl"));
+
   assert.equal(
     lexicalCandidates(clubs, "I love hiking outdoors")[0]?.id,
     "outdoor",

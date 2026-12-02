@@ -1,5 +1,24 @@
-import type { Club } from "./ranking";
+import type { Club, Preferences } from "./ranking";
 import { positiveQueryText } from "./constraints";
+
+/** Keep quiz UI instructions out of topic retrieval while preserving student replies. */
+export function quizSearchText(
+  preferences: Preferences,
+  ...messages: string[]
+): string {
+  const replies = messages
+    .flatMap((message) => message.split("\n"))
+    .filter((line) =>
+      !/^Recommend clubs based on my quiz answers and (?:optional )?written response\.$/i.test(line.trim()),
+    );
+  return [
+    ...preferences.interests,
+    ...preferences.goals,
+    ...(preferences.activities || []),
+    preferences.written || "",
+    ...replies,
+  ].filter(Boolean).join("\n");
+}
 
 const STOP = new Set([
   "a",

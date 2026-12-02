@@ -1,33 +1,24 @@
 # Final proofing
 
-The final catalog expansion is documented in [coverage and link issues](catalog-expansion.md). Current checks cover 744 source-backed listings, 38 supplied source guides, 102 cached illustrations, 59 automated tests and a 2,327/2,327 production HTTP matrix. Contacts and missing facts are distinguished from discovery metadata; the complete directory snapshot is not a guarantee of current activity.
+Reviewed December 1, 2026. The current release contains **744 source-backed listings**, including 620 distinct BuffConnect records, plus 38 supplied source guides and 102 cached illustrations. Listing types distinguish clubs from programs, resources, events and cohort communities. [Coverage and link issues](catalog-expansion.md) record scope and unresolved destinations.
 
-The native presentation and PDF now show the expanded coverage and final test figures. Six affected speaker-note sections were updated and verified after reload. Team contributions were preserved.
+## Facts and consistency
 
-## Earlier prototype proofing
+- Descriptions summarize public source text; contacts appear only when published. No membership total, meeting schedule or commitment is invented to fill a blank.
+- Directory inclusion does not prove current activity or open eligibility. Cohort-specific and graduate opportunities carry audience caveats.
+- Course-assisted source comparison and targeted manual review corrected overstatements and damaged paraphrases. These are bounded checks, not a claim that every statement was independently human-validated.
+- Generated match reasons use supplied candidate IDs and descriptions/tags. Risk screening replaces unsupported factual and time-fit claims, but cannot prove complete semantic grounding.
+- All covers are labeled AI illustrations, with adjacent prompt/model/hash provenance. Shared topic covers are not unique club photographs or official artwork.
+- The README, app and native deck describe the same catalog, runtime services and test scope. The final exported PDF and source package should be identified by their recorded hashes; old exports are historical.
 
-## Catalog and claims
+## Verification
 
-All 35 source URLs returned HTTP 200, with exact catalog names and all stored public contact names/emails present in returned text. [Per-club results](source-recheck.json) record this bounded check.
+The release passed 59 automated tests, typecheck, production build, baseline evaluation and dependency audit. The expanded HTTP matrix passed 2,327/2,327 scenarios; all 744 public detail routes and 102 unique illustration URLs were reachable during release checking. See [testing](testing.md), [raw matrix](stress-catalog-expansion.json) and [deployment](deployment.md) for methods and limits.
 
-A separate review compared all 35 short/expanded descriptions and activity highlights with the captured public Mission text. Three overstatements were corrected:
+The native deck uses the CU gold/black theme, distinguishes 744 listings from active clubs, and labels test evidence as scenario checks. Its demo screenshots must come from the current public deployment, with capture provenance in the slide notes. Team contributions remain the team's account.
 
-- CU Mock Trial: removed an unsupported claim of national-tournament participation.
-- Advancing Indigenous People in STEM: replaced broad formal membership eligibility with the source's narrower welcome for people pursuing STEM, with or without tribal affiliation.
-- American Society of Civil Engineers: distinguished a welcome for all majors from guaranteed participation eligibility.
+## Model and submission limits
 
-[Data provenance](data-sources.md) links every club to its source. Verification dates were not advanced based solely on text presence. Current activity, registration, membership totals, schedules and eligibility are not established by this audit. Editorial tags are discovery heuristics.
+[Endpoint findings](endpoint-findings.md) record verified runtime model IDs. Coding-tool history is separate: Claude Opus 5.5 is team-reported, Codex uses GPT-6 in this session, and the earlier Hermes model behind the course endpoints was not recorded. The reported Claude name is not an independently verified session log, and an exact earlier Hermes model cannot be inferred from endpoint access.
 
-## Model and evidence claims
-
-Names, links and contacts are catalog data. Generated recommendation explanations are separately constrained and screened, but the risk guard cannot prove complete semantic grounding. Illustrations are labeled AI representations, not photographs or official club artwork.
-
-[Testing](testing.md) distinguishes 53 automated tests, 1,000 recorded HTTP scenario executions, actual live/fallback modes and browser observations. It does not describe those scenarios as 800 manual sessions or an independent user study. [Endpoint findings](endpoint-findings.md) records observed runtime model IDs; The handoff records reported Claude Opus 5.5, Codex GPT-6 for this session, and Hermes using course endpoints. The earlier Hermes model ID remains unrecorded.
-
-## Handoff limits
-
-The team confirmed proposal approval and instructor repository access on December 1, 2026. The [assignment checklist](rubric-checklist.md) retains any borrowed design references, the unrecorded Hermes model ID, rehearsal, Canvas submission and individual peer evaluations as remaining items. Canvas upload is pending.
-
-## Latest artwork and public deployment check
-
-Adam’s recolored/upscaled artwork and fitted frames passed an additional 200/200 production scenarios. All 35 public detail pages and all 35 artwork URLs returned successfully on the hosted app. A real hosted Finder request returned five distinct clubs in live mode and respected its exclusion. A 320px filter-width overflow was corrected, and the image-size check now supports both recorded post-processing and fresh original-size generations. See [hosting](deployment.md) and [testing](testing.md).
+The team confirmed proposal approval and instructor repository access. Rehearsal, Canvas upload, individual peer evaluations, any borrowed design references and the unrecorded historical Hermes model remain team items in the [assignment checklist](rubric-checklist.md). Passing checks does not guarantee a grade or future external availability.

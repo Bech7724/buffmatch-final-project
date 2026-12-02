@@ -25,7 +25,7 @@ import {
   type Preferences,
   type Match,
 } from "../lib/ranking";
-import { conversationCandidates } from "../lib/finder";
+import { conversationCandidates, quizSearchText } from "../lib/finder";
 import { filterClubs, discoveryPage, PAGE_SIZE } from "../lib/discovery";
 import { eligibleClubs } from "../lib/constraints";
 import { availableActivities } from "../lib/preferences";
@@ -558,10 +558,10 @@ export default function BuffMatch({
   const boardMatches = quizResults
     ? recomposed(
         quizResults.matches,
-        quizHistory
-          .filter((turn) => turn.role === "user")
-          .map((turn) => turn.content)
-          .join("\n"),
+        quizSearchText(
+          preferences,
+          ...quizHistory.filter((turn) => turn.role === "user").map((turn) => turn.content),
+        ),
       )
     : localMatches;
   const chosenContext = chosen

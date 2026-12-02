@@ -45,7 +45,7 @@ npm run evaluate:baseline
 npm audit --audit-level=high
 ```
 
-The regression suite has 59 tests, including full-catalog name discovery, pagination and bounded embedding batches. The expanded 744-listing matrix passed **2,327/2,327** scenarios, with 39 live responses and one safe fallback among 40 live-configured requests. Historical prototype evidence contains five 200-scenario passes: an initial 187/200, then four 200/200 reruns. These are HTTP scenarios, not 1,000 manual user sessions. See [testing and limits](docs/testing.md) for dates, live/fallback modes and reproduction steps.
+The regression suite has 59 tests, including full-catalog name discovery, pagination and bounded embedding batches. The expanded 744-listing matrix passed **2,327/2,327** scenarios, with 38 live responses and two safe fallbacks among 40 live-configured requests. These are HTTP scenarios, not manual student sessions. See [testing and limits](docs/testing.md) for dates, live/fallback modes and reproduction steps.
 
 ## Navigate the repository
 
