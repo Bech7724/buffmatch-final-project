@@ -15,6 +15,7 @@ const aliases: [RegExp, RegExp][] = [
   [/\bcompetiti(?:ve|on|ons)\b/, /competiti|compete/],
   [/\b(?:ai|machine learning)\b/, /artificial intelligence/],
   [/\bpottery\b/, /ceramic/],
+  [/\bclimb(?:ing|ers?|s)?\b/, /\bclimb(?:ing|ers?|s)?\b/],
   [/\b(?:music|singing)\b/, /choral|music|conducting/],
   [/\b(?:outdoor|outdoors)\b/, /outdoor|climbing|garden|stargazing/],
 ];

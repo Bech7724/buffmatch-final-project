@@ -45,6 +45,7 @@ See [production HTTP checks](stress-testing.md) for the two-server catalog-wide 
 | Sparse/no-fit searches returned too few results | Return five distinct permissible options when available; label related/exploration options. Never reintroduce excluded entries to reach five. |
 | Negations, changed preferences and short follow-ups lost intent | Chronological constraints, protected exact names, topic synonyms and current-message-first retrieval. |
 | Quiz scaffolding accidentally matched Quiz Bowl | Only selected topics, written answers and actual refinement replies enter quiz topic retrieval/composition. A real Quiz Bowl request remains searchable. |
+| “Not climbing” still allowed CU Climbing Team as an alternative | Match the topic across “Climbing,” “Rock Climbing” and climber wording; apply the exclusion to matches and alternatives while allowing later preference changes. |
 | AI claimed an unpublished schedule, price, membership count or time fit | Replace risky unsupported explanations with catalog-backed text, including low/flexible time-fit claims when commitment is unknown. |
 | Shortlist described as the whole catalog; chat quoted untyped quiz answers | Prompts distinguish up to eight retrieved records from the catalog and separate background preferences from chat messages. |
 | Provider responses were empty, malformed or had invalid IDs | Bounded validation/retry, valid-ID checks and labeled baseline fallback. Valid matches can include a short refinement question. |

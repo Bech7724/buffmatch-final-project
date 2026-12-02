@@ -21,6 +21,22 @@ test("explicit exclusions apply to matches and every filler recommendation", () 
   assert.equal(results.length, 5);
   assert.equal(results[0].club.id, alpine.id);
   assert.ok(results.every((m) => !excluded.has(m.club.id)));
+
+  const changedTopic =
+    "I like climbing and pottery. Avoid badminton.\nI want to learn AI and coding, not climbing.";
+  const directAI = clubs.filter((club) => [
+    "artificial-intelligence-student-association", "ai-development-club", "ai-club-at-cu-boulder",
+  ].includes(club.id)).map((club) => ({ club, score: 1, reason: club.description }));
+  const withoutClimbing = completeRecommendations(clubs, directAI, 5, { text: changedTopic });
+  assert.equal(withoutClimbing.length, 5);
+  assert.ok(withoutClimbing.every(({ club }) => !/climb/i.test([club.name, ...club.interestTags].join(" "))));
+  for (const phrase of ["not climbing", "Avoid climbing", "Do not suggest rock climbing"]) {
+    const hidden = excludedClubIds(clubs, phrase);
+    assert.ok(hidden.has("alpine-club-at-cu"), phrase);
+    assert.ok(hidden.has("cu-climbing-team"), phrase);
+  }
+  assert.ok(!excludedClubIds(clubs, "No climbing. Actually, I want climbing now.").has("cu-climbing-team"));
+
 });
 
 test("uncertainty does not hide clubs and dismissed IDs cannot be reintroduced", () => {
