@@ -1,4 +1,4 @@
-import type { Club, Preferences } from "./ranking";
+import type { Club, Preferences } from "./recommendation-ranking";
 
 const EMPTY: Preferences = {
   interests: [],

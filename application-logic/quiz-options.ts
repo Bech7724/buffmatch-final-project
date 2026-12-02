@@ -1,4 +1,4 @@
-import type { Club } from "./ranking";
+import type { Club } from "./recommendation-ranking";
 export function availableActivities(clubs: Club[]): string[] {
   return [...new Set(clubs.flatMap((club) => club.activityTags))].sort((a, b) =>
     a.localeCompare(b),

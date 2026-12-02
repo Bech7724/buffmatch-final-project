@@ -1,6 +1,6 @@
-import bundledCatalog from "../data/clubs.json";
-import type { Club } from "./ranking";
-import topics from "../data/art-topics.json";
+import bundledCatalog from "../organization-data/campus-organizations.json";
+import type { Club } from "./recommendation-ranking";
+import topics from "../organization-data/illustration-topics.json";
 
 export function validateCatalog(input: unknown): Club[] {
   if (!Array.isArray(input)) throw new Error("Catalog must be an array");

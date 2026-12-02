@@ -1,4 +1,4 @@
-import { eligibleClubs, positiveQueryText } from "./constraints";
+import { eligibleClubs, positiveQueryText } from "./preference-exclusions";
 export type Club = {
   id: string;
   name: string;

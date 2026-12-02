@@ -1,5 +1,5 @@
-import type { Club, Preferences } from "./ranking";
-import { rankClubs } from "./ranking";
+import type { Club, Preferences } from "./recommendation-ranking";
+import { rankClubs } from "./recommendation-ranking";
 
 /** Replace unsupported high-risk factual claims with a catalog-backed explanation. */
 export function groundedExplanation(

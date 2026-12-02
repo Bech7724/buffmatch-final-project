@@ -1,4 +1,4 @@
-import type { Club } from "./ranking";
+import type { Club } from "./recommendation-ranking";
 export function filterClubs(
   clubs: Club[],
   query: string,

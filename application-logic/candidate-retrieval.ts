@@ -1,5 +1,5 @@
-import type { Club, Preferences } from "./ranking";
-import { positiveQueryText } from "./constraints";
+import type { Club, Preferences } from "./recommendation-ranking";
+import { positiveQueryText } from "./preference-exclusions";
 
 /** Keep quiz UI instructions out of topic retrieval while preserving student replies. */
 export function quizSearchText(
