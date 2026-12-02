@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import clubs from "../data/clubs.json";
-import { eligibleClubs, excludedClubIds } from "../lib/constraints";
-import { completeRecommendations, recommendClubs } from "../lib/ranking";
+import clubs from "../organization-data/campus-organizations.json";
+import { eligibleClubs, excludedClubIds } from "../application-logic/preference-exclusions";
+import { completeRecommendations, recommendClubs } from "../application-logic/recommendation-ranking";
 
 const request =
   "I want outdoor rock climbing. Do not suggest badminton or religious clubs.";

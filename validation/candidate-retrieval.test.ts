@@ -5,9 +5,9 @@ import {
   lexicalCandidates,
   conversationCandidates,
   quizSearchText,
-} from "../lib/finder";
-import type { Club } from "../lib/ranking";
-import catalog from "../data/clubs.json";
+} from "../application-logic/candidate-retrieval";
+import type { Club } from "../application-logic/recommendation-ranking";
+import catalog from "../organization-data/campus-organizations.json";
 const c = (id: string, description: string): Club => ({
   id,
   name: id,

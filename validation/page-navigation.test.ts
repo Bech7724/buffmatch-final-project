@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readLocation, locationPath, safeReturnPath } from "../lib/navigation";
+import { readLocation, locationPath, safeReturnPath } from "../application-logic/page-navigation";
 test("club detail and filtered discovery survive a URL round trip", () => {
   const browse = readLocation(
     new URL(

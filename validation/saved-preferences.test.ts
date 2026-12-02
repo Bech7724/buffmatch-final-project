@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { parsePreferences, parseSavedIds } from "../lib/storage";
-import clubs from "../data/clubs.json";
+import { parsePreferences, parseSavedIds } from "../application-logic/browser-storage";
+import clubs from "../organization-data/campus-organizations.json";
 
 test("corrupt or stale saved IDs do not break cards or inflate the saved count", () => {
   const id = clubs[0].id;

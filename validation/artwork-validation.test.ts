@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { decodeGeneratedPng } from "../lib/image";
+import { decodeGeneratedPng } from "../application-logic/artwork-processing";
 const tinyPng = Buffer.from(
   "89504e470d0a1a0a0000000d49484452000000010000000108060000001f15c4890000000a49444154789c636000020000050001a5f645400000000049454e44ae426082",
   "hex",
@@ -35,10 +35,10 @@ test("art falls back to the labeled placeholder when there is no image or it fai
   });
 });
 
-import { artPrompt, ART_SUBJECTS, IMAGE_SIZE } from "../scripts/art-prompts";
-import catalog from "../data/clubs.json";
-import topics from "../data/art-topics.json";
-import type { Club } from "../lib/ranking";
+import { artPrompt, ART_SUBJECTS, IMAGE_SIZE } from "../maintenance/illustration-prompts";
+import catalog from "../organization-data/campus-organizations.json";
+import topics from "../organization-data/illustration-topics.json";
+import type { Club } from "../application-logic/recommendation-ranking";
 test("each listing has either its individual art subject or a named topic cover", () => {
   for (const club of catalog as Club[]) {
     if (club.imageTopic) {

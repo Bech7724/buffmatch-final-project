@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
-import clubs from "../data/clubs.json";
-import profiles from "../evaluation/profiles.json";
+import clubs from "../organization-data/campus-organizations.json";
+import profiles from "./student-profiles.json";
 
 // Fixed fictional inputs only. Exercise real production HTTP servers, not mocked app functions.
 // Start one server with course configuration and a second with both chat keys explicitly blank.
@@ -483,7 +483,7 @@ async function main() {
         `Completed ${results.length}/${cases.length}; ${failures} failures`,
       );
   }
-  const out = process.argv[2] || "docs/evidence/stress-results.json";
+  const out = process.argv[2] || "validation/http-results.json";
   await mkdir(dirname(out), { recursive: true });
   await writeFile(
     out,

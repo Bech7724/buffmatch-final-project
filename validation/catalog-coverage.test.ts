@@ -1,10 +1,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import catalog from "../data/clubs.json";
-import guides from "../data/campus-guides.json";
-import audit from "../docs/evidence/catalog-audit.json";
-import { validateCatalog } from "../lib/catalog";
-import { lexicalCandidates } from "../lib/finder";
+import catalog from "../organization-data/campus-organizations.json";
+import guides from "../organization-data/university-resources.json";
+import audit from "../organization-data/source-audit.json";
+import { validateCatalog } from "../application-logic/organization-catalog";
+import { lexicalCandidates } from "../application-logic/candidate-retrieval";
 
 test("catalog covers the complete audited directory with unique, source-backed records", () => {
   const records = validateCatalog(catalog);

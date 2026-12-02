@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises";
-import { validateCatalog } from "../lib/catalog";
-import { rankClubs, type Preferences } from "../lib/ranking";
+import { validateCatalog } from "../application-logic/organization-catalog";
+import { rankClubs, type Preferences } from "../application-logic/recommendation-ranking";
 
 type Profile = {
   id: string;
@@ -9,10 +9,10 @@ type Profile = {
 };
 async function main() {
   const catalog = validateCatalog(
-    JSON.parse(await readFile("data/clubs.json", "utf8")),
+    JSON.parse(await readFile("organization-data/campus-organizations.json", "utf8")),
   );
   const profiles = JSON.parse(
-    await readFile("evaluation/profiles.json", "utf8"),
+    await readFile("validation/student-profiles.json", "utf8"),
   ) as Profile[];
   if (profiles.length < 12)
     throw new Error("Expected at least 12 fixed profiles");

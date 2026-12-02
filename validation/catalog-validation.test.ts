@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { validateCatalog } from "../lib/catalog";
-import type { Club } from "../lib/ranking";
+import { validateCatalog } from "../application-logic/organization-catalog";
+import type { Club } from "../application-logic/recommendation-ranking";
 
 const valid: Club = {
   id: "climbing-club",

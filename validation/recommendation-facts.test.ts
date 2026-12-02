@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import clubs from "../data/clubs.json";
-import { groundedExplanation } from "../lib/grounding";
+import clubs from "../organization-data/campus-organizations.json";
+import { groundedExplanation } from "../application-logic/recommendation-facts";
 const alpine = clubs.find((c) => c.id === "alpine-club-at-cu")!;
 const prefs = { interests: ["Outdoors"], goals: [] };
 test("unsupported schedules, prices and member counts are replaced with catalog facts", () => {

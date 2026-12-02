@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { parseEmbeddingVectors, batchedEmbeddings } from "../lib/embedding";
+import { parseEmbeddingVectors, batchedEmbeddings } from "../application-logic/embedding-processing";
 
 test("v2 embed response accepts finite float vectors and exact batch size", () => {
   assert.deepEqual(

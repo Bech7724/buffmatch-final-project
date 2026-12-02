@@ -5,7 +5,7 @@ import {
   recommendClubs,
   completeRecommendations,
   type Club,
-} from "../lib/ranking";
+} from "../application-logic/recommendation-ranking";
 
 const club = (
   id: string,

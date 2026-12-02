@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { POST } from "../app/api/finder/route";
-import catalog from "../data/clubs.json";
+import catalog from "../organization-data/campus-organizations.json";
 
 test("finder keeps provider requests server-side and accepts only catalog IDs", async () => {
   const previousKey = process.env.CLASS_API_KEY;

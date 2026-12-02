@@ -70,7 +70,7 @@ async function main() {
     )
       throw new Error("Live smoke contract failed");
   }
-  const out = process.argv[2] || "docs/evidence/live-smoke.json";
+  const out = process.argv[2] || "validation/live-service-results.json";
   await mkdir(dirname(out), { recursive: true });
   await writeFile(
     out,

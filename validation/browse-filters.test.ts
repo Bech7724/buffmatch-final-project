@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { filterClubs, discoveryPage, PAGE_SIZE } from "../lib/discovery";
-import type { Club } from "../lib/ranking";
+import { filterClubs, discoveryPage, PAGE_SIZE } from "../application-logic/catalog-browsing";
+import type { Club } from "../application-logic/recommendation-ranking";
 const c = (name: string, category: string): Club => ({
   id: name,
   name,

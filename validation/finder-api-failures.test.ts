@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { POST } from "../app/api/finder/route";
-import clubs from "../data/clubs.json";
+import clubs from "../organization-data/campus-organizations.json";
 
 const send = (payload: unknown) =>
   POST(

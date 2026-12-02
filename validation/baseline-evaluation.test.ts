@@ -4,16 +4,16 @@ import { mkdtemp, mkdir, writeFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { spawnSync } from "node:child_process";
-import clubs from "../data/clubs.json";
+import clubs from "../organization-data/campus-organizations.json";
 
 test("baseline evaluation exits unsuccessfully when expected top-three hits regress", async () => {
   const dir = await mkdtemp(join(tmpdir(), "buffmatch-evaluation-"));
   try {
-    await mkdir(join(dir, "data"));
-    await mkdir(join(dir, "evaluation"));
-    await writeFile(join(dir, "data/clubs.json"), JSON.stringify(clubs));
+    await mkdir(join(dir, "organization-data"));
+    await mkdir(join(dir, "validation"));
+    await writeFile(join(dir, "organization-data/campus-organizations.json"), JSON.stringify(clubs));
     await writeFile(
-      join(dir, "evaluation/profiles.json"),
+      join(dir, "validation/student-profiles.json"),
       JSON.stringify(
         Array.from({ length: 12 }, (_, i) => ({
           id: `failure-${i}`,
@@ -26,7 +26,7 @@ test("baseline evaluation exits unsuccessfully when expected top-three hits regr
       process.execPath,
       [
         resolve("node_modules/tsx/dist/cli.mjs"),
-        resolve("scripts/evaluate-baseline.ts"),
+        resolve("validation/evaluate-baseline.ts"),
       ],
       { cwd: dir, encoding: "utf8" },
     );

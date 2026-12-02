@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { renderToStaticMarkup } from "react-dom/server";
 import BuffMatch from "../app/BuffMatch";
 import ClubCard from "../app/ClubCard";
-import clubs from "../data/clubs.json";
+import clubs from "../organization-data/campus-organizations.json";
 
 // Card content is rendered by a stable component, not recreated in BuffMatch's render.
 test("club card exposes an accessible saved state and official link", () => {

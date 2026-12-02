@@ -9,9 +9,9 @@ async function main() {
     pathToFileURL(path.join(root, "app/api/finder/route.ts")).href
   );
   const profiles = JSON.parse(
-    await fs.readFile("evaluation/profiles.json", "utf8"),
+    await fs.readFile("validation/student-profiles.json", "utf8"),
   );
-  const clubs = JSON.parse(await fs.readFile("data/clubs.json", "utf8"));
+  const clubs = JSON.parse(await fs.readFile("organization-data/campus-organizations.json", "utf8"));
   const known = new Set(clubs.map((c: any) => c.id));
   const extra = [
     {
@@ -104,7 +104,7 @@ async function main() {
       }),
     );
   }
-  const out = process.argv[2] || "docs/evidence/live-evaluation.json";
+  const out = process.argv[2] || "validation/ai-evaluation-results.json";
   if (
     rows.some(
       (row) =>

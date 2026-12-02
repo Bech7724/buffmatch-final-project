@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { availableActivities, hasCommitmentData } from "../lib/preferences";
-import type { Club } from "../lib/ranking";
+import { availableActivities, hasCommitmentData } from "../application-logic/quiz-options";
+import type { Club } from "../application-logic/recommendation-ranking";
 const base = {
   id: "a",
   name: "A",
