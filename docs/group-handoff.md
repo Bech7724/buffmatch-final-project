@@ -6,11 +6,11 @@ Presentation: **Friday, December 4, 2026 — Group A**. The [11-slide native dec
 
 | Member            | Contribution                                                            |
 | ----------------- | ----------------------------------------------------------------------- |
-| Jaxon Riley Combs | Idea creation, slide design and finalization, and most app fine-tuning. |
+| Jaxon Riley Combs | Idea creation, slide design and finalization, most app fine-tuning, and final GitHub refinement. |
 | Ben Chavez        | Initial app draft and GitHub organization.                              |
 | Seamus Podwoski   | Idea design and the initial slide draft.                                |
 | Jameson Davis     | Idea creation and some app fine-tuning.                                 |
-| Adam Birhane      | Ideas and team encouragement.                                           |
+| Adam Birhane      | Ideas, team encouragement, and GitHub tidying, as recorded in the team-updated deck.                                           |
 
 Here, app fine-tuning means application refinements; no model-training claim is made. These roles are the team's account, not an inference from agent commits.
 
