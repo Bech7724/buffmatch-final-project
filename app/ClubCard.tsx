@@ -1,6 +1,6 @@
 import { ArrowRight, ExternalLink, Heart, Sparkles } from "lucide-react";
 import ClubArtwork from "./ClubArtwork";
-import type { Club } from "../lib/ranking";
+import type { Club } from "../application-logic/recommendation-ranking";
 export type MatchKind = "match" | "similar" | "explore";
 export const matchLabel = (kind?: MatchKind) =>
   kind === "similar"

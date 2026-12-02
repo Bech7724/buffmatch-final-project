@@ -2,7 +2,7 @@
 
 [Open the public app](https://buffmatch-group-a.jaxonrileycombs.chatgpt.site).
 
-The local project runs with Next.js. The hosted copy uses the Sites Vinext compatibility build on Cloudflare Workers, with the same application, catalog and artwork. The hosting adapter lives in `hosting/worker.mjs`. It applies a best-effort limit of 60 Finder requests per IP per minute per Worker instance. This is not a global quota across instances.
+The local project runs with Next.js. The hosted copy uses the Sites Vinext compatibility build on Cloudflare Workers, with the same application, catalog and artwork. The hosting adapter lives in `maintenance/website-worker.mjs`. It applies a best-effort limit of 60 Finder requests per IP per minute per Worker instance. This is not a global quota across instances.
 
 Chat and embedding credentials are stored as server-side Sites secrets. Image generation remains a development operation; the public app serves cached illustrations. Live requests depend on the course services and fall back to labeled baseline suggestions after service failures.
 
@@ -14,7 +14,7 @@ GitHub pushes do **not** automatically update the hosted copy.
 2. From the current GitHub checkout, sync the application:
 
    ```bash
-   node scripts/sync-hosted-source.mjs /path/to/Sites-checkout
+   node maintenance/sync-website-source.mjs /path/to/Sites-checkout
    ```
 
    The script verifies the target Site and preserves its framework helpers. It replaces application, data and artwork directories, then installs the tracked Worker adapter.

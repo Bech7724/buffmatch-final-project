@@ -16,7 +16,7 @@ Chat uses `chat_template_kwargs: {enable_thinking:false}`, `response_format: {ty
 
 Document embeddings are cached per process and invalidated by endpoint/catalog changes. Provider timeouts, HTTP errors, empty output and invalid JSON fall back to the baseline. Invalid model output gets one correction attempt. Failure logs record only a category. Images are generated sequentially by an explicit development script, never per student request.
 
-Evidence: the [current production HTTP report](evidence/stress-results.json) records live/fallback outcomes, and adjacent image metadata records generation provenance. Rerun `npm run test:live` or `npm run evaluate:live` with course credentials for fresh service checks.
+Evidence: the [current production HTTP report](../validation/http-results.json) records live/fallback outcomes, and adjacent image metadata records generation provenance. Rerun `npm run test:live` or `npm run evaluate:live` with course credentials for fresh service checks.
 
 ## Documentation references
 

@@ -1,6 +1,6 @@
 # Production HTTP checks
 
-The expanded 744-listing catalog passed **2,327/2,327 scenarios**. [Raw results](evidence/stress-results.json) record each case and actual live/fallback modes; [coverage and fixes](catalog-expansion.md) explain the expansion. These are HTTP scenarios, not manual student sessions or an independent quality study.
+The expanded 744-listing catalog passed **2,327/2,327 scenarios**. [Raw results](../validation/http-results.json) record each case and actual live/fallback modes; [coverage and fixes](catalog-expansion.md) explain the expansion. These are HTTP scenarios, not manual student sessions or an independent quality study.
 
 ## Reproduce
 
@@ -14,7 +14,7 @@ npm start -- --port 3101
 # Terminal 2: offline app
 CLASS_CHAT_API_KEY='' CLASS_API_KEY='' npm start -- --port 3102
 # Terminal 3
-LIVE_APP_URL=http://127.0.0.1:3101 BASELINE_APP_URL=http://127.0.0.1:3102 npm run test:stress -- docs/evidence/stress-results.json
+LIVE_APP_URL=http://127.0.0.1:3101 BASELINE_APP_URL=http://127.0.0.1:3102 npm run test:stress -- validation/http-results.json
 ```
 
 Run requests sequentially to the shared class provider. The script exits nonzero if a scenario fails. Total scenarios scale as `3 × catalog size + 95`.

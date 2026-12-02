@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import type { Club } from "../lib/ranking";
+import type { Club } from "../application-logic/recommendation-ranking";
 
 export function artState(
   imagePath: string | null | undefined,

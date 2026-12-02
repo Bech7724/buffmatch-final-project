@@ -21,7 +21,7 @@ There are **256 records with named contacts** and **91 with published emails**. 
 
 ## Source and link issues
 
-All **38 unique supplied source links** are represented in the [guide index](../data/campus-guides.json) and the app's official-guides list. Outdoor Pursuits was supplied twice and is represented once.
+All **38 unique supplied source links** are represented in the [guide index](../organization-data/university-resources.json) and the app's official-guides list. Outdoor Pursuits was supplied twice and is represented once.
 
 - The supplied non-major music address contains `acdemics` and returned **404**. The app uses the verified [Non-major studies page](https://www.colorado.edu/music/academics/non-major-studies), with `academics`.
 - Three destinations published inside BuffConnect did not resolve from the checking environment: `boulderlaunchpad.com`, `cu3d.net` and `www.apoboulder.com`. Their app entries use the official BuffConnect search record instead. This check does not establish a permanent outage.
@@ -29,10 +29,10 @@ All **38 unique supplied source links** are represented in the [guide index](../
 - Four BuffConnect profile addresses contain spaces. Their percent-encoded destinations loaded successfully; the app also retains valid directory search links.
 - Leeds' contact page labels two different emails as “Music Industry Club.” The unambiguous `musicindustryclub@colorado.edu` entry is used; `orca@colorado.edu` was not assigned from that ambiguous label. Options, Risk, and Capital Association remains a separate directory record.
 
-[The audit](evidence/catalog-audit.json) records coverage, source identifiers, dates and unresolved destinations.
+[The audit](../organization-data/source-audit.json) records coverage, source identifiers, dates and unresolved destinations.
 
 ## Verification
 
-The [catalog audit](evidence/catalog-audit.json) preserves the distinct directory IDs, source URLs and snapshot hash. Automated tests check complete directory coverage and independent name discovery for all 744 listings. The [current production HTTP report](evidence/stress-results.json) passed all 2,327 scenarios; [testing](testing.md) describes methods and limits.
+The [catalog audit](../organization-data/source-audit.json) preserves the distinct directory IDs, source URLs and snapshot hash. Automated tests check complete directory coverage and independent name discovery for all 744 listings. The [current production HTTP report](../validation/http-results.json) passed all 2,327 scenarios; [testing](testing.md) describes methods and limits.
 
 The 102 illustrations comprise 35 individual covers and 67 shared topic covers, all labeled as AI art. See [data and image provenance](data-sources.md) for generation details.

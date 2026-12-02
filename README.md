@@ -31,11 +31,11 @@ For production, run `npm run build` followed by `npm start`.
 | Instructions and troubleshooting | [User guide](docs/user-guide.md) |
 | Implementation and runtime models | [Architecture](docs/architecture.md) · [Course endpoints](docs/endpoint-findings.md) |
 | Sources, coverage and image provenance | [Data sources](docs/data-sources.md) · [Catalog coverage](docs/catalog-expansion.md) |
-| Validation and bug fixes | [Testing](docs/testing.md) · [HTTP reproduction steps](docs/stress-testing.md) · [Current evidence](docs/evidence/) |
+| Validation and bug fixes | [Testing](docs/testing.md) · [HTTP reproduction steps](docs/stress-testing.md) · [Current evidence](validation/http-results.json) |
 | Contributions and required deliverables | [Team handoff](docs/group-handoff.md) |
 | Public hosting updates | [Deployment](docs/deployment.md) |
 
-Application code is in `app/` and `lib/`; catalog data is in `data/`; cached illustrations and metadata are in `public/art/`. `tests/`, `scripts/` and `evaluation/` support verification and maintenance.
+Application code is in `app/` and `application-logic/`; catalog data is in `organization-data/`; cached illustrations and metadata are in `public/art/`. `validation/` and `maintenance/` support verification and maintenance.
 
 ## Verify
 

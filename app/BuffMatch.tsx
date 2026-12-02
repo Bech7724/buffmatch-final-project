@@ -24,12 +24,12 @@ import {
   type Club,
   type Preferences,
   type Match,
-} from "../lib/ranking";
-import { conversationCandidates, quizSearchText } from "../lib/finder";
-import { filterClubs, discoveryPage, PAGE_SIZE } from "../lib/discovery";
-import { eligibleClubs } from "../lib/constraints";
-import { availableActivities } from "../lib/preferences";
-import { parsePreferences, parseSavedIds } from "../lib/storage";
+} from "../application-logic/recommendation-ranking";
+import { conversationCandidates, quizSearchText } from "../application-logic/candidate-retrieval";
+import { filterClubs, discoveryPage, PAGE_SIZE } from "../application-logic/catalog-browsing";
+import { eligibleClubs } from "../application-logic/preference-exclusions";
+import { availableActivities } from "../application-logic/quiz-options";
+import { parsePreferences, parseSavedIds } from "../application-logic/browser-storage";
 import {
   HOME_LOCATION,
   readLocation,
@@ -37,11 +37,11 @@ import {
   safeReturnPath,
   type LocationState,
   type View,
-} from "../lib/navigation";
+} from "../application-logic/page-navigation";
 import ClubCard, { matchLabel, type MatchKind } from "./ClubCard";
 import ClubArtwork from "./ClubArtwork";
 import ChoiceGroup from "./ChoiceGroup";
-import campusGuides from "../data/campus-guides.json";
+import campusGuides from "../organization-data/university-resources.json";
 
 type FinderResult = { id: string; whyItFits: string; kind?: MatchKind };
 type Recommendation = {

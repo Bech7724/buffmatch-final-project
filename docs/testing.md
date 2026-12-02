@@ -30,7 +30,7 @@ See [production HTTP checks](stress-testing.md) for the two-server catalog-wide 
 | Typecheck / build | Passed. Unknown detail IDs return 404. CI repeats install, audit, tests, typecheck, build and baseline evaluation. |
 | Dependency audit | No vulnerabilities reported in the December 1 check; advisories can change. |
 | Baseline evaluation | 12 fixed profiles: all 11 answerable profiles have an expected result in the top three; the intentional no-fit case has no direct matches. The evaluator fails on unmet expectations. |
-| Production HTTP matrix | 2,327/2,327 scenarios passed on the expanded catalog. [Recorded results](evidence/stress-results.json) include actual live/fallback modes. |
+| Production HTTP matrix | 2,327/2,327 scenarios passed on the expanded catalog. [Recorded results](../validation/http-results.json) include actual live/fallback modes. |
 | Public deployment | All 744 detail routes and 102 unique illustration URLs returned successfully during the expanded release audit. A hosted Finder request returned five distinct options in live mode and respected exclusions. |
 | Browser review | Quiz multi-select/Back/reset, chat reset, save/compare, hide/restore, filters/pagination, detail/share/reload and responsive layouts were exercised. This is not full accessibility certification. |
 

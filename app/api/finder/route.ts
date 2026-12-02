@@ -1,22 +1,22 @@
-import { loadClubs } from "../../../lib/catalog";
+import { loadClubs } from "../../../application-logic/organization-catalog";
 import {
   conversationCandidates,
   quizSearchText,
   validateFinderResponse,
-} from "../../../lib/finder";
+} from "../../../application-logic/candidate-retrieval";
 import {
   parseEmbeddingVectors,
   batchedEmbeddings,
-} from "../../../lib/embedding";
+} from "../../../application-logic/embedding-processing";
 import {
   completeRecommendations,
   type Club,
   type Preferences,
   type Match,
-} from "../../../lib/ranking";
-import { parsePreferences } from "../../../lib/storage";
-import { eligibleClubs } from "../../../lib/constraints";
-import { groundedExplanation } from "../../../lib/grounding";
+} from "../../../application-logic/recommendation-ranking";
+import { parsePreferences } from "../../../application-logic/browser-storage";
+import { eligibleClubs } from "../../../application-logic/preference-exclusions";
+import { groundedExplanation } from "../../../application-logic/recommendation-facts";
 
 export const runtime = "nodejs";
 const CHAT_MODEL = "cyankiwi/Qwen3.6-35B-A3B-AWQ-4bit";
