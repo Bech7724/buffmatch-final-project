@@ -18,6 +18,8 @@ Start with the page that matches your task. Historical JSON files record specifi
 
 [Catalog expansion and link issues](catalog-expansion.md) explains the December 1 coverage update.
 
+[Current presentation screenshots](screenshots/README.md) include capture provenance for the public release.
+
 ## Recorded evidence
 
 - [Current catalog coverage audit](catalog-expansion-audit.json) and [2,327-scenario expanded run](stress-catalog-expansion.json).

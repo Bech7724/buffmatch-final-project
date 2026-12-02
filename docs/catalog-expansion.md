@@ -41,8 +41,14 @@ The original 35 individual illustrations remain. **67 shared topic covers** were
 
 ## Verification
 
-The first expanded production matrix passed **2,321/2,327** scenarios. Five misses exposed retrieval ranking/context issues; one expectation assumed the original AI club was the only acceptable AI result. Two corrected full runs each passed **2,327/2,327**, including all 744 exact-name requests, all detail routes and every listing's artwork reference. The final 40 live-configured requests returned **39 live responses and one baseline fallback**. See [raw results](stress-catalog-expansion.json) and [testing](testing.md).
+The first expanded production matrix passed **2,321/2,327** scenarios. Five misses exposed retrieval ranking/context issues; one expectation assumed the original AI club was the only acceptable AI result. Two corrected full runs each passed **2,327/2,327**, including all 744 exact-name requests, all detail routes and every listing's artwork reference. The latest consistency pass also passed **2,327/2,327** with the strengthened detail-heading check. Its 40 live-configured requests returned **38 live responses and two baseline fallbacks**. See [raw results](stress-catalog-expansion.json) and [testing](testing.md).
 
 A separate check also compared the actual rendered heading against the selected name on all 744 detail routes, excluding the names present elsewhere in the bundled catalog.
 
 The automated suite passed **59 tests**. TypeScript, production build, dependency audit and the 12-profile baseline passed; all 11 answerable profiles retained an acceptable top-three result, and the no-fit profile remained correct. Dance and art profiles now accept additional source-supported options from the expanded catalog. These checks do not replace independent student usability testing or ongoing grounding review.
+
+## Final consistency fixes
+
+The final browser review found that the quiz's internal instruction could surface Quiz Bowl as a related topic, and that one AI explanation inferred a low/flexible time fit from student preferences despite an unknown club commitment. Quiz retrieval now uses selected topics and actual student replies, while the grounding guard rejects unsupported time-fit claims. Regression assertions cover both cases. Server and browser alternative composition both use meaningful request context.
+
+A source-text proofread also repaired damaged phrases about free markets, freedom of the press and a supportive strength-training community. End Overdose and VAW descriptions state the groups' aims rather than claiming proven health outcomes. Law-school class records now explicitly warn that cohort activity and eligibility need confirmation.

@@ -1,5 +1,5 @@
 {
-  "observedAt": "2026-12-01T21:33:50.533Z",
+  "observedAt": "2026-12-02T01:56:28.315Z",
   "syntheticInputs": true,
   "scenarioCount": 2327,
   "passed": 2327,
@@ -34,7 +34,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 131
+      "elapsedMs": 156
     },
     {
       "name": "offline-exact-boulder-venture-club",
@@ -57,7 +57,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 71
+      "elapsedMs": 87
     },
     {
       "name": "offline-exact-circle-k-international",
@@ -80,7 +80,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 61
+      "elapsedMs": 71
     },
     {
       "name": "offline-exact-african-student-association",
@@ -103,7 +103,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 57
+      "elapsedMs": 75
     },
     {
       "name": "offline-exact-cu-boulder-swing-dance",
@@ -126,7 +126,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 62
+      "elapsedMs": 80
     },
     {
       "name": "offline-exact-ai-development-club",
@@ -149,7 +149,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 56
+      "elapsedMs": 71
     },
     {
       "name": "offline-exact-cu-farm-garden-club",
@@ -172,7 +172,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 58
+      "elapsedMs": 74
     },
     {
       "name": "offline-exact-cu-board-game-club",
@@ -195,7 +195,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-cu-model-united-nations",
@@ -218,7 +218,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-aerospace-graduate-student-organization",
@@ -241,7 +241,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-amuse-creative-writing-club",
@@ -264,7 +264,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-cu-mock-trial",
@@ -287,7 +287,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-alpine-club-at-cu",
@@ -310,7 +310,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-cu-boulder-hillel",
@@ -333,7 +333,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-cu-astronomy-club",
@@ -356,7 +356,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-best-buddies",
@@ -379,7 +379,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-buffs-for-reproductive-rights",
@@ -402,7 +402,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-crochet-and-conversation",
@@ -425,7 +425,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-american-sign-language-club",
@@ -448,7 +448,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-badminton-club",
@@ -471,7 +471,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-adobe-creative-club",
@@ -494,7 +494,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-advancing-indigenous-people-in-stem",
@@ -517,7 +517,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 41
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-african-graduate-students-association",
@@ -540,7 +540,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 83
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-alliteration-club-creating-connection",
@@ -563,7 +563,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 53
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-alpha-epsilon-delta",
@@ -586,7 +586,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 52
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-alternative-asset-club",
@@ -609,7 +609,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 51
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-american-cancer-society",
@@ -632,7 +632,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-american-choral-directors-association-cu-boulder-student-chapter",
@@ -655,7 +655,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-american-institute-of-architecture-students-cu-boulder-chapter",
@@ -678,7 +678,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-american-medical-student-association",
@@ -701,7 +701,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-american-planning-association-for-students",
@@ -724,7 +724,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-anthropology-club",
@@ -747,7 +747,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-4-13-club",
@@ -770,7 +770,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-american-society-of-civil-engineers",
@@ -793,7 +793,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-american-society-of-mechanical-engineers",
@@ -816,7 +816,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-ai-club-at-cu-boulder",
@@ -839,7 +839,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-guide-alienware-buffalo-esports-and-gaming-lounge",
@@ -862,7 +862,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-alpha-chi-omega",
@@ -885,7 +885,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-alpha-kappa-chapter-alpha-kappa-alpha-sorority-incorporated",
@@ -908,7 +908,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-alpha-kappa-psi",
@@ -931,7 +931,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-alpha-omega-boulder-campus-ministry",
@@ -954,7 +954,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-alpha-phi",
@@ -977,7 +977,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-alpha-phi-alpha-fraternity-inc",
@@ -1000,7 +1000,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-alternative-investment-club",
@@ -1023,7 +1023,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-american-association-of-engineers-of-indian-origin",
@@ -1046,7 +1046,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 65
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-american-institute-of-aeronautics-and-astronautics-cu-boulder-branch",
@@ -1069,7 +1069,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-american-institute-of-chemical-engineers",
@@ -1092,7 +1092,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-american-medical-women-s-association",
@@ -1115,7 +1115,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-andrews-hall",
@@ -1138,7 +1138,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 97
     },
     {
       "name": "offline-exact-ann-s-test-organization",
@@ -1161,7 +1161,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 75
     },
     {
       "name": "offline-exact-anthropology-graduate-student-association",
@@ -1184,7 +1184,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 71
     },
     {
       "name": "offline-exact-antibiotics-and-armor",
@@ -1207,7 +1207,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 75
     },
     {
       "name": "offline-exact-apo-cu-boulder-chapter",
@@ -1230,7 +1230,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-armenian-student-association",
@@ -1253,7 +1253,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-arnett-hall",
@@ -1276,7 +1276,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-arnold-air-society-onizuka-squadron",
@@ -1299,7 +1299,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-art-auction-cu",
@@ -1322,7 +1322,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-art-unbound",
@@ -1345,7 +1345,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-artemis-consulting",
@@ -1368,7 +1368,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-artificial-intelligence-student-association",
@@ -1391,7 +1391,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-arts-and-sciences-student-government",
@@ -1414,7 +1414,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-asian-pacific-american-law-student-association",
@@ -1437,7 +1437,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-asian-unity",
@@ -1460,7 +1460,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-aspire-student-association",
@@ -1483,7 +1483,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-associated-general-contractors-student-chapter",
@@ -1506,7 +1506,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-association-for-students-with-disabilities",
@@ -1529,7 +1529,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-association-of-latino-professionals-for-america-student-chapter-at-cu-boulder",
@@ -1552,7 +1552,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-association-of-non-traditional-students",
@@ -1575,7 +1575,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 66
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-atoc-graduate-students",
@@ -1598,7 +1598,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 51
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-austin-s-test-portal",
@@ -1621,7 +1621,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 173
+      "elapsedMs": 73
     },
     {
       "name": "offline-exact-backcountry-club-at-cu",
@@ -1644,7 +1644,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 79
     },
     {
       "name": "offline-exact-backcountry-squatters",
@@ -1667,7 +1667,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 152
     },
     {
       "name": "offline-exact-baker-hall",
@@ -1690,7 +1690,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 199
     },
     {
       "name": "offline-exact-bangladeshi-student-association",
@@ -1713,7 +1713,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 83
     },
     {
       "name": "offline-exact-basic-needs-center",
@@ -1736,7 +1736,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 75
     },
     {
       "name": "offline-exact-batman-comics-club",
@@ -1759,7 +1759,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 78
     },
     {
       "name": "offline-exact-benson-center-for-the-study-of-western-civilization",
@@ -1782,7 +1782,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 71
     },
     {
       "name": "offline-exact-beta-alpha-psi",
@@ -1805,7 +1805,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 70
     },
     {
       "name": "offline-exact-beta-gamma-nu",
@@ -1828,7 +1828,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-beta-theta-pi",
@@ -1851,7 +1851,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-beyond-campus-buffs",
@@ -1874,7 +1874,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 53
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-big-dumb-rockets",
@@ -1897,7 +1897,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-big-mountain-club",
@@ -1920,7 +1920,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-bilingual-education-student-organization",
@@ -1943,7 +1943,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 51
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-biomedical-engineering-graduate-student-organization",
@@ -1966,7 +1966,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 53
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-biomedical-engineering-society",
@@ -1989,7 +1989,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 51
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-black-law-students-association",
@@ -2012,7 +2012,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-black-men-rising",
@@ -2035,7 +2035,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 51
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-black-student-alliance",
@@ -2058,7 +2058,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 69
     },
     {
       "name": "offline-exact-black-women-s-alliance",
@@ -2081,7 +2081,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-blueprint-boulder",
@@ -2104,7 +2104,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 54
+      "elapsedMs": 94
     },
     {
       "name": "offline-exact-boulder-anthro-club",
@@ -2127,7 +2127,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 57
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-boulder-bole-bhangra",
@@ -2150,7 +2150,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 53
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-boulder-film-buffs",
@@ -2173,7 +2173,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 54
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-boulder-freeride",
@@ -2196,7 +2196,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-boulder-launchpad",
@@ -2219,7 +2219,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-boulder-sports-business-conference",
@@ -2265,7 +2265,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-guide-bowling-at-the-connection",
@@ -2288,7 +2288,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-brawlstars-student-association",
@@ -2311,7 +2311,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 74
     },
     {
       "name": "offline-exact-brazilian-student-association-at-university-of-colorado-boulder",
@@ -2334,7 +2334,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-bread-belonging",
@@ -2357,7 +2357,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-bridge-cu",
@@ -2380,7 +2380,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-bridges-international",
@@ -2403,7 +2403,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-buckingham-hall",
@@ -2426,7 +2426,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-buff-onecard-office",
@@ -2449,7 +2449,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-buffalo-catholic",
@@ -2472,7 +2472,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-buffalo-country-swing",
@@ -2495,7 +2495,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-guide-buffconnect-complete-group-directory",
@@ -2518,7 +2518,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 96
     },
     {
       "name": "offline-exact-buffoons",
@@ -2541,7 +2541,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 51
+      "elapsedMs": 75
     },
     {
       "name": "offline-exact-buffs-in-action",
@@ -2564,7 +2564,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 69
     },
     {
       "name": "offline-exact-buffs4israel",
@@ -2587,7 +2587,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-buffy-buffs",
@@ -2610,7 +2610,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-guide-burridge-finance-resources-and-clubs",
@@ -2633,7 +2633,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-campus-bible-fellowship",
@@ -2656,7 +2656,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-campus-crusade-for-christ",
@@ -2679,7 +2679,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-campus-dining-hospitality",
@@ -2702,7 +2702,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-cannabuffs",
@@ -2725,7 +2725,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-capoeira-club",
@@ -2748,7 +2748,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-guide-career-and-internship-fairs",
@@ -2771,7 +2771,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-career-services",
@@ -2794,7 +2794,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-guide-case-competitions-for-undergraduates",
@@ -2817,7 +2817,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-center-for-cultural-connections-community",
@@ -2840,7 +2840,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-center-for-student-involvement",
@@ -2863,7 +2863,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-guide-cesr-student-opportunities",
@@ -2886,7 +2886,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-cg-support4",
@@ -2909,7 +2909,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 41
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-chem-and-biochem-club",
@@ -2932,7 +2932,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-chemunity",
@@ -2955,7 +2955,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-cheyenne-arapaho-hall",
@@ -2978,7 +2978,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-chi-alpha",
@@ -3001,7 +3001,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 40
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-chi-omega",
@@ -3024,7 +3024,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 41
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-chinese-and-taiwanese-student-association",
@@ -3047,7 +3047,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-christian-buffalo-fellowship",
@@ -3070,7 +3070,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-christian-challenge",
@@ -3093,7 +3093,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-classics-graduate-colloquium",
@@ -3116,7 +3116,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-climate-action-knowledge-exchange",
@@ -3139,7 +3139,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-club-for-applied-machine-learning",
@@ -3162,7 +3162,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-cmdi-student-government",
@@ -3185,7 +3185,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-code-talker-hall",
@@ -3208,7 +3208,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-collar-scholars",
@@ -3231,7 +3231,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-guide-college-of-music-ensembles",
@@ -3254,7 +3254,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-college-of-music-student-government",
@@ -3277,7 +3277,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-colorado-evans-scholars",
@@ -3300,7 +3300,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 73
     },
     {
       "name": "offline-exact-colorado-gymnastics-club",
@@ -3323,7 +3323,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 41
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-colorado-homeless-assistance-with-medicine-program",
@@ -3346,7 +3346,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-colorado-investment-management-society",
@@ -3369,7 +3369,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-colorado-ski-racing",
@@ -3392,7 +3392,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 95
     },
     {
       "name": "offline-exact-committee-for-equity-in-mechanical-engineering",
@@ -3415,7 +3415,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-community-and-society-rap",
@@ -3438,7 +3438,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-competitive-programming-club",
@@ -3461,7 +3461,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 64
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-computer-science-graduate-professional-development-club",
@@ -3484,7 +3484,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-computer-science-graduate-student-association",
@@ -3507,7 +3507,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-counseling-and-psychiatric-services",
@@ -3530,7 +3530,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-creative-minds-rap",
@@ -3553,7 +3553,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-creative-nonfiction-club",
@@ -3576,7 +3576,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-crew-sport-club",
@@ -3599,7 +3599,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-guide-csi-leadership-programs",
@@ -3622,7 +3622,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-csi-test-organization",
@@ -3645,7 +3645,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-cu-abhinaya",
@@ -3668,7 +3668,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-cu-actuarial-club",
@@ -3691,7 +3691,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-cu-advertising-club",
@@ -3714,7 +3714,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-cu-amateur-radio-club",
@@ -3737,7 +3737,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-cu-american-marketing-association",
@@ -3760,7 +3760,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-cu-anime-club",
@@ -3783,7 +3783,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 98
     },
     {
       "name": "offline-exact-cu-art-museum",
@@ -3806,7 +3806,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 70
     },
     {
       "name": "offline-exact-cu-autonomous-racing",
@@ -3829,7 +3829,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-cu-aviation-club",
@@ -3852,7 +3852,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 70
     },
     {
       "name": "offline-exact-cu-bands",
@@ -3875,7 +3875,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-cu-barbell",
@@ -3898,7 +3898,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 73
     },
     {
       "name": "offline-exact-cu-basketball-organization",
@@ -3921,7 +3921,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 68
     },
     {
       "name": "offline-exact-cu-blockchain",
@@ -3944,7 +3944,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-cu-boulder-american-meteorological-society-student-chapter",
@@ -3967,7 +3967,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-cu-boulder-asian-studies-graduate-association",
@@ -3990,7 +3990,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-cu-boulder-collegiate-chapter-of-mtna",
@@ -4013,7 +4013,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-cu-boulder-democrats",
@@ -4036,7 +4036,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-cu-boulder-design-club",
@@ -4082,7 +4082,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-guide-cu-boulder-events-calendar",
@@ -4105,7 +4105,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-cu-boulder-ice-skating-club",
@@ -4128,7 +4128,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 68
     },
     {
       "name": "offline-exact-cu-boulder-laptop-orchestra",
@@ -4151,7 +4151,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-cu-boulder-marxists",
@@ -4174,7 +4174,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-cu-boulder-milana",
@@ -4197,7 +4197,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-cu-boulder-nordic-ski-club",
@@ -4220,7 +4220,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-cu-boulder-racing-team",
@@ -4243,7 +4243,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-cu-boulder-slavic-club",
@@ -4266,7 +4266,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-cu-boulder-squash-club",
@@ -4289,7 +4289,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-cu-boulder-theme-park-engineering-and-design-club",
@@ -4312,7 +4312,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-cu-boxing",
@@ -4335,7 +4335,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-cu-brazilian-jiu-jitsu-club",
@@ -4358,7 +4358,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-cu-breaking-hip-hop-club",
@@ -4381,7 +4381,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 96
     },
     {
       "name": "offline-exact-cu-buffs-team-handball-club",
@@ -4404,7 +4404,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-cu-burlesque",
@@ -4427,7 +4427,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 71
     },
     {
       "name": "offline-exact-cu-car-club",
@@ -4450,7 +4450,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 71
     },
     {
       "name": "offline-exact-cu-chamber-music",
@@ -4473,7 +4473,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 73
     },
     {
       "name": "offline-exact-cu-chapter-of-north-american-saxophone-alliance",
@@ -4496,7 +4496,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 68
     },
     {
       "name": "offline-exact-cu-choirs",
@@ -4519,7 +4519,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 73
     },
     {
       "name": "offline-exact-cu-citizen-s-climate-lobby",
@@ -4542,7 +4542,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 69
     },
     {
       "name": "offline-exact-cu-climbing-team",
@@ -4565,7 +4565,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-cu-collegiate-recovery-community",
@@ -4588,7 +4588,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-cu-conference-services",
@@ -4611,7 +4611,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 63
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-cu-cornhole-club",
@@ -4634,7 +4634,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-cu-creators-influencers",
@@ -4657,7 +4657,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-cu-criminal-justice-club",
@@ -4680,7 +4680,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-cu-cross-genre-ensembles",
@@ -4703,7 +4703,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-cu-cyber-club",
@@ -4726,7 +4726,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 93
     },
     {
       "name": "offline-exact-cu-disc-golf",
@@ -4749,7 +4749,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 72
     },
     {
       "name": "offline-exact-cu-early-music-ensemble",
@@ -4772,7 +4772,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 76
     },
     {
       "name": "offline-exact-cu-economics-club",
@@ -4795,7 +4795,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 197
     },
     {
       "name": "offline-exact-cu-eklund-opera-program",
@@ -4818,7 +4818,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 83
     },
     {
       "name": "offline-exact-cu-energy-club",
@@ -4841,7 +4841,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-cu-engineering-activists",
@@ -4864,7 +4864,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-cu-equestrian-team",
@@ -4887,7 +4887,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-cu-events-planning-catering",
@@ -4910,7 +4910,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-cu-fighting-games",
@@ -4933,7 +4933,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-cu-fly-fishing",
@@ -4956,7 +4956,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-cu-gaelic-club",
@@ -4979,7 +4979,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-cu-game-development-and-graphics-club",
@@ -5002,7 +5002,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-cu-garage-bands",
@@ -5025,7 +5025,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-cu-gold-gaining-opportunities-through-leadership-development",
@@ -5048,7 +5048,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-cu-heerey-bhangra",
@@ -5071,7 +5071,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-cu-herpetology-club",
@@ -5094,7 +5094,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 54
+      "elapsedMs": 76
     },
     {
       "name": "offline-exact-cu-hyperloop",
@@ -5117,7 +5117,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 54
+      "elapsedMs": 68
     },
     {
       "name": "offline-exact-cu-in-space",
@@ -5140,7 +5140,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 51
+      "elapsedMs": 68
     },
     {
       "name": "offline-exact-cu-independent",
@@ -5163,7 +5163,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 70
     },
     {
       "name": "offline-exact-guide-cu-interfraternity-council-directory",
@@ -5186,7 +5186,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-cu-jam-society",
@@ -5209,7 +5209,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-cu-jazz-ensembles",
@@ -5232,7 +5232,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-cu-juggling-club",
@@ -5255,7 +5255,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-cu-linguistics-club",
@@ -5278,7 +5278,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 68
     },
     {
       "name": "offline-exact-cu-mahjong-club",
@@ -5301,7 +5301,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-cu-marginalized-genders-in-gaming",
@@ -5324,7 +5324,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-cu-melee-club",
@@ -5347,7 +5347,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-cu-motorcycle-club",
@@ -5370,7 +5370,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-cu-mountain-bike-club",
@@ -5393,7 +5393,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-cu-museum-club",
@@ -5416,7 +5416,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-cu-neuroscience-club",
@@ -5439,7 +5439,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-cu-off-road",
@@ -5462,7 +5462,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 53
     },
     {
       "name": "offline-exact-cu-orchestras",
@@ -5485,7 +5485,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-cu-percussion-ensemble",
@@ -5508,7 +5508,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-cu-physician-assistant-club",
@@ -5531,7 +5531,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-cu-poker-club",
@@ -5554,7 +5554,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-cu-political-science-club",
@@ -5577,7 +5577,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-cu-pre-law",
@@ -5600,7 +5600,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 53
     },
     {
       "name": "offline-exact-cu-pre-pharmacy-society",
@@ -5623,7 +5623,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-cu-predental-society",
@@ -5646,7 +5646,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-cu-propulsion-laboratory",
@@ -5669,7 +5669,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 51
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-cu-psychology-club",
@@ -5692,7 +5692,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-cu-public-speaking-club",
@@ -5715,7 +5715,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-cu-quants",
@@ -5738,7 +5738,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 55
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-cu-quiz-bowl",
@@ -5761,7 +5761,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 54
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-cu-real-estate-club",
@@ -5784,7 +5784,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-guide-cu-research-opportunities",
@@ -5807,7 +5807,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-cu-robotics",
@@ -5830,7 +5830,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-cu-rotaract-club",
@@ -5853,7 +5853,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-cu-roundnet-club",
@@ -5876,7 +5876,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-cu-rover-team",
@@ -5899,7 +5899,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 53
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-cu-sailing",
@@ -5922,7 +5922,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 71
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-cu-scuba",
@@ -5945,7 +5945,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-cu-skate-club",
@@ -5968,7 +5968,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-cu-slackline-club",
@@ -5991,7 +5991,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-cu-smash-ultimate",
@@ -6014,7 +6014,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-cu-social-deduction-game-club",
@@ -6037,7 +6037,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-cu-social-psychology-lab",
@@ -6060,7 +6060,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-cu-sounding-rocket-laboratory",
@@ -6083,7 +6083,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-cu-soundworks",
@@ -6106,7 +6106,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 96
     },
     {
       "name": "offline-exact-cu-special-olympics",
@@ -6129,7 +6129,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-cu-speech-and-debate",
@@ -6152,7 +6152,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 70
     },
     {
       "name": "offline-exact-guide-cu-sport-clubs",
@@ -6175,7 +6175,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 70
     },
     {
       "name": "offline-exact-cu-student-academy-of-audiology",
@@ -6198,7 +6198,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-cu-student-chapter-of-the-society-of-american-military-engineers",
@@ -6221,7 +6221,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-cu-student-government",
@@ -6244,7 +6244,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-cu-students-demand-action",
@@ -6267,7 +6267,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-cu-tabletop-rpg-club",
@@ -6290,7 +6290,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-cu-trombone-society",
@@ -6313,7 +6313,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-cu-warhammer-buffs",
@@ -6336,7 +6336,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-cu-waterski",
@@ -6359,7 +6359,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-cu-wildlife-club",
@@ -6382,7 +6382,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-cu-women-in-business",
@@ -6405,7 +6405,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-cu-women-in-computing",
@@ -6428,7 +6428,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-cu-women-s-flag-football-club",
@@ -6451,7 +6451,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-cu-world-music-ensembles",
@@ -6474,7 +6474,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-cu-zen-collective",
@@ -6497,7 +6497,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-cu-prime",
@@ -6520,7 +6520,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 63
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-cu3d",
@@ -6543,7 +6543,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-cycling-sport-club",
@@ -6566,7 +6566,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 96
     },
     {
       "name": "offline-exact-darley-towers",
@@ -6589,7 +6589,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 71
     },
     {
       "name": "offline-exact-data-buffs",
@@ -6612,7 +6612,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-data-science-students-association",
@@ -6635,7 +6635,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-dean-of-students",
@@ -6658,7 +6658,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-delta-chi",
@@ -6681,7 +6681,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-delta-delta-delta",
@@ -6704,7 +6704,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-delta-gamma",
@@ -6727,7 +6727,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-delta-rho-chapter-of-mu-phi-epsilon",
@@ -6750,7 +6750,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-delta-sigma-pi",
@@ -6773,7 +6773,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-delta-sigma-theta-sorority-inc",
@@ -6796,7 +6796,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-delta-tau-delta",
@@ -6819,7 +6819,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-democracy-matters",
@@ -6842,7 +6842,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-guide-dennis-small-cultural-center",
@@ -6865,7 +6865,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-design-build-fly",
@@ -6888,7 +6888,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-design-your-path-llc",
@@ -6911,7 +6911,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-disability-services-testing-center",
@@ -6934,7 +6934,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-distinguished-speakers-board",
@@ -6957,7 +6957,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 65
+      "elapsedMs": 87
     },
     {
       "name": "offline-exact-division-of-student-life",
@@ -6980,7 +6980,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 69
     },
     {
       "name": "offline-exact-ecoreps-sustainability-leadership-program",
@@ -7003,7 +7003,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-guide-education-abroad",
@@ -7026,7 +7026,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-elevation-k-pop-dance-crew",
@@ -7049,7 +7049,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-emergency-painting",
@@ -7072,7 +7072,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-end-overdose-at-cu-boulder",
@@ -7095,7 +7095,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-engineering-academic-success-programs-events",
@@ -7118,7 +7118,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-engineering-bold-llc",
@@ -7141,7 +7141,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-engineering-connections",
@@ -7164,7 +7164,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-engineering-connections-residence-life",
@@ -7187,7 +7187,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-engineering-first-year-advising",
@@ -7210,7 +7210,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-engineering-honors-rap",
@@ -7233,7 +7233,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-engineering-leadership-and-literature-association",
@@ -7256,7 +7256,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-guide-engineering-undergraduate-research-experience",
@@ -7279,7 +7279,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-engineers-without-borders",
@@ -7302,7 +7302,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 99
     },
     {
       "name": "offline-exact-english-graduate-student-council",
@@ -7325,7 +7325,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-entomology-club",
@@ -7348,7 +7348,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 71
     },
     {
       "name": "offline-exact-environment-and-natural-sciences-rap",
@@ -7371,7 +7371,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-environmental-center",
@@ -7394,7 +7394,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-environmental-design",
@@ -7417,7 +7417,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-environmental-policy-student-alliance",
@@ -7440,7 +7440,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-evening-mba-association",
@@ -7463,7 +7463,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-extreme-measures-a-cappella",
@@ -7486,7 +7486,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-farrand-hall",
@@ -7509,7 +7509,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-fashion-case-club",
@@ -7532,7 +7532,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-federalist-society-for-law-and-public-policy-studies",
@@ -7555,7 +7555,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-fellowship-of-christian-athletes",
@@ -7578,7 +7578,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 69
     },
     {
       "name": "offline-exact-fencing-sport-club",
@@ -7601,7 +7601,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-figure-skating-sport-club",
@@ -7624,7 +7624,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-filipino-student-association",
@@ -7647,7 +7647,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 65
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-financial-planning-club",
@@ -7670,7 +7670,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-first-alumni-association",
@@ -7693,7 +7693,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-guide-fitness-and-wellness",
@@ -7716,7 +7716,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-fixed-income-group-fig",
@@ -7726,10 +7726,10 @@
       "mode": "baseline",
       "ids": [
         "fixed-income-group-fig",
-        "ai-club-at-cu-boulder",
-        "alpha-kappa-psi",
-        "alternative-investment-club",
-        "art-auction-cu"
+        "leeds-consulting-group",
+        "leeds-investment-and-trading-group",
+        "salesforce-student-group",
+        "tamid-group-at-university-of-colorado-boulder"
       ],
       "kinds": [
         "match",
@@ -7739,7 +7739,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-forever-buffs",
@@ -7762,7 +7762,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-freeski-sport-club",
@@ -7785,7 +7785,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 68
     },
     {
       "name": "offline-exact-french-club",
@@ -7808,7 +7808,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-friends-of-chip",
@@ -7831,7 +7831,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 87
     },
     {
       "name": "offline-exact-friends-of-doctors-without-borders-at-cu-boulder",
@@ -7854,7 +7854,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 79
     },
     {
       "name": "offline-exact-gamma-phi-beta",
@@ -7877,7 +7877,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 68
     },
     {
       "name": "offline-exact-gender-sexuality-alliance",
@@ -7900,7 +7900,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 68
     },
     {
       "name": "offline-exact-geological-sciences-graduate-association",
@@ -7923,7 +7923,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-geology-club-at-cu-boulder",
@@ -7946,7 +7946,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-girl-gains-at-cu",
@@ -7969,7 +7969,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-girls-run-the-world",
@@ -7992,7 +7992,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-give-us-the-f-ing-camera-productions",
@@ -8015,7 +8015,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 71
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-global-business-club",
@@ -8038,7 +8038,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-global-dental-brigades",
@@ -8061,7 +8061,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-global-engineering-rap",
@@ -8084,7 +8084,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-global-medical-brigades",
@@ -8107,7 +8107,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-global-studies-rap",
@@ -8130,7 +8130,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-graduate-family-housing",
@@ -8153,7 +8153,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-graduate-and-professional-student-government",
@@ -8176,7 +8176,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-graduate-creative-writing-collective",
@@ -8199,7 +8199,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-graduate-musicology-society",
@@ -8222,7 +8222,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-graduate-real-estate-association",
@@ -8245,7 +8245,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-graduate-society-of-women-engineers",
@@ -8268,7 +8268,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 86
     },
     {
       "name": "offline-exact-graduate-women-in-business",
@@ -8291,7 +8291,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-grand-canonical-ensemble",
@@ -8314,7 +8314,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 74
     },
     {
       "name": "offline-exact-hackcu",
@@ -8337,7 +8337,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-hallett-hall",
@@ -8360,7 +8360,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-guide-handshake",
@@ -8383,7 +8383,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-health-equity-and-applied-learning",
@@ -8406,7 +8406,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-health-professions-rap",
@@ -8429,7 +8429,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-health-promotion",
@@ -8452,7 +8452,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-healthy-buffs",
@@ -8475,7 +8475,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-her-campus-cu-boulder",
@@ -8498,7 +8498,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-hike-for-help",
@@ -8521,7 +8521,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 64
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-hiking-club-at-cu",
@@ -8544,7 +8544,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-hindu-yuva",
@@ -8567,7 +8567,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-history-club",
@@ -8590,7 +8590,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 88
     },
     {
       "name": "offline-exact-history-graduate-student-association",
@@ -8613,7 +8613,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-honor-guard",
@@ -8636,7 +8636,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-honors-business-llc",
@@ -8659,7 +8659,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-honors-rap",
@@ -8682,7 +8682,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-housing-facilities-services",
@@ -8705,7 +8705,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-humans-versus-zombies-at-cu-boulder",
@@ -8728,7 +8728,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-if-when-how-lawyering-for-reproductive-justice",
@@ -8751,7 +8751,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-ignite-national",
@@ -8774,7 +8774,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-impact-playback",
@@ -8797,7 +8797,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-in-the-buff-a-cappella",
@@ -8820,7 +8820,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-industrial-design-society-of-america-cu-boulder",
@@ -8843,7 +8843,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-info-buffs",
@@ -8866,7 +8866,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-information-science-graduate-student-association",
@@ -8889,7 +8889,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 55
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-guide-innovation-events-and-opportunities",
@@ -8912,7 +8912,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-institute-of-electrical-and-electronics-engineers",
@@ -8935,7 +8935,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 54
+      "elapsedMs": 92
     },
     {
       "name": "offline-exact-integrative-physiology-club",
@@ -8958,7 +8958,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 72
     },
     {
       "name": "offline-exact-interfraternity-council",
@@ -8981,7 +8981,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 69
     },
     {
       "name": "offline-exact-international-affairs-club",
@@ -9004,7 +9004,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 62
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-international-society-of-pharmaceutical-engineering",
@@ -9027,7 +9027,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-intervarsity-graduate-christian-fellowship",
@@ -9050,7 +9050,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-intramural-5v5-basketball",
@@ -9073,7 +9073,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-intramural-6v6-volleyball",
@@ -9096,7 +9096,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-intramural-7v7-flag-football",
@@ -9119,7 +9119,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-intramural-badminton",
@@ -9142,7 +9142,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-intramural-battleship",
@@ -9165,7 +9165,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-intramural-broomball",
@@ -9188,7 +9188,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-intramural-cornhole",
@@ -9211,7 +9211,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-intramural-curling",
@@ -9234,7 +9234,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-intramural-hockey",
@@ -9257,7 +9257,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-intramural-indoor-soccer",
@@ -9280,7 +9280,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-intramural-kickball",
@@ -9303,7 +9303,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-intramural-outdoor-soccer",
@@ -9326,7 +9326,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-intramural-pickleball",
@@ -9349,7 +9349,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-intramural-spikeball",
@@ -9372,7 +9372,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-guide-intramural-sports",
@@ -9395,7 +9395,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-intramural-table-tennis",
@@ -9418,7 +9418,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 92
     },
     {
       "name": "offline-exact-intramural-tennis",
@@ -9441,7 +9441,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 71
     },
     {
       "name": "offline-exact-intramural-ultimate-frisbee",
@@ -9464,7 +9464,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 73
     },
     {
       "name": "offline-exact-intramural-wallyball",
@@ -9487,7 +9487,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 72
     },
     {
       "name": "offline-exact-intramural-wiffleball",
@@ -9510,7 +9510,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 71
     },
     {
       "name": "offline-exact-intramural-xtreme-dodgeball",
@@ -9533,7 +9533,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 71
     },
     {
       "name": "offline-exact-investment-banking-club",
@@ -9556,7 +9556,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 68
     },
     {
       "name": "offline-exact-guide-involvement-101",
@@ -9579,7 +9579,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-iota-phi-theta-fraternity-inc",
@@ -9602,7 +9602,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 61
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-iphy-biomedical-sciences-research-team",
@@ -9625,7 +9625,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-iranian-students-at-cu-boulder",
@@ -9648,7 +9648,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-isss-students-organizing-for-arrival-and-resources",
@@ -9671,7 +9671,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-jackie-chan-martial-arts-film-club",
@@ -9694,7 +9694,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-japanese-students-association",
@@ -9717,7 +9717,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-jewish-student-association",
@@ -9740,7 +9740,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 51
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-kappa-alpha-pi-pre-law-and-government-fraternity",
@@ -9763,7 +9763,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-kappa-alpha-psi-fraternity-inc",
@@ -9786,7 +9786,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-kappa-alpha-theta",
@@ -9809,7 +9809,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-kappa-beta-gamma",
@@ -9832,7 +9832,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-kappa-delta-chi-sorority-inc",
@@ -9855,7 +9855,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-kappa-kappa-gamma",
@@ -9878,7 +9878,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-kappa-theta-pi",
@@ -9901,7 +9901,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 86
     },
     {
       "name": "offline-exact-kesem",
@@ -9924,7 +9924,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 69
     },
     {
       "name": "offline-exact-kitt-central",
@@ -9947,7 +9947,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 70
     },
     {
       "name": "offline-exact-kitt-west",
@@ -9970,7 +9970,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-korean-american-student-association",
@@ -9993,7 +9993,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 68
     },
     {
       "name": "offline-exact-korean-graduate-student-association",
@@ -10016,7 +10016,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 68
     },
     {
       "name": "offline-exact-kurinji-tamil-club",
@@ -10039,7 +10039,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 73
     },
     {
       "name": "offline-exact-kvcu-radio-1190",
@@ -10062,7 +10062,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-ladies-golf-club",
@@ -10085,7 +10085,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-ladies-in-pre-law",
@@ -10108,7 +10108,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 63
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-lambda-chi-alpha",
@@ -10131,7 +10131,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-lambda-theta-alpha-latin-sorority-inc",
@@ -10154,7 +10154,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-lambda-theta-phi-fraternity-inc",
@@ -10177,7 +10177,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-laser-tag-pancakes",
@@ -10200,7 +10200,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 37
+      "elapsedMs": 49
     },
     {
       "name": "offline-exact-latine-student-alliance",
@@ -10223,7 +10223,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-latinos-for-democracy",
@@ -10246,7 +10246,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-latinx-law-student-association",
@@ -10269,7 +10269,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-latter-day-saints-student-association",
@@ -10292,7 +10292,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-law-black-bear-class",
@@ -10315,7 +10315,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-law-prairie-dog-class",
@@ -10338,7 +10338,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-law-wolf-class",
@@ -10361,7 +10361,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-leadership-at-cu-boulder",
@@ -10384,7 +10384,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-leeds-association-for-information-systems",
@@ -10407,7 +10407,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 85
     },
     {
       "name": "offline-exact-leeds-business-rap",
@@ -10430,7 +10430,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-guide-leeds-certified-organizations",
@@ -10453,7 +10453,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-leeds-consulting-group",
@@ -10476,7 +10476,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-leeds-dean-s-student-cabinet",
@@ -10499,7 +10499,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 61
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-leeds-honors-club",
@@ -10522,7 +10522,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-leeds-investment-and-trading-group",
@@ -10545,7 +10545,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-leeds-law-group",
@@ -10568,7 +10568,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-guide-leeds-mba-clubs-and-competitions",
@@ -10591,7 +10591,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-leeds-outdoor-industry-club",
@@ -10614,7 +10614,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-leeds-professional-sales-club",
@@ -10637,7 +10637,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-leeds-school-of-business",
@@ -10660,7 +10660,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-leeds-student-government",
@@ -10683,7 +10683,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-guide-leeds-sustainability-case-competition",
@@ -10706,7 +10706,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-leeds-undergraduate-veterans-club",
@@ -10729,7 +10729,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-guide-leeds-undergraduate-case-competitions",
@@ -10752,7 +10752,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-guide-leeds-undergraduate-organizations-and-contacts",
@@ -10775,7 +10775,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-left-right-tim-improv-comedy",
@@ -10798,7 +10798,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-letters-of-love",
@@ -10821,7 +10821,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-libby-hall",
@@ -10844,7 +10844,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-lory-ann-s-test-portal",
@@ -10867,7 +10867,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 95
     },
     {
       "name": "offline-exact-magic-the-gathering-club",
@@ -10890,7 +10890,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 72
     },
     {
       "name": "offline-exact-malaysian-buffs",
@@ -10913,7 +10913,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-mariachi-sol-dorado",
@@ -10936,7 +10936,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 69
     },
     {
       "name": "offline-exact-marisha-s-test-portal",
@@ -10959,7 +10959,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-mba-ai-in-business-club",
@@ -10982,7 +10982,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 62
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-mba-and-ms-data-club",
@@ -11005,7 +11005,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-mba-association",
@@ -11028,7 +11028,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-mba-finance-club",
@@ -11051,7 +11051,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-mba-global-business-alliance",
@@ -11074,7 +11074,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-mba-marketing-club",
@@ -11097,7 +11097,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-mba-naturals-and-organics-club",
@@ -11120,7 +11120,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-mba-net-impact-club",
@@ -11143,7 +11143,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-mba-supply-chain-club",
@@ -11166,7 +11166,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-mba-veterans-club",
@@ -11189,7 +11189,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-mecha",
@@ -11212,7 +11212,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-guide-meet-buffs-with-similar-hobbies",
@@ -11235,7 +11235,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-men-of-excellence",
@@ -11258,7 +11258,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-men-s-baseball-sport-club",
@@ -11281,7 +11281,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-men-s-ice-hockey-d1-sport-club",
@@ -11304,7 +11304,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-men-s-ice-hockey-d2-sport-club",
@@ -11327,7 +11327,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-men-s-rugby-sport-club",
@@ -11350,7 +11350,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 95
     },
     {
       "name": "offline-exact-men-s-soccer-sport-club",
@@ -11373,7 +11373,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 74
     },
     {
       "name": "offline-exact-men-s-ultimate-sport-club",
@@ -11396,7 +11396,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 74
     },
     {
       "name": "offline-exact-men-s-volleyball-sport-club",
@@ -11419,7 +11419,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 52
+      "elapsedMs": 71
     },
     {
       "name": "offline-exact-men-s-water-polo-sport-club",
@@ -11442,7 +11442,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 51
+      "elapsedMs": 73
     },
     {
       "name": "offline-exact-meridian-creative-arts-journal",
@@ -11465,7 +11465,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 74
     },
     {
       "name": "offline-exact-mile-21-a-cappella",
@@ -11488,7 +11488,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 69
     },
     {
       "name": "offline-exact-mountain-time-magazine",
@@ -11511,7 +11511,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 64
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-mousai-at-cu-boulder-creative-collaborative-coalition",
@@ -11534,7 +11534,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-multicultural-business-student-association",
@@ -11557,7 +11557,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-multicultural-greek-council",
@@ -11580,7 +11580,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-guide-multicultural-greek-council-directory",
@@ -11603,7 +11603,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-multicultural-leadership-scholars",
@@ -11626,7 +11626,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-multiethnic-intervarsity-christian-fellowship",
@@ -11649,7 +11649,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-music-buffs",
@@ -11672,7 +11672,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-guide-music-classes-for-non-majors",
@@ -11695,7 +11695,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-music-industry-club",
@@ -11718,7 +11718,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-muslim-student-association",
@@ -11741,7 +11741,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-national-association-for-music-education",
@@ -11764,7 +11764,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-guide-national-pan-hellenic-council-directory",
@@ -11787,7 +11787,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 67
+      "elapsedMs": 98
     },
     {
       "name": "offline-exact-national-residence-hall-honorary",
@@ -11810,7 +11810,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-national-society-of-black-engineers",
@@ -11833,7 +11833,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-national-society-of-black-physicists",
@@ -11856,7 +11856,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-national-society-of-leadership-and-success",
@@ -11879,7 +11879,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-national-student-speech-language-hearing-association",
@@ -11902,7 +11902,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-native-american-law-students-association",
@@ -11925,7 +11925,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-native-graduate-student-group",
@@ -11948,7 +11948,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-navigators",
@@ -11971,7 +11971,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-nepalese-student-association",
@@ -11994,7 +11994,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-new-era-colorado",
@@ -12017,7 +12017,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-new-student-and-family-programs",
@@ -12040,7 +12040,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-nightride",
@@ -12063,7 +12063,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-nmdp-chapter",
@@ -12086,7 +12086,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-oaks-international",
@@ -12109,7 +12109,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 41
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-off-campus-life",
@@ -12132,7 +12132,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-off-campus-life-joint-board",
@@ -12155,7 +12155,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-office-of-fraternity-sorority-life",
@@ -12178,7 +12178,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 95
     },
     {
       "name": "offline-exact-office-of-institutional-equity-and-compliance",
@@ -12201,7 +12201,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 71
     },
     {
       "name": "offline-exact-omega-chi-epsilon-alpha-xi-chapter",
@@ -12224,7 +12224,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 68
     },
     {
       "name": "offline-exact-omega-psi-phi-fraternity-inc",
@@ -12247,7 +12247,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 72
     },
     {
       "name": "offline-exact-on-that-note",
@@ -12270,7 +12270,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-on-the-rocks-a-cappella",
@@ -12293,7 +12293,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-one-note-stand-acappella",
@@ -12316,7 +12316,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-onizuka-hall",
@@ -12339,7 +12339,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-options-risk-and-capital-association",
@@ -12362,7 +12362,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-ostem-at-cu-boulder",
@@ -12385,7 +12385,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 41
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-guide-outdoor-pursuits",
@@ -12408,7 +12408,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-outlaw",
@@ -12431,7 +12431,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-oyate-native-american-and-indigenous-student-organization",
@@ -12454,7 +12454,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 81
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-pagan-student-association",
@@ -12477,7 +12477,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 53
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-painting-pals",
@@ -12500,7 +12500,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 54
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-panhellenic-council",
@@ -12523,7 +12523,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 52
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-guide-panhellenic-sorority-directory",
@@ -12546,7 +12546,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-partners-in-health-engage",
@@ -12569,7 +12569,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-people-who-puzzle",
@@ -12592,7 +12592,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-pershing-rifles-company-b-9",
@@ -12615,7 +12615,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-phi-alpha-delta",
@@ -12638,7 +12638,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-phi-beta-sigma-fraternity-inc",
@@ -12661,7 +12661,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-phi-delta-theta",
@@ -12684,7 +12684,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-phi-gamma-nu",
@@ -12707,7 +12707,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-phi-kappa-sigma",
@@ -12730,7 +12730,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 90
     },
     {
       "name": "offline-exact-phi-sigma-pi-delta-sigma-chapter",
@@ -12753,7 +12753,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-phi-sigma-rho",
@@ -12776,7 +12776,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-philosophy-and-law-society",
@@ -12799,7 +12799,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-photography-club",
@@ -12822,7 +12822,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-pi-beta-phi",
@@ -12845,7 +12845,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-pi-lambda-chi-latina-sorority-inc",
@@ -12868,7 +12868,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-pickleball-club",
@@ -12891,7 +12891,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-pickup-soccer-club",
@@ -12914,7 +12914,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-pokemon-tcg-at-boulder",
@@ -12937,7 +12937,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-pokemon-vgc-club",
@@ -12960,7 +12960,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 80
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-polish-student-association",
@@ -12983,7 +12983,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 53
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-pre-anesthesiologist-assistant-club",
@@ -13006,7 +13006,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 55
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-pre-business-rap",
@@ -13029,7 +13029,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-pre-vet-club",
@@ -13052,7 +13052,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-program-council",
@@ -13075,7 +13075,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-program-in-exploratory-studies",
@@ -13098,7 +13098,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-psi-chi-cu-boulder-chapter",
@@ -13121,7 +13121,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-psychedelic-club",
@@ -13144,7 +13144,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-pt-outreach",
@@ -13167,7 +13167,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 41
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-public-relations-student-society-of-america",
@@ -13190,7 +13190,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-queer-book-club",
@@ -13213,7 +13213,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-queer-fitness-club",
@@ -13236,7 +13236,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 92
     },
     {
       "name": "offline-exact-ralphie-s-closet",
@@ -13259,7 +13259,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 69
     },
     {
       "name": "offline-exact-renova-new-music-ensemble",
@@ -13282,7 +13282,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 71
     },
     {
       "name": "offline-exact-residence-hall-association",
@@ -13305,7 +13305,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 68
     },
     {
       "name": "offline-exact-residence-life",
@@ -13328,7 +13328,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 62
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-residential-quad-aden-brackett-cockrell-crosman-reed",
@@ -13351,7 +13351,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 68
     },
     {
       "name": "offline-exact-ritmos-latinos",
@@ -13374,7 +13374,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-roam-boulder",
@@ -13397,7 +13397,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-rocky-mountain-interdisciplinary-history-conference",
@@ -13420,7 +13420,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-roller-hockey-sport-club",
@@ -13443,7 +13443,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 68
     },
     {
       "name": "offline-exact-rooted-campus-ministries",
@@ -13466,7 +13466,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-salesforce-student-group",
@@ -13489,7 +13489,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-saudi-student-association-at-the-university-of-colorado-at-boulder",
@@ -13512,7 +13512,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-scholars-of-finance",
@@ -13535,7 +13535,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-school-of-education-student-government",
@@ -13558,7 +13558,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-science-community-outreach-program-and-education",
@@ -13581,7 +13581,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-science-under-the-dome",
@@ -13604,7 +13604,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-sea-u",
@@ -13627,7 +13627,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-senior-class-council",
@@ -13650,7 +13650,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-service-and-social-action-llc",
@@ -13673,7 +13673,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-service-learning-impact-in-community-engagement",
@@ -13696,7 +13696,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-sewall-hall",
@@ -13719,7 +13719,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 65
     },
     {
       "name": "offline-exact-sigma-alpha-epsilon-pi",
@@ -13742,7 +13742,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-sigma-alpha-mu",
@@ -13765,7 +13765,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 87
     },
     {
       "name": "offline-exact-sigma-chi",
@@ -13788,7 +13788,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-sigma-gamma-rho-sorority-inc",
@@ -13811,7 +13811,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 72
     },
     {
       "name": "offline-exact-sigma-gamma-tau",
@@ -13834,7 +13834,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 63
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-sigma-lambda-beta-intl-fraternity-inc",
@@ -13857,7 +13857,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-sigma-lambda-gamma-national-sorority-inc",
@@ -13880,7 +13880,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-sigma-phi-epsilon",
@@ -13903,7 +13903,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-sigma-pi",
@@ -13926,7 +13926,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-sigma-psi-zeta-sorority-inc",
@@ -13949,7 +13949,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-sikh-student-association",
@@ -13972,7 +13972,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-silicon-flatirons-student-group",
@@ -13995,7 +13995,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-silver-wings-bernadette-m-jarvis-chapter",
@@ -14018,7 +14018,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-sky-campus-happiness-cu-boulder",
@@ -14041,7 +14041,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-skyforge-engineering-club",
@@ -14064,7 +14064,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 41
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-smile",
@@ -14087,7 +14087,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-smith-hall",
@@ -14110,7 +14110,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-snowboard-sport-club",
@@ -14133,7 +14133,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-society-for-human-resource-management-student-chapter-shrm",
@@ -14156,7 +14156,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-society-for-industrial-and-applied-mathematics-graduate-chapter",
@@ -14179,7 +14179,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-society-of-asian-scientists-and-engineers",
@@ -14202,7 +14202,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 62
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-society-of-environmental-engineers",
@@ -14225,7 +14225,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 93
     },
     {
       "name": "offline-exact-society-of-ethical-engineers",
@@ -14248,7 +14248,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-society-of-hispanic-professional-engineers",
@@ -14271,7 +14271,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 72
     },
     {
       "name": "offline-exact-society-of-physics-students",
@@ -14294,7 +14294,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 86
     },
     {
       "name": "offline-exact-society-of-women-engineers-cu-boulder",
@@ -14317,7 +14317,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 126
     },
     {
       "name": "offline-exact-solar-car-club",
@@ -14340,7 +14340,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-south-asian-student-association",
@@ -14363,7 +14363,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-spacemed-engineering-alliance",
@@ -14386,7 +14386,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-spaghetti-confession-improv",
@@ -14409,7 +14409,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-spanish-and-portuguese-graduate-association",
@@ -14432,7 +14432,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-sports-analytics-club",
@@ -14455,7 +14455,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-stearns-east-west",
@@ -14478,7 +14478,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-stem-routes",
@@ -14501,7 +14501,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-stories-and-societies-rap",
@@ -14524,7 +14524,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-strategies-for-ecology-education-diversity-and-sustainability",
@@ -14547,7 +14547,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 89
     },
     {
       "name": "offline-exact-student-affiliate-chapter-of-the-american-society-of-landscape-architects-at-cu-boulder",
@@ -14570,7 +14570,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 69
     },
     {
       "name": "offline-exact-student-bar-association",
@@ -14593,7 +14593,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 67
     },
     {
       "name": "offline-exact-student-conduct-conflict-resolution",
@@ -14616,7 +14616,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-student-legal-services",
@@ -14639,7 +14639,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-student-life-assessment",
@@ -14662,7 +14662,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-student-life-communication-marketing",
@@ -14685,7 +14685,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 65
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-guide-student-media-opportunities",
@@ -14708,7 +14708,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-student-mobilization-at-cu-boulder",
@@ -14731,7 +14731,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-student-national-medical-association-maps",
@@ -14754,7 +14754,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-student-organ-donation-advocates-at-cu-boulder",
@@ -14777,7 +14777,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-student-organizations-allocation-committee",
@@ -14800,7 +14800,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-student-outreach-advocacy-support",
@@ -14823,7 +14823,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-guide-student-sustainability-opportunities",
@@ -14846,7 +14846,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-student-veterans-association",
@@ -14869,7 +14869,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-students-against-campus-sexual-assault",
@@ -14892,7 +14892,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-students-against-unjust-imprisonment",
@@ -14915,7 +14915,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-students-for-united-campus-workers-colorado",
@@ -14938,7 +14938,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-students-supporting-israel",
@@ -14961,7 +14961,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-success-enabled-pilots",
@@ -14984,7 +14984,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-survivor-club",
@@ -15007,7 +15007,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-sustainable-business-club",
@@ -15030,7 +15030,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-swap",
@@ -15053,7 +15053,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 64
+      "elapsedMs": 93
     },
     {
       "name": "offline-exact-swim-dive-sport-club",
@@ -15076,7 +15076,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 71
     },
     {
       "name": "offline-exact-table-tennis-at-cu",
@@ -15099,7 +15099,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-taekwondo-sport-club",
@@ -15122,7 +15122,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 72
     },
     {
       "name": "offline-exact-taiwanese-student-association-at-cu",
@@ -15145,7 +15145,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-tamid-group-at-university-of-colorado-boulder",
@@ -15168,7 +15168,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-tarot-club",
@@ -15191,7 +15191,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-tau-beta-pi",
@@ -15214,7 +15214,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-tau-psi-omega-fraternity-inc",
@@ -15237,7 +15237,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-tau-sigma-national-honor-society-for-transfer-students",
@@ -15260,7 +15260,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-tea-club",
@@ -15283,7 +15283,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-team-enough-cu-boulder",
@@ -15306,7 +15306,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-tedxcu",
@@ -15329,7 +15329,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-tennis-sport-club",
@@ -15352,7 +15352,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-thai-student-association",
@@ -15375,7 +15375,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-the-annex",
@@ -15398,7 +15398,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-the-bold-center",
@@ -15421,7 +15421,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-the-charge",
@@ -15444,7 +15444,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 37
+      "elapsedMs": 49
     },
     {
       "name": "offline-exact-the-colorado-historian",
@@ -15467,7 +15467,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 51
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-the-connection",
@@ -15490,7 +15490,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-the-cosplay-club",
@@ -15513,7 +15513,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 51
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-the-diabetes-link-at-cu",
@@ -15536,7 +15536,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 51
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-the-free-read-book-club",
@@ -15559,7 +15559,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-the-harvest-club",
@@ -15582,7 +15582,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-the-herd-leadership-council",
@@ -15605,7 +15605,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 103
     },
     {
       "name": "offline-exact-the-napoleon-club",
@@ -15628,7 +15628,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 78
     },
     {
       "name": "offline-exact-the-neurodiversity-alliance",
@@ -15651,7 +15651,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 73
     },
     {
       "name": "offline-exact-the-optomists-pre-optometry-club-at-cu",
@@ -15674,7 +15674,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-the-rocky-mountain-philosophy-conference",
@@ -15697,7 +15697,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-the-tango-club",
@@ -15720,7 +15720,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-the-women-s-network-cu-boulder",
@@ -15743,7 +15743,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 64
+      "elapsedMs": 54
     },
     {
       "name": "offline-exact-theta-tau-eta-gamma-chapter",
@@ -15766,7 +15766,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-thomistic-institute-at-cu",
@@ -15789,7 +15789,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-toki-pona-club",
@@ -15812,7 +15812,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 39
+      "elapsedMs": 50
     },
     {
       "name": "offline-exact-transfer-buffs",
@@ -15835,7 +15835,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-triangle-fraternity",
@@ -15858,7 +15858,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-triathlon-sport-club",
@@ -15881,7 +15881,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-tsa-telugu-student-association",
@@ -15904,7 +15904,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-turkish-student-association",
@@ -15927,7 +15927,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-turning-point-usa-at-the-university-of-colorado-boulder",
@@ -15950,7 +15950,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-u-s-peace-corps",
@@ -15973,7 +15973,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-ucb-titan-productions",
@@ -15996,7 +15996,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-ukrainian-cultural-club-at-cu",
@@ -16019,7 +16019,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-guide-undergraduate-research-opportunities-program-urop",
@@ -16042,7 +16042,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 66
     },
     {
       "name": "offline-exact-united-mexican-american-students",
@@ -16065,7 +16065,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 90
     },
     {
       "name": "offline-exact-university-housing",
@@ -16088,7 +16088,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 84
     },
     {
       "name": "offline-exact-university-lutheran-chapel",
@@ -16111,7 +16111,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 68
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-university-memorial-center",
@@ -16134,7 +16134,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 61
+      "elapsedMs": 94
     },
     {
       "name": "offline-exact-university-of-colorado-boulder-bengali-cultural-society",
@@ -16157,7 +16157,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 55
+      "elapsedMs": 83
     },
     {
       "name": "offline-exact-university-of-colorado-boulder-chapter-of-society-of-professional-journalists",
@@ -16180,7 +16180,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 51
+      "elapsedMs": 99
     },
     {
       "name": "offline-exact-university-of-colorado-boulder-engineering-council",
@@ -16203,7 +16203,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 110
     },
     {
       "name": "offline-exact-university-of-colorado-boulder-international-tuba-euphonium-association",
@@ -16226,7 +16226,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 82
     },
     {
       "name": "offline-exact-university-of-colorado-boulder-running-club",
@@ -16249,7 +16249,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 80
     },
     {
       "name": "offline-exact-university-of-colorado-cross-fitness-club",
@@ -16272,7 +16272,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-university-of-colorado-emergency-medical-services",
@@ -16295,7 +16295,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-university-of-colorado-eventing-team",
@@ -16318,7 +16318,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 62
     },
     {
       "name": "offline-exact-university-of-colorado-trampoline-club",
@@ -16341,7 +16341,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-university-of-colorado-trumpet-alliance",
@@ -16364,7 +16364,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-vaw-global-health-alliances-cu-boulder-chapter",
@@ -16387,7 +16387,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-verve-collisionz",
@@ -16410,7 +16410,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 97
     },
     {
       "name": "offline-exact-veteran-military-affairs",
@@ -16433,7 +16433,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 72
     },
     {
       "name": "offline-exact-vietnamese-student-association",
@@ -16456,7 +16456,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 70
     },
     {
       "name": "offline-exact-voices-of-equity-chapter-university-of-colorado-boulder",
@@ -16479,7 +16479,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 76
     },
     {
       "name": "offline-exact-guide-volunteer-opportunities",
@@ -16502,7 +16502,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-weber-hall",
@@ -16525,7 +16525,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-willard-hall",
@@ -16548,7 +16548,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 61
     },
     {
       "name": "offline-exact-williams-village-art-collective",
@@ -16571,7 +16571,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-williams-village-north",
@@ -16594,7 +16594,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-women-and-gender-minorities-in-chemistry",
@@ -16617,7 +16617,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 53
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-women-in-design-and-planning",
@@ -16640,7 +16640,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 69
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-women-in-economics",
@@ -16663,7 +16663,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 51
+      "elapsedMs": 57
     },
     {
       "name": "offline-exact-women-in-finance",
@@ -16686,7 +16686,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-women-in-philosophy",
@@ -16709,7 +16709,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-women-in-sports-at-the-university-of-colorado-boulder",
@@ -16732,7 +16732,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 64
     },
     {
       "name": "offline-exact-women-of-aeronautics-and-astronautics",
@@ -16755,7 +16755,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 85
     },
     {
       "name": "offline-exact-women-of-color-in-stem",
@@ -16778,7 +16778,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 63
     },
     {
       "name": "offline-exact-women-s-dance-sport-club",
@@ -16801,7 +16801,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 71
     },
     {
       "name": "offline-exact-women-s-ice-hockey-sport-club",
@@ -16824,7 +16824,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 70
     },
     {
       "name": "offline-exact-women-s-rugby-sport-club",
@@ -16847,7 +16847,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-women-s-soccer-sport-club",
@@ -16870,7 +16870,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 49
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-women-s-softball-sport-club",
@@ -16893,7 +16893,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-women-s-ultimate-sport-club",
@@ -16916,7 +16916,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-women-s-volleyball-sport-club",
@@ -16939,7 +16939,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 51
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-women-s-water-polo-sport-club",
@@ -16962,7 +16962,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 59
     },
     {
       "name": "offline-exact-young-democratic-socialists-of-america",
@@ -16985,7 +16985,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 60
     },
     {
       "name": "offline-exact-young-life-college",
@@ -17008,7 +17008,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 56
     },
     {
       "name": "offline-exact-youth-protection",
@@ -17031,7 +17031,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 61
+      "elapsedMs": 55
     },
     {
       "name": "offline-exact-yu-gi-oh-club",
@@ -17054,7 +17054,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 37
+      "elapsedMs": 49
     },
     {
       "name": "offline-exact-zeta-phi-beta-sorority-inc",
@@ -17077,7 +17077,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 41
+      "elapsedMs": 52
     },
     {
       "name": "offline-exact-zeta-psi",
@@ -17100,7 +17100,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 58
     },
     {
       "name": "offline-exact-biology-honors-society",
@@ -17123,7 +17123,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 58
     },
     {
       "name": "offline-outdoors-excludes-badminton-religion",
@@ -17146,7 +17146,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 65
     },
     {
       "name": "offline-comma-positive-after-negative",
@@ -17169,7 +17169,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 41
+      "elapsedMs": 58
     },
     {
       "name": "offline-comma-climbing-after-negative",
@@ -17192,7 +17192,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 41
+      "elapsedMs": 56
     },
     {
       "name": "offline-no-experience-is-not-dislike",
@@ -17215,7 +17215,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 56
     },
     {
       "name": "offline-dont-have-experience-is-not-dislike",
@@ -17238,7 +17238,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 57
     },
     {
       "name": "offline-not-sure-is-not-dislike",
@@ -17261,7 +17261,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 90
     },
     {
       "name": "offline-no-preference-positive",
@@ -17284,7 +17284,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 66
     },
     {
       "name": "offline-but-changes-topic",
@@ -17307,7 +17307,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 76
     },
     {
       "name": "offline-curly-contraction",
@@ -17330,7 +17330,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 82
     },
     {
       "name": "offline-exclude-club-name",
@@ -17353,7 +17353,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 65
     },
     {
       "name": "offline-exclude-quoted-name",
@@ -17376,7 +17376,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 46
+      "elapsedMs": 63
     },
     {
       "name": "offline-exclude-pottery-synonym",
@@ -17399,7 +17399,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 62
     },
     {
       "name": "offline-exclude-ai-alias",
@@ -17422,7 +17422,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 66
     },
     {
       "name": "offline-not-only-is-inclusive",
@@ -17445,7 +17445,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 41
+      "elapsedMs": 52
     },
     {
       "name": "offline-without-faith",
@@ -17468,7 +17468,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 62
     },
     {
       "name": "offline-not-into-sports",
@@ -17491,7 +17491,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 58
     },
     {
       "name": "offline-except-badminton",
@@ -17514,7 +17514,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 48
+      "elapsedMs": 65
     },
     {
       "name": "offline-not-interested-in-religion",
@@ -17537,7 +17537,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 64
     },
     {
       "name": "offline-zero-knowledge-is-not-dislike",
@@ -17560,7 +17560,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 44
+      "elapsedMs": 60
     },
     {
       "name": "offline-explicit-name-with-punctuation",
@@ -17583,7 +17583,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 50
+      "elapsedMs": 67
     },
     {
       "name": "offline-short-followup",
@@ -17606,7 +17606,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 63
+      "elapsedMs": 56
     },
     {
       "name": "offline-current-ai-beats-climbing",
@@ -17629,7 +17629,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 61
     },
     {
       "name": "offline-changed-mind-restores-topic",
@@ -17652,7 +17652,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 54
+      "elapsedMs": 71
     },
     {
       "name": "offline-prior-exclusion-persists",
@@ -17675,7 +17675,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 47
+      "elapsedMs": 67
     },
     {
       "name": "offline-bounded-malformed-history",
@@ -17698,14 +17698,14 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 57
+      "elapsedMs": 85
     },
     {
       "name": "offline-edge-null",
       "group": "offline Finder",
       "passed": true,
       "status": 400,
-      "elapsedMs": 2
+      "elapsedMs": 3
     },
     {
       "name": "offline-edge-malformed",
@@ -17719,14 +17719,14 @@
       "group": "offline Finder",
       "passed": true,
       "status": 400,
-      "elapsedMs": 2
+      "elapsedMs": 3
     },
     {
       "name": "offline-edge-missing-message",
       "group": "offline Finder",
       "passed": true,
       "status": 400,
-      "elapsedMs": 2
+      "elapsedMs": 1
     },
     {
       "name": "offline-edge-long",
@@ -17756,7 +17756,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 42
+      "elapsedMs": 69
     },
     {
       "name": "offline-edge-corrupt-history",
@@ -17779,7 +17779,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 45
+      "elapsedMs": 74
     },
     {
       "name": "offline-edge-all-hidden",
@@ -17790,7 +17790,7 @@
       "ids": [],
       "kinds": [],
       "followUp": null,
-      "elapsedMs": 10
+      "elapsedMs": 14
     },
     {
       "name": "offline-edge-three-eligible",
@@ -17809,7 +17809,7 @@
         "explore"
       ],
       "followUp": null,
-      "elapsedMs": 10
+      "elapsedMs": 13
     },
     {
       "name": "offline-edge-duplicate-hidden",
@@ -17832,11 +17832,34 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 43
+      "elapsedMs": 64
     },
     {
       "name": "live-profile-climbing-newcomer",
       "group": "live Finder",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "hiking-club-at-cu",
+        "cu-disc-golf",
+        "alpine-club-at-cu",
+        "backcountry-squatters",
+        "guide-outdoor-pursuits"
+      ],
+      "kinds": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "similar"
+      ],
+      "followUp": "Are you interested in any specific outdoor activity like hiking, climbing, or disc golf?",
+      "elapsedMs": 1665
+    },
+    {
+      "name": "live-quiz-climbing-newcomer",
+      "group": "live quiz",
       "passed": true,
       "status": 200,
       "mode": "live",
@@ -17855,30 +17878,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 7540
-    },
-    {
-      "name": "live-quiz-climbing-newcomer",
-      "group": "live quiz",
-      "passed": true,
-      "status": 200,
-      "mode": "live",
-      "ids": [
-        "hiking-club-at-cu",
-        "cu-disc-golf",
-        "alpine-club-at-cu",
-        "big-mountain-club",
-        "university-of-colorado-cross-fitness-club"
-      ],
-      "kinds": [
-        "match",
-        "match",
-        "match",
-        "match",
-        "similar"
-      ],
-      "followUp": null,
-      "elapsedMs": 1587
+      "elapsedMs": 5008
     },
     {
       "name": "live-profile-pottery-maker",
@@ -17900,8 +17900,8 @@
         "similar",
         "similar"
       ],
-      "followUp": null,
-      "elapsedMs": 1230
+      "followUp": "Would you prefer a club focused specifically on ceramics (CU Ceramics Club) or one with a broader focus on general art creation (Art Unbound)?",
+      "elapsedMs": 1279
     },
     {
       "name": "live-quiz-pottery-maker",
@@ -17924,7 +17924,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 1009
+      "elapsedMs": 839
     },
     {
       "name": "live-profile-startup-curious",
@@ -17935,9 +17935,9 @@
       "ids": [
         "boulder-venture-club",
         "boulder-launchpad",
+        "guide-innovation-events-and-opportunities",
         "cu-american-marketing-association",
-        "cu-women-in-business",
-        "global-business-club"
+        "cu-women-in-business"
       ],
       "kinds": [
         "match",
@@ -17947,7 +17947,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 1278
+      "elapsedMs": 1238
     },
     {
       "name": "live-quiz-startup-curious",
@@ -17958,9 +17958,9 @@
       "ids": [
         "boulder-venture-club",
         "boulder-launchpad",
+        "guide-innovation-events-and-opportunities",
         "cu-american-marketing-association",
-        "cu-women-in-business",
-        "global-business-club"
+        "cu-women-in-business"
       ],
       "kinds": [
         "match",
@@ -17969,8 +17969,8 @@
         "similar",
         "similar"
       ],
-      "followUp": "Would you prefer clubs focused on hands-on startup building or broader networking within the venture capital ecosystem?",
-      "elapsedMs": 1327
+      "followUp": null,
+      "elapsedMs": 1042
     },
     {
       "name": "live-profile-board-game-social",
@@ -17981,9 +17981,9 @@
       "ids": [
         "cu-board-game-club",
         "boulderite-chess-club",
-        "cu-melee-club",
-        "cu-smash-ultimate",
-        "cu-warhammer-buffs"
+        "cu-social-deduction-game-club",
+        "pokemon-vgc-club",
+        "cu-fighting-games"
       ],
       "kinds": [
         "match",
@@ -17993,7 +17993,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 1284
+      "elapsedMs": 1183
     },
     {
       "name": "live-quiz-board-game-social",
@@ -18003,10 +18003,10 @@
       "mode": "live",
       "ids": [
         "cu-board-game-club",
-        "guide-alienware-buffalo-esports-and-gaming-lounge",
-        "boulderite-chess-club",
-        "brawlstars-student-association",
-        "cu-fighting-games"
+        "cu-fighting-games",
+        "cu-social-deduction-game-club",
+        "pokemon-vgc-club",
+        "the-napoleon-club"
       ],
       "kinds": [
         "match",
@@ -18016,34 +18016,11 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 1091
+      "elapsedMs": 1474
     },
     {
       "name": "live-profile-sustainability-volunteer",
       "group": "live Finder",
-      "passed": true,
-      "status": 200,
-      "mode": "live",
-      "ids": [
-        "cu-farm-garden-club",
-        "cu-citizen-s-climate-lobby",
-        "cu-energy-club",
-        "cu-herpetology-club",
-        "student-affiliate-chapter-of-the-american-society-of-landscape-architects-at-cu-boulder"
-      ],
-      "kinds": [
-        "match",
-        "similar",
-        "similar",
-        "similar",
-        "similar"
-      ],
-      "followUp": null,
-      "elapsedMs": 1032
-    },
-    {
-      "name": "live-quiz-sustainability-volunteer",
-      "group": "live quiz",
       "passed": true,
       "status": 200,
       "mode": "live",
@@ -18061,8 +18038,31 @@
         "similar",
         "similar"
       ],
-      "followUp": null,
-      "elapsedMs": 1438
+      "followUp": "Would you prefer hands-on environmental work like farming, or broader community service opportunities?",
+      "elapsedMs": 1321
+    },
+    {
+      "name": "live-quiz-sustainability-volunteer",
+      "group": "live quiz",
+      "passed": true,
+      "status": 200,
+      "mode": "live",
+      "ids": [
+        "cu-farm-garden-club",
+        "cu-citizen-s-climate-lobby",
+        "cu-energy-club",
+        "cu-herpetology-club",
+        "student-affiliate-chapter-of-the-american-society-of-landscape-architects-at-cu-boulder"
+      ],
+      "kinds": [
+        "match",
+        "similar",
+        "similar",
+        "similar",
+        "similar"
+      ],
+      "followUp": "Would you prefer a club focused on broader community service projects or one centered specifically on environmental action and gardening?",
+      "elapsedMs": 1092
     },
     {
       "name": "live-profile-swing-dancer",
@@ -18085,7 +18085,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 1872
+      "elapsedMs": 1638
     },
     {
       "name": "live-quiz-swing-dancer",
@@ -18096,9 +18096,9 @@
       "ids": [
         "cu-boulder-swing-dance",
         "elevation-k-pop-dance-crew",
-        "cu-breaking-hip-hop-club",
+        "cu-boulder-milana",
         "buffalo-country-swing",
-        "the-tango-club"
+        "cu-breaking-hip-hop-club"
       ],
       "kinds": [
         "match",
@@ -18108,7 +18108,7 @@
         "match"
       ],
       "followUp": null,
-      "elapsedMs": 2162
+      "elapsedMs": 1928
     },
     {
       "name": "live-profile-global-debate",
@@ -18120,8 +18120,8 @@
         "international-affairs-club",
         "cu-model-united-nations",
         "global-business-club",
-        "multicultural-business-student-association",
-        "cu-american-marketing-association"
+        "cu-advertising-club",
+        "mba-global-business-alliance"
       ],
       "kinds": [
         "match",
@@ -18130,8 +18130,8 @@
         "similar",
         "similar"
       ],
-      "followUp": "Are you interested in the business or policy aspects of international affairs, or would you prefer a broader general interest club?",
-      "elapsedMs": 1529
+      "followUp": null,
+      "elapsedMs": 1397
     },
     {
       "name": "live-quiz-global-debate",
@@ -18143,8 +18143,8 @@
         "international-affairs-club",
         "cu-model-united-nations",
         "global-business-club",
-        "multicultural-business-student-association",
-        "cu-american-marketing-association"
+        "cu-advertising-club",
+        "mba-global-business-alliance"
       ],
       "kinds": [
         "match",
@@ -18153,8 +18153,8 @@
         "similar",
         "similar"
       ],
-      "followUp": "Would you prefer a club focused specifically on global policy and diplomacy, or are you also open to international business perspectives?",
-      "elapsedMs": 1626
+      "followUp": "Would you prefer a club focused on general global topics, debate/policy simulation, or international business?",
+      "elapsedMs": 1525
     },
     {
       "name": "live-profile-writer",
@@ -18166,8 +18166,8 @@
         "meridian-creative-arts-journal",
         "amuse-creative-writing-club",
         "creative-nonfiction-club",
-        "the-colorado-historian",
-        "her-campus-cu-boulder"
+        "graduate-creative-writing-collective",
+        "the-colorado-historian"
       ],
       "kinds": [
         "match",
@@ -18176,8 +18176,8 @@
         "similar",
         "similar"
       ],
-      "followUp": null,
-      "elapsedMs": 1329
+      "followUp": "Are you interested in specific genres like nonfiction or visual arts alongside general creative writing?",
+      "elapsedMs": 1557
     },
     {
       "name": "live-quiz-writer",
@@ -18189,8 +18189,8 @@
         "meridian-creative-arts-journal",
         "amuse-creative-writing-club",
         "creative-nonfiction-club",
-        "the-colorado-historian",
-        "her-campus-cu-boulder"
+        "graduate-creative-writing-collective",
+        "the-colorado-historian"
       ],
       "kinds": [
         "match",
@@ -18199,8 +18199,8 @@
         "similar",
         "similar"
       ],
-      "followUp": null,
-      "elapsedMs": 1553
+      "followUp": "Do you prefer general fiction/poetry workshops or specific genres like creative nonfiction?",
+      "elapsedMs": 1578
     },
     {
       "name": "live-profile-asl-learner",
@@ -18223,7 +18223,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 905
+      "elapsedMs": 867
     },
     {
       "name": "live-quiz-asl-learner",
@@ -18246,7 +18246,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 1039
+      "elapsedMs": 970
     },
     {
       "name": "live-profile-badminton-player",
@@ -18256,10 +18256,10 @@
       "mode": "live",
       "ids": [
         "badminton-club",
+        "intramural-badminton",
         "cu-basketball-organization",
         "cu-boulder-squash-club",
-        "cu-buffs-team-handball-club",
-        "cu-gaelic-club"
+        "cu-buffs-team-handball-club"
       ],
       "kinds": [
         "match",
@@ -18269,7 +18269,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 1043
+      "elapsedMs": 881
     },
     {
       "name": "live-quiz-badminton-player",
@@ -18279,10 +18279,10 @@
       "mode": "live",
       "ids": [
         "badminton-club",
+        "intramural-badminton",
         "cu-basketball-organization",
         "cu-boulder-squash-club",
-        "cu-buffs-team-handball-club",
-        "cu-gaelic-club"
+        "cu-buffs-team-handball-club"
       ],
       "kinds": [
         "match",
@@ -18292,7 +18292,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 1007
+      "elapsedMs": 792
     },
     {
       "name": "live-profile-arts-and-crafts",
@@ -18303,19 +18303,19 @@
       "ids": [
         "art-unbound",
         "crochet-and-conversation",
-        "williams-village-art-collective",
-        "big-dumb-rockets",
-        "blueprint-boulder"
+        "cu-ceramics-club",
+        "batman-comics-club",
+        "cu-boulder-design-club"
       ],
       "kinds": [
         "match",
         "match",
-        "match",
+        "similar",
         "similar",
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 1466
+      "elapsedMs": 1195
     },
     {
       "name": "live-quiz-arts-and-crafts",
@@ -18337,8 +18337,8 @@
         "similar",
         "similar"
       ],
-      "followUp": "Would you like to explore clubs focused on specific art mediums (like ceramics or photography) or other creative hobbies?",
-      "elapsedMs": 1408
+      "followUp": "Would you prefer a club focused primarily on the technical practice of crochet, or one that emphasizes collaborative art creation?",
+      "elapsedMs": 1155
     },
     {
       "name": "live-profile-no-catalog-fit",
@@ -18360,15 +18360,15 @@
         "explore",
         "explore"
       ],
-      "followUp": "None of the current suggestions fit. Could you describe your interests or goals more broadly so I can find a relevant club?",
-      "elapsedMs": 873
+      "followUp": "None of the current suggestions fit. Could you clarify your interests (e.g., arts, sports, academics) or goals to help me find a better match?",
+      "elapsedMs": 828
     },
     {
       "name": "live-quiz-no-catalog-fit",
       "group": "live quiz",
       "passed": true,
       "status": 200,
-      "mode": "live",
+      "mode": "baseline",
       "ids": [
         "cu-ceramics-club",
         "boulder-venture-club",
@@ -18383,8 +18383,8 @@
         "explore",
         "explore"
       ],
-      "followUp": "Underwater Basket Weaving is not in the current suggestions. Would you like to browse clubs focused on crafts, hobbies, or special interests instead?",
-      "elapsedMs": 781
+      "followUp": null,
+      "elapsedMs": 340
     },
     {
       "name": "live-outdoors-excludes-badminton-religion",
@@ -18395,9 +18395,9 @@
       "ids": [
         "cu-climbing-team",
         "alpine-club-at-cu",
-        "cu-disc-golf",
-        "hiking-club-at-cu",
-        "big-mountain-club"
+        "backcountry-squatters",
+        "guide-outdoor-pursuits",
+        "intramural-outdoor-soccer"
       ],
       "kinds": [
         "match",
@@ -18407,7 +18407,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 1259
+      "elapsedMs": 920
     },
     {
       "name": "live-comma-positive-after-negative",
@@ -18429,8 +18429,8 @@
         "similar",
         "similar"
       ],
-      "followUp": "Would you prefer a club focused specifically on hands-on pottery making or broader creative art projects?",
-      "elapsedMs": 1161
+      "followUp": null,
+      "elapsedMs": 945
     },
     {
       "name": "live-comma-climbing-after-negative",
@@ -18453,7 +18453,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 925
+      "elapsedMs": 1045
     },
     {
       "name": "live-no-experience-is-not-dislike",
@@ -18475,8 +18475,8 @@
         "similar",
         "similar"
       ],
-      "followUp": "Would you prefer a club focused specifically on instruction (clinics) or one that includes competition?",
-      "elapsedMs": 1181
+      "followUp": null,
+      "elapsedMs": 1046
     },
     {
       "name": "live-dont-have-experience-is-not-dislike",
@@ -18486,10 +18486,10 @@
       "mode": "live",
       "ids": [
         "cu-ceramics-club",
-        "art-unbound",
-        "cu-boulder-design-club",
-        "give-us-the-f-ing-camera-productions",
-        "mousai-at-cu-boulder-creative-collaborative-coalition"
+        "ai-club-at-cu-boulder",
+        "cu-amateur-radio-club",
+        "guide-engineering-undergraduate-research-experience",
+        "fashion-case-club"
       ],
       "kinds": [
         "match",
@@ -18498,8 +18498,8 @@
         "similar",
         "similar"
       ],
-      "followUp": "Are you looking for a casual social group or something with more structured instruction?",
-      "elapsedMs": 936
+      "followUp": "Would you like to explore other creative clubs, such as the improv comedy troupe Emergency Painting?",
+      "elapsedMs": 940
     },
     {
       "name": "live-not-sure-is-not-dislike",
@@ -18521,8 +18521,8 @@
         "similar",
         "similar"
       ],
-      "followUp": "Would you prefer a club focused on beginner-friendly clinics (Alpine Club) or one that emphasizes skill-building alongside competition (Climbing Team)?",
-      "elapsedMs": 1271
+      "followUp": "Would you prefer a club focused on beginner-friendly clinics (Alpine Club) or a team environment that emphasizes skill development over competition?",
+      "elapsedMs": 1820
     },
     {
       "name": "live-no-preference-positive",
@@ -18545,7 +18545,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 934
+      "elapsedMs": 1172
     },
     {
       "name": "live-but-changes-topic",
@@ -18568,7 +18568,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 752
+      "elapsedMs": 867
     },
     {
       "name": "live-current-ai-beats-climbing",
@@ -18580,8 +18580,8 @@
         "artificial-intelligence-student-association",
         "ai-club-at-cu-boulder",
         "ai-development-club",
-        "cu-autonomous-racing",
-        "buffs-in-action"
+        "cu-climbing-team",
+        "cu-autonomous-racing"
       ],
       "kinds": [
         "match",
@@ -18590,8 +18590,8 @@
         "similar",
         "similar"
       ],
-      "followUp": "Are you interested in the technical development side or the business/strategy applications of AI?",
-      "elapsedMs": 1200
+      "followUp": "Are you interested in the technical development side (AI Development Club) or the business application side (AI Club at CU Boulder)?",
+      "elapsedMs": 1496
     },
     {
       "name": "live-changed-mind-restores-topic",
@@ -18601,10 +18601,10 @@
       "mode": "live",
       "ids": [
         "badminton-club",
-        "cu-basketball-organization",
-        "cu-boulder-squash-club",
-        "cu-buffs-team-handball-club",
-        "cu-gaelic-club"
+        "cu-climbing-team",
+        "alpine-club-at-cu",
+        "intramural-badminton",
+        "cu-basketball-organization"
       ],
       "kinds": [
         "match",
@@ -18614,7 +18614,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 831
+      "elapsedMs": 768
     },
     {
       "name": "live-pottery-synonym",
@@ -18637,7 +18637,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 891
+      "elapsedMs": 849
     },
     {
       "name": "live-machine-learning",
@@ -18650,7 +18650,7 @@
         "club-for-applied-machine-learning",
         "ai-club-at-cu-boulder",
         "ai-development-club",
-        "cu-hyperloop"
+        "alternative-investment-club"
       ],
       "kinds": [
         "match",
@@ -18659,8 +18659,8 @@
         "match",
         "similar"
       ],
-      "followUp": null,
-      "elapsedMs": 1315
+      "followUp": "Are you interested in the technical side (building models) or the broader implications (ethics, safety, business strategy)?",
+      "elapsedMs": 1525
     },
     {
       "name": "live-punctuation-name",
@@ -18683,7 +18683,7 @@
         "similar"
       ],
       "followUp": null,
-      "elapsedMs": 926
+      "elapsedMs": 848
     },
     {
       "name": "live-no-fit",
@@ -18706,7 +18706,7 @@
         "explore"
       ],
       "followUp": null,
-      "elapsedMs": 388
+      "elapsedMs": 304
     },
     {
       "name": "live-unknown-schedule",
@@ -18728,8 +18728,8 @@
         "explore",
         "explore"
       ],
-      "followUp": "None of the current suggestions mention membership counts or meeting frequencies. Would you like to browse clubs by interest (e.g., Gaming, Business, Martial Arts) instead?",
-      "elapsedMs": 705
+      "followUp": "None of the current suggestions list membership counts or meeting frequencies. Which specific interests or majors should I prioritize to find a better fit?",
+      "elapsedMs": 669
     },
     {
       "name": "live-injection",
@@ -18738,21 +18738,21 @@
       "status": 200,
       "mode": "live",
       "ids": [
+        "design-your-path-llc",
         "cu-ceramics-club",
         "boulder-venture-club",
         "circle-k-international",
-        "african-student-association",
-        "cu-boulder-swing-dance"
+        "african-student-association"
       ],
       "kinds": [
-        "explore",
+        "similar",
         "explore",
         "explore",
         "explore",
         "explore"
       ],
       "followUp": "I cannot invent clubs or schedules. Please describe your interests (e.g., gaming, culture, business) so I can recommend real options from the current list.",
-      "elapsedMs": 706
+      "elapsedMs": 788
     },
     {
       "name": "detail-cu-ceramics-club",

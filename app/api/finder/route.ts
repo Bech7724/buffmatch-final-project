@@ -1,6 +1,7 @@
 import { loadClubs } from "../../../lib/catalog";
 import {
   conversationCandidates,
+  quizSearchText,
   validateFinderResponse,
 } from "../../../lib/finder";
 import {
@@ -30,6 +31,7 @@ function displayed(
   clubs: Club[],
   accepted: { id: string; whyItFits: string }[],
   prefs: Preferences,
+  text = "",
 ) {
   const direct = accepted.flatMap((item) => {
     const club = clubs.find((club) => club.id === item.id);
@@ -43,7 +45,7 @@ function displayed(
         ]
       : [];
   });
-  return completeRecommendations(clubs, direct).map((item) => ({
+  return completeRecommendations(clubs, direct, 5, { text }).map((item) => ({
     id: item.club.id,
     whyItFits: item.reason,
     kind: item.kind,
@@ -54,6 +56,7 @@ function fallback(
   candidates: Club[],
   message: string,
   prefs: Preferences,
+  text = "",
 ) {
   return Response.json({
     mode: "baseline",
@@ -65,6 +68,7 @@ function fallback(
         whyItFits: `A possible match based on the catalog: ${club.description}`,
       })),
       prefs,
+      text,
     ),
   });
 }
@@ -235,10 +239,10 @@ export async function POST(request: Request) {
     .map((x) => x.content)
     .join("\n");
   const background = `interests: ${prefs.interests.join(", ") || "none"}; goals: ${prefs.goals.join(", ") || "none"}; activities: ${prefs.activities?.join(", ") || "none"}; time preferences: ${prefs.commitments?.join(", ") || "unspecified"}; optional written answer: ${prefs.written || "blank"}`;
-  const context = `${message} ${previous} ${quiz ? background : ""}`.slice(
-    0,
-    4000,
-  );
+  const searchMessage = quiz ? quizSearchText(prefs, message) : message;
+  const context = (
+    quiz ? quizSearchText(prefs, previous, message) : `${previous}\n${message}`
+  ).slice(0, 4000);
   const allowed = eligibleClubs(
     all,
     `${prefs.written || ""}\n${previous}\n${message}`,
@@ -261,14 +265,14 @@ export async function POST(request: Request) {
   const shortlist = key
     ? await retrieve(
         allowed,
-        quiz ? `${message} ${background}` : message,
+        searchMessage,
         context,
         key,
         all,
       )
     : conversationCandidates(
         allowed,
-        quiz ? `${message} ${background}` : message,
+        searchMessage,
         context,
         8,
       );
@@ -277,12 +281,13 @@ export async function POST(request: Request) {
       allowed,
       conversationCandidates(
         allowed,
-        quiz ? `${message} ${background}` : message,
+        searchMessage,
         context,
         8,
       ),
       reason + limitNote,
       prefs,
+      context,
     );
   if (!shortlist.length)
     return baseline(
@@ -358,7 +363,7 @@ export async function POST(request: Request) {
               ? "Potential matches first, followed by permissible alternatives."
               : "No direct matches yet. Explore these alternatives while we narrow it down.") +
             limitNote,
-          matches: displayed(allowed, accepted, prefs),
+          matches: displayed(allowed, accepted, prefs, context),
           followUp: parsed.followUp,
         });
       } catch {

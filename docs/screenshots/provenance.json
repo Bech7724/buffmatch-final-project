@@ -1,0 +1,58 @@
+{
+  "capturedLocalDate": "2026-12-01",
+  "timezone": "America/Denver",
+  "publicUrl": "https://buffmatch-group-a.jaxonrileycombs.chatgpt.site",
+  "siteVersion": 4,
+  "siteSourceCommit": "9dcd13cee649d0632856e3cf960c684befcc71da",
+  "deploymentId": "appgdep_6b0f7aa48ad4819189e963f20b7ddd1f",
+  "viewport": {
+    "width": 886,
+    "height": 540
+  },
+  "syntheticInputs": true,
+  "profile": {
+    "interests": [
+      "Climbing",
+      "Ceramics"
+    ],
+    "goals": [
+      "Connect",
+      "Create"
+    ],
+    "activities": [
+      "Creative Projects",
+      "Outdoor Trips"
+    ],
+    "commitments": [
+      "low",
+      "flexible"
+    ],
+    "written": "I enjoy climbing and pottery. Avoid badminton."
+  },
+  "finderMessage": "I like climbing and pottery. Avoid badminton.",
+  "responseModes": {
+    "quiz": "live",
+    "finder": "live"
+  },
+  "notes": "Screenshots are unaltered viewport captures of scrolled UI sections. They show AI illustrations, not official club photographs. Embedded in slide 4 of the native deck. Data and UI can change after this release.",
+  "files": [
+    {
+      "file": "quiz.jpg",
+      "sha256": "701166f51922a1ec1251333b900ece278564816d31fabcdc4c7160a6d761238e",
+      "bytes": 39000,
+      "capturedAt": "2026-12-02T01:57:04.535721+00:00"
+    },
+    {
+      "file": "board.jpg",
+      "sha256": "275c4bf52bcef5bfa8347a3386d245640f796de3141cd60a09af33270004f465",
+      "bytes": 58128,
+      "capturedAt": "2026-12-02T01:57:50.112644+00:00"
+    },
+    {
+      "file": "finder.jpg",
+      "sha256": "137f416119aab6a0c6e73238b810f55ce0a7e40e145cf0c1fb3763a28b93d45f",
+      "bytes": 49124,
+      "capturedAt": "2026-12-02T01:59:44.446200+00:00"
+    }
+  ]
+}

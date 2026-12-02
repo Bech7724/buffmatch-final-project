@@ -10,6 +10,9 @@ test("unsupported schedules, prices and member counts are replaced with catalog 
     "Dues are $25.",
     "This club has 120 members.",
     "A low-commitment club.",
+    "Offers outdoor trips, fitting low/flexible time preferences.",
+    "An ideal option for your busy schedule.",
+    "Flexible time commitment for students.",
     "Meets Tuesday; check the official listing.",
     "Its broad service scope often includes environmental initiatives.",
   ]) {

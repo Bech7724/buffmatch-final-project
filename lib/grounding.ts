@@ -29,7 +29,10 @@ export function groundedExplanation(
     /\b(?:often|usually|typically|presumably|likely|may include|could include|might include|tends? to)\b/i.test(
       explanation,
     );
-  const unsupported = risky.some(
+  // Student availability is not evidence that a club offers a matching schedule.
+  const unsupportedTimeFit = !club.commitmentLevel &&
+    /\b(?:(?:low|high|flexible|light|minimal)[ -/]*(?:(?:low|high|flexible)[ /-]*)?(?:time|commitment)|(?:fits?|fitting|suits?|suited|ideal|perfect)[^.!?]{0,60}(?:schedule|availability|time preferences)|(?:busy|flexible) schedule)\b/i.test(explanation);
+  const unsupported = unsupportedTimeFit || risky.some(
     (token) => !source.includes(token.toLowerCase()),
   );
   if (safeCaveat || (!unsupported && !speculative)) return explanation;
