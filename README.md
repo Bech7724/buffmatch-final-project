@@ -1,41 +1,43 @@
 # BuffMatch
 
-**Find your people. Discover your thing.** A CU Boulder club-discovery app built by MBAX 6418 Group A. This is a student project, not an official university service.
+Find your people. Discover your thing. A student-built CU Boulder discovery app for MBAX 6418 Group A, with 744 source-linked organizations and campus opportunities.
 
-**[Open the live BuffMatch app](https://buffmatch-group-a.jaxonrileycombs.chatgpt.site)**
-
-The public demo runs without an account. [Hosting and update instructions](docs/deployment.md) explain how to keep it in sync with GitHub.
+**[Open the app](https://buffmatch-group-a.jaxonrileycombs.chatgpt.site)** · **[Final presentation](https://docs.google.com/presentation/d/1vXTV-QIy4jo37wlXI6zsFUt66gspwBfwjCPHFOqO5nY/edit)**
 
 ## Run locally
 
-Requires **Node.js 22+** and npm.
+Requires Node.js 22+ and npm.
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Open [localhost:3000](http://localhost:3000). Browse, quiz, saved clubs and baseline Finder work without credentials. For a production server, run `npm run build` then `npm start`.
+Open [localhost:3000](http://localhost:3000). Browse, quiz, saved clubs and baseline recommendations work without credentials. For live AI, copy `.env.example` to `.env.local`, add your authorized course keys and restart. [Endpoint configuration](docs/endpoint-findings.md) lists the exact runtime models. Keep credentials out of Git.
 
-For live AI, copy `.env.example` to `.env.local` and add your authorized course credentials. Separate `CLASS_CHAT_API_KEY`, `CLASS_EMBED_API_KEY` and `CLASS_IMAGE_API_KEY` are supported; `CLASS_API_KEY` is a shared-key fallback. Keep keys out of Git. The configured course services use HTTP; use the intended course network with non-sensitive inputs. See [verified endpoints and models](docs/endpoint-findings.md).
+For production, run `npm run build` followed by `npm start`.
 
-## What you can do
+## Features
 
-- Select multiple interests, goals, activities and time preferences in a four-step quiz, or describe what you want in Finder.
-- Receive five distinct suggestions when at least five clubs remain eligible. **Related option** and **Explore another interest** labels distinguish alternatives from potential matches. Exclusions take priority over the five-club target.
-- Browse 744 listings, filter by listing type, category and interest, move through 24-item pages, save favorites, hide/restore suggestions and compare up to three clubs.
-- Open shareable club details with source links, activities and available public contact information.
-- Edit **My interests**, or use **Retake quiz** / **Start a new conversation** to clear previous preferences and hidden clubs. Favorites and comparison selections stay saved in this browser.
+- Choose multiple interests, goals, activities and time preferences, or use the conversational Finder.
+- Get five distinct options when enough eligible entries remain; related/exploration options are labeled and exclusions take priority.
+- Filter and page through the catalog, save favorites, hide/restore suggestions and compare up to three.
+- Open source-linked details and public contacts. Retaking the quiz or starting a new conversation clears preferences while keeping favorites and comparison selections.
 
-[Read the user guide](docs/user-guide.md) for a walkthrough and troubleshooting.
+## Project materials
 
-## Data and AI limits
+| Material | Location |
+| --- | --- |
+| Instructions and troubleshooting | [User guide](docs/user-guide.md) |
+| Implementation and runtime models | [Architecture](docs/architecture.md) · [Course endpoints](docs/endpoint-findings.md) |
+| Sources, coverage and image provenance | [Data sources](docs/data-sources.md) · [Catalog coverage](docs/catalog-expansion.md) |
+| Validation and bug fixes | [Testing](docs/testing.md) · [HTTP reproduction steps](docs/stress-testing.md) · [Current evidence](docs/evidence/) |
+| Contributions and required deliverables | [Team handoff](docs/group-handoff.md) |
+| Public hosting updates | [Deployment](docs/deployment.md) |
 
-The catalog includes all 620 distinct records in the December 1 BuffConnect snapshot, plus additional listings from official CU sources: 744 total. It distinguishes student organizations, sport clubs, Greek life, residence communities, programs, events and campus resources. There are 256 records with named contacts and 91 with published emails; member counts, current schedules and commitment levels remain unknown. A directory listing does not establish current activity or eligibility. Check the official listing before joining.
+Application code is in `app/` and `lib/`; catalog data is in `data/`; cached illustrations and metadata are in `public/art/`. `tests/`, `scripts/` and `evaluation/` support verification and maintenance.
 
-Wordless AI illustrations depict activities, not real club events. The original 35 individual illustrations are supplemented by labeled shared topic covers. Their prompts, model IDs and provenance accompany each asset. Finder validates catalog IDs and screens risky factual claims, but generated explanations still require source checking. Service failures produce labeled baseline suggestions. Coverage is a dated snapshot, not an automatic feed or a claim that every group is currently active. [Coverage and link issues](docs/catalog-expansion.md) explain the scope.
-
-## Check the project
+## Verify
 
 ```bash
 npm test
@@ -45,19 +47,8 @@ npm run evaluate:baseline
 npm audit --audit-level=high
 ```
 
-The regression suite has 59 tests, including full-catalog name discovery, pagination and bounded embedding batches. The expanded 744-listing matrix passed **2,327/2,327** scenarios, with 38 live responses and two safe fallbacks among 40 live-configured requests. These are HTTP scenarios, not manual student sessions. See [testing and limits](docs/testing.md) for dates, live/fallback modes and reproduction steps.
+The release passed 59 automated tests and 2,327 production HTTP scenarios. Of 40 live-configured requests, 38 returned live replies and two used the safe fallback. See [testing](docs/testing.md) for scope and limits.
 
-## Navigate the repository
+## Data limits
 
-| Location                                         | Purpose                                                            |
-| ------------------------------------------------ | ------------------------------------------------------------------ |
-| `app/`                                           | Interface, detail routes and server-side Finder API                |
-| `lib/`                                           | Catalog validation, ranking, retrieval, state and grounding guards |
-| `data/clubs.json`                                | Source-backed listings and editorial discovery tags                |
-| `public/art/`                                    | Cached illustrations and per-image provenance                      |
-| `scripts/`, `tests/`, `evaluation/`              | Generation tools, checks and fictional test profiles               |
-| [Documentation index](docs/README.md)            | User guide, architecture, sources and test evidence                |
-| [Assignment checklist](docs/rubric-checklist.md) | Requirement coverage and outstanding confirmations                 |
-| [Team handoff](docs/group-handoff.md)            | Contributions, presentation and submission steps                   |
-
-[Open the final presentation](https://docs.google.com/presentation/d/1vXTV-QIy4jo37wlXI6zsFUt66gspwBfwjCPHFOqO5nY/edit). Export it as PDF/PPTX for submission. The team confirmed proposal approval and instructor access to this private repository on December 1, 2026. Canvas upload is pending.
+This student project is not an official university service. The catalog is a dated snapshot, not proof of current activity or eligibility. Unknown schedules, membership counts and commitments stay unknown. Covers are labeled AI illustrations, not official photos. Generated explanations can be imperfect; confirm details through each listing's official source.

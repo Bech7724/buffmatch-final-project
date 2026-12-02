@@ -104,7 +104,7 @@ async function main() {
       }),
     );
   }
-  const out = process.argv[2] || "docs/evaluation-results.json";
+  const out = process.argv[2] || "docs/evidence/live-evaluation.json";
   if (
     rows.some(
       (row) =>
@@ -125,6 +125,7 @@ async function main() {
     )
   )
     process.exitCode = 1;
+  await fs.mkdir(path.dirname(out), { recursive: true });
   await fs.writeFile(
     out,
     JSON.stringify(
