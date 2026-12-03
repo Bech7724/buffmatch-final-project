@@ -1,4 +1,19 @@
 import type { Club } from "./recommendation-ranking";
+import { matchesRelatedSearch } from "./search-terms";
+
+const searchableText = (club: Club) =>
+  [
+    club.name,
+    club.description,
+    club.category,
+    club.entryType || "",
+    ...club.interestTags,
+    ...club.goalTags,
+    ...club.activityTags,
+  ]
+    .join(" ")
+    .toLocaleLowerCase();
+
 export function filterClubs(
   clubs: Club[],
   query: string,
@@ -6,21 +21,13 @@ export function filterClubs(
   interest = "All",
   entryType = "All",
 ): Club[] {
-  const needle = query.trim().toLocaleLowerCase();
   return clubs.filter(
     (club) =>
       (category === "All" || club.category === category) &&
       (interest === "All" || club.interestTags.includes(interest)) &&
       (entryType === "All" ||
         (club.entryType || "Student organization") === entryType) &&
-      (!needle ||
-        [
-          club.name,
-          club.description,
-          club.category,
-          club.entryType || "",
-          ...club.interestTags,
-        ].some((value) => value.toLocaleLowerCase().includes(needle))),
+      matchesRelatedSearch(searchableText(club), query),
   );
 }
 

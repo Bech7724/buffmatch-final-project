@@ -1,5 +1,6 @@
 import type { Club, Preferences } from "./recommendation-ranking";
 import { positiveQueryText } from "./preference-exclusions";
+import { SEARCH_SYNONYMS } from "./search-terms";
 
 /** Keep quiz UI instructions out of topic retrieval while preserving student replies. */
 export function quizSearchText(
@@ -100,29 +101,6 @@ const STOP = new Set([
   "supported",
   "fits",
 ]);
-const SYNONYMS: Record<string, string[]> = {
-  hiking: ["outdoors", "hike"],
-  hike: ["outdoors", "hiking"],
-  outdoors: ["hiking", "nature"],
-  outdoor: ["outdoors", "nature"],
-  climbing: ["climbers"],
-  friendship: ["friends", "community"],
-  friends: ["community", "social"],
-  soccer: ["sports"],
-  basketball: ["sports"],
-  coding: ["technology"],
-  tech: ["technology"],
-  skiing: ["outdoors", "sports"],
-  art: ["arts"],
-  creative: ["arts"],
-  career: ["business"],
-  volunteering: ["service", "volunteer"],
-  volunteer: ["service"],
-  ai: ["artificial", "intelligence"],
-  ml: ["machine", "learning", "artificial", "intelligence"],
-  pottery: ["ceramics"],
-  ceramics: ["pottery"],
-};
 // Meaningful two-letter terms that would otherwise be dropped by the three-letter minimum.
 const SHORT_TERMS = new Set(["ai", "ml", "vr", "ar"]);
 
@@ -145,7 +123,7 @@ export function lexicalCandidates(
           (word.length >= 3 || SHORT_TERMS.has(word)) && !STOP.has(word),
       ) || [];
   const terms = new Set(
-    tokens.flatMap((token) => [token, ...(SYNONYMS[token] || [])]),
+    tokens.flatMap((token) => [token, ...(SEARCH_SYNONYMS[token] || [])]),
   );
   const expandedQuery = ` ${query.toLowerCase()} ${tokens.includes("ai") || tokens.includes("ml") ? "artificial intelligence" : ""} `;
   return clubs

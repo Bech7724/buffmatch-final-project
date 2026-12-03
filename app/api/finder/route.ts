@@ -10,6 +10,7 @@ import {
 } from "../../../application-logic/embedding-processing";
 import {
   completeRecommendations,
+  rankClubs,
   type Club,
   type Preferences,
   type Match,
@@ -262,7 +263,7 @@ export async function POST(request: Request) {
   const key = (
     process.env.CLASS_CHAT_API_KEY || process.env.CLASS_API_KEY
   )?.trim();
-  const shortlist = key
+  const retrieved = key
     ? await retrieve(
         allowed,
         searchMessage,
@@ -276,15 +277,21 @@ export async function POST(request: Request) {
         context,
         8,
       );
+  const quizMatches = quiz ? rankClubs(allowed, prefs) : [];
+  const shortlist = [
+    ...new Map(
+      [...quizMatches.map((match) => match.club), ...retrieved].map((club) => [
+        club.id,
+        club,
+      ]),
+    ).values(),
+  ].slice(0, 8);
   const baseline = (reason: string) =>
     fallback(
       allowed,
-      conversationCandidates(
-        allowed,
-        searchMessage,
-        context,
-        8,
-      ),
+      quiz
+        ? quizMatches.map((match) => match.club)
+        : conversationCandidates(allowed, searchMessage, context, 8),
       reason + limitNote,
       prefs,
       context,

@@ -155,6 +155,52 @@ test("finder rejects empty requests and keeps browsing available without credent
   }
 });
 
+test("offline quiz keeps each selected interest ahead of labeled alternatives", async () => {
+  const old = [process.env.CLASS_API_KEY, process.env.CLASS_CHAT_API_KEY];
+  delete process.env.CLASS_API_KEY;
+  delete process.env.CLASS_CHAT_API_KEY;
+  try {
+    const response = await POST(
+      new Request("http://localhost/api/finder", {
+        method: "POST",
+        body: JSON.stringify({
+          message: "Recommend clubs based on my quiz answers.",
+          intent: "quiz",
+          preferences: {
+            interests: ["Ceramics", "Climbing"],
+            goals: ["Create", "Connect"],
+          },
+        }),
+      }),
+    );
+    const data = await response.json();
+    const direct = data.matches.filter(
+      (match: { kind: string }) => match.kind === "match",
+    );
+    assert.equal(data.mode, "baseline");
+    assert.ok(
+      direct.some(
+        (match: { id: string }) => match.id === "cu-ceramics-club",
+      ),
+    );
+    assert.ok(
+      direct.some((match: { id: string }) =>
+        ["alpine-club-at-cu", "cu-climbing-team"].includes(match.id),
+      ),
+    );
+    assert.ok(
+      data.matches
+        .slice(direct.length)
+        .every((match: { kind: string }) => match.kind !== "match"),
+    );
+  } finally {
+    for (const [i, key] of ["CLASS_API_KEY", "CLASS_CHAT_API_KEY"].entries()) {
+      if (old[i] === undefined) delete process.env[key];
+      else process.env[key] = old[i];
+    }
+  }
+});
+
 test("no exact Finder fit still returns five catalog alternatives", async () => {
   const previous = process.env.CLASS_API_KEY;
   process.env.CLASS_API_KEY = "";

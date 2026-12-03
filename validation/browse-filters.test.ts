@@ -58,6 +58,30 @@ test("browse search matches name or description case-insensitively and combines 
   );
 });
 
+test("browse search includes clubs described with related vocabulary", () => {
+  const ceramics = {
+    ...c("CU Ceramics Club", "Arts"),
+    description: "Hands-on ceramic making for students",
+    interestTags: ["Ceramics"],
+  };
+  const hiking = c("Hiking Club", "Outdoors");
+
+  assert.deepEqual(filterClubs([ceramics, hiking], "pottery", "All"), [
+    ceramics,
+  ]);
+  assert.deepEqual(filterClubs([ceramics, hiking], "clay", "All"), [
+    ceramics,
+  ]);
+  assert.deepEqual(filterClubs([ceramics, hiking], "potte", "All"), [
+    ceramics,
+  ]);
+  assert.deepEqual(
+    filterClubs([ceramics, hiking], "pottery students", "Arts"),
+    [ceramics],
+  );
+  assert.deepEqual(filterClubs([ceramics, hiking], "pottery", "Outdoors"), []);
+});
+
 test("interest filter combines with category and keyword without widening exact results", () => {
   const art = { ...c("Art Club", "Arts"), interestTags: ["Creativity"] };
   const music = { ...c("Music Club", "Arts"), interestTags: ["Music"] };

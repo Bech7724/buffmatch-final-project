@@ -1,4 +1,5 @@
 import { eligibleClubs, positiveQueryText } from "./preference-exclusions";
+import { relatedSearchTerms } from "./search-terms";
 export type Club = {
   id: string;
   name: string;
@@ -47,11 +48,21 @@ export type Match = {
   kind?: "match" | "similar" | "explore";
 };
 
+const normalizedTag = (value: string) =>
+  (value.toLocaleLowerCase().match(/[a-z0-9]+/g) || []).join(" ");
+
+/** Treat a selected taxonomy term as matching a more specific related tag. */
+function matchesInterest(selected: string, tags: string[]): boolean {
+  const related = new Set(relatedSearchTerms(selected).map(normalizedTag));
+  return tags.some((tag) => related.has(normalizedTag(tag)));
+}
+
 export function rankClubs(clubs: Club[], preferences: Preferences): Match[] {
-  return clubs
+  const selectedInterests = [...new Set(preferences.interests)];
+  const ranked = clubs
     .map((club) => {
-      const interests = [...new Set(preferences.interests)].filter((tag) =>
-        club.interestTags.includes(tag),
+      const interests = selectedInterests.filter((tag) =>
+        matchesInterest(tag, club.interestTags),
       );
       const goals = [...new Set(preferences.goals)].filter((tag) =>
         club.goalTags.includes(tag),
@@ -95,8 +106,30 @@ export function rankClubs(clubs: Club[], preferences: Preferences): Match[] {
         b.score - a.score ||
         a.club.name.localeCompare(b.club.name) ||
         a.club.id.localeCompare(b.club.id),
-    )
-    .slice(0, 5);
+    );
+
+  // Cover each selected interest before using the remaining slots for score-based
+  // tie breaking. This prevents one broad interest from crowding out another.
+  const covered = new Set<string>();
+  const prioritized: typeof ranked = [];
+  for (const interest of selectedInterests) {
+    if (covered.has(interest)) continue;
+    const best = ranked.find(
+      (match) =>
+        !prioritized.includes(match) &&
+        matchesInterest(interest, match.club.interestTags),
+    );
+    if (!best) continue;
+    prioritized.push(best);
+    selectedInterests.forEach((selected) => {
+      if (matchesInterest(selected, best.club.interestTags))
+        covered.add(selected);
+    });
+  }
+  return [
+    ...prioritized,
+    ...ranked.filter((match) => !prioritized.includes(match)),
+  ].slice(0, 5);
 }
 
 export const RECOMMENDATION_COUNT = 5;

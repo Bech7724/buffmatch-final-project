@@ -1,24 +1,25 @@
 "use client";
 import { useId, useState } from "react";
+import { matchesRelatedSearch } from "../application-logic/search-terms";
 export default function ChoiceGroup({
   label,
   options,
   selected,
   onToggle,
   searchable = false,
+  optionLabels = {},
 }: {
   label: string;
   options: string[];
   selected: string[];
   onToggle: (value: string) => void;
   searchable?: boolean;
+  optionLabels?: Record<string, string>;
 }) {
   const [query, setQuery] = useState("");
   const [limit, setLimit] = useState(48);
   const id = useId();
-  const visible = options.filter((value) =>
-    value.toLowerCase().includes(query.trim().toLowerCase()),
-  );
+  const visible = options.filter((value) => matchesRelatedSearch(value, query));
   return (
     <fieldset className="choice-fieldset">
       <legend>
@@ -40,7 +41,9 @@ export default function ChoiceGroup({
         </label>
       )}
       {query && selected.length > 0 && (
-        <p className="selected-summary">Selected: {selected.join(" · ")}</p>
+        <p className="selected-summary">
+          Selected: {selected.map((value) => optionLabels[value] || value).join(" · ")}
+        </p>
       )}
       <div className="chip-grid">
         {[
@@ -53,7 +56,7 @@ export default function ChoiceGroup({
             aria-pressed={selected.includes(value)}
             onClick={() => onToggle(value)}
           >
-            {value}
+            {optionLabels[value] || value}
             <span aria-hidden="true">
               {selected.includes(value) ? "✓" : "+"}
             </span>

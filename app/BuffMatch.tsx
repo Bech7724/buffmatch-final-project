@@ -900,17 +900,30 @@ export default function BuffMatch({
                         togglePreference("activities", value)
                       }
                     />
+                    <p className="data-caveat">
+                      How much time would you ideally spend participating? Low
+                      means occasional or lighter involvement, medium means
+                      regular involvement, high means frequent involvement, and
+                      flexible means any level works.
+                    </p>
                     <ChoiceGroup
-                      label="Time preferences"
+                      label="Preferred time commitment"
                       options={["low", "medium", "high", "flexible"]}
+                      optionLabels={{
+                        low: "Low — occasional or lighter involvement",
+                        medium: "Medium — regular involvement",
+                        high: "High — frequent involvement",
+                        flexible: "Flexible — any level works",
+                      }}
                       selected={preferences.commitments || []}
                       onToggle={(value) =>
                         togglePreference("commitments", value)
                       }
                     />
                     <p className="data-caveat">
-                      These are preferences. Unknown club commitment information
-                      does not establish or rule out a fit.
+                      These are preferences, not verified schedules. When a club
+                      has not published commitment details, BuffMatch does not
+                      treat that missing information as a match or mismatch.
                     </p>
                   </>
                 )}
@@ -1012,7 +1025,7 @@ export default function BuffMatch({
               </form>
             )}
             {boardMatches.length ? (
-              <div className="board-grid">{cards(boardMatches, true)}</div>
+              <div className="board-grid">{cards(boardMatches)}</div>
             ) : (
               <div className="empty-state">
                 <h2>No eligible clubs right now</h2>
@@ -1108,7 +1121,7 @@ export default function BuffMatch({
             </div>
             <div className="result-row">
               <span>
-                {visible.length} exact{" "}
+                {visible.length} matching{" "}
                 {visible.length === 1 ? "listing" : "listings"} found
               </span>
               {(query ||
@@ -1165,7 +1178,7 @@ export default function BuffMatch({
               </>
             ) : (
               <div className="empty-state">
-                <h2>No exact matches</h2>
+                <h2>No matching listings</h2>
                 <p>Try a different search or reset your filters.</p>
                 <button
                   className="button button-outline"

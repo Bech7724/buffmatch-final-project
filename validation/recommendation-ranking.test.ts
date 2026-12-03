@@ -107,6 +107,23 @@ test("ranking rewards supported interests and goals, returns up to five, and bre
   assert.match(result[0].reason, /music/);
 });
 
+test("ranking represents each selected interest and treats specific related tags as matches", () => {
+  const result = rankClubs(
+    [
+      club("ceramics", ["Ceramics"], ["Create"]),
+      club("climbing-team", ["Sports", "Rock Climbing"], ["Build Skills"]),
+      club("other-ceramics", ["Ceramics"], ["Create", "Connect"]),
+    ],
+    {
+      interests: ["Ceramics", "Climbing"],
+      goals: ["Create", "Connect"],
+    },
+  );
+  assert.equal(result[0].club.id, "other-ceramics");
+  assert.equal(result[1].club.id, "climbing-team");
+  assert.match(result[1].reason, /interest in Climbing/);
+});
+
 test("five suggestions keep direct matches first and label alternatives honestly", () => {
   const clubs = [
     club("direct", ["music"]),
